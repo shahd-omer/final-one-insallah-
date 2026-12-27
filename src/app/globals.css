@@ -1,0 +1,354 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --font-sans: var(--font-plus-jakarta), var(--font-ibm-arabic), "Segoe UI", Tahoma, Arial, sans-serif;
+  --font-mono: var(--font-ibm-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-heading: var(--font-plus-jakarta), var(--font-ibm-arabic), "Segoe UI", Tahoma, Arial, sans-serif;
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.25);
+  --radius-2xl: calc(var(--radius) * 1.5);
+  --radius-3xl: calc(var(--radius) * 1.85);
+  --radius-4xl: calc(var(--radius) * 2.2);
+}
+
+:root {
+  color-scheme: light;
+  --background: oklch(0.985 0.004 250);
+  --foreground: oklch(0.19 0.028 258);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.19 0.028 258);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.19 0.028 258);
+  --primary: oklch(0.45 0.165 258);
+  --primary-foreground: oklch(0.99 0.004 258);
+  --secondary: oklch(0.955 0.008 252);
+  --secondary-foreground: oklch(0.26 0.032 258);
+  --muted: oklch(0.96 0.006 252);
+  --muted-foreground: oklch(0.46 0.026 256);
+  --accent: oklch(0.945 0.02 258);
+  --accent-foreground: oklch(0.29 0.11 258);
+  --destructive: oklch(0.51 0.195 25);
+  --border: oklch(0.9 0.01 252);
+  --input: oklch(0.875 0.012 252);
+  --ring: oklch(0.52 0.16 258);
+  --success: oklch(0.44 0.125 162);
+  --success-foreground: oklch(0.99 0.004 162);
+  --warning: oklch(0.52 0.13 72);
+  --warning-foreground: oklch(0.99 0.004 72);
+  --radius: 0.5rem;
+  --sidebar: oklch(0.975 0.005 252);
+  --sidebar-foreground: oklch(0.22 0.028 258);
+  --sidebar-primary: oklch(0.45 0.165 258);
+  --sidebar-primary-foreground: oklch(0.99 0.004 258);
+  --sidebar-accent: oklch(0.935 0.022 258);
+  --sidebar-accent-foreground: oklch(0.29 0.11 258);
+  --sidebar-border: oklch(0.9 0.01 252);
+  --sidebar-ring: oklch(0.52 0.16 258);
+  --chart-1: oklch(0.49 0.165 258);
+  --chart-2: oklch(0.56 0.13 162);
+  --chart-3: oklch(0.66 0.14 72);
+  --chart-4: oklch(0.6 0.19 25);
+  --chart-5: oklch(0.55 0.09 235);
+}
+
+.dark {
+  color-scheme: dark;
+  --background: oklch(0.145 0.018 258);
+  --foreground: oklch(0.955 0.008 252);
+  --card: oklch(0.18 0.02 258);
+  --card-foreground: oklch(0.955 0.008 252);
+  --popover: oklch(0.2 0.022 258);
+  --popover-foreground: oklch(0.955 0.008 252);
+  --primary: oklch(0.68 0.14 258);
+  --primary-foreground: oklch(0.15 0.025 258);
+  --secondary: oklch(0.24 0.022 258);
+  --secondary-foreground: oklch(0.92 0.01 252);
+  --muted: oklch(0.225 0.02 258);
+  --muted-foreground: oklch(0.7 0.02 252);
+  --accent: oklch(0.265 0.036 258);
+  --accent-foreground: oklch(0.93 0.018 258);
+  --destructive: oklch(0.69 0.165 25);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 14%);
+  --ring: oklch(0.66 0.14 258);
+  --success: oklch(0.74 0.125 162);
+  --success-foreground: oklch(0.16 0.03 162);
+  --warning: oklch(0.8 0.125 75);
+  --warning-foreground: oklch(0.18 0.03 75);
+  --sidebar: oklch(0.165 0.02 258);
+  --sidebar-foreground: oklch(0.945 0.008 252);
+  --sidebar-primary: oklch(0.68 0.14 258);
+  --sidebar-primary-foreground: oklch(0.15 0.025 258);
+  --sidebar-accent: oklch(0.255 0.034 258);
+  --sidebar-accent-foreground: oklch(0.94 0.016 258);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(0.66 0.14 258);
+  --chart-1: oklch(0.68 0.14 258);
+  --chart-2: oklch(0.74 0.125 162);
+  --chart-3: oklch(0.8 0.125 75);
+  --chart-4: oklch(0.69 0.165 25);
+  --chart-5: oklch(0.7 0.08 235);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  html {
+    @apply min-h-full font-sans;
+    font-size: 16px;
+  }
+
+  html[dir="rtl"] {
+    --font-sans: var(--font-ibm-arabic), var(--font-plus-jakarta), "Segoe UI", Tahoma, Arial, sans-serif;
+    --font-heading: var(--font-ibm-arabic), var(--font-plus-jakarta), "Segoe UI", Tahoma, Arial, sans-serif;
+  }
+
+  body {
+    @apply min-h-screen bg-background text-sm text-foreground antialiased;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  select {
+    color-scheme: light;
+  }
+
+  .dark select {
+    color-scheme: dark;
+  }
+
+  select option {
+    color: var(--popover-foreground);
+    background-color: var(--popover);
+  }
+
+  select option:checked,
+  select option:hover,
+  select option:focus {
+    color: var(--accent-foreground);
+    background-color: var(--accent);
+  }
+
+  select option:disabled {
+    color: var(--muted-foreground);
+  }
+}
+
+@layer components {
+  .type-page-title {
+    @apply text-xl font-semibold tracking-tight text-foreground sm:text-2xl;
+    text-wrap: balance;
+  }
+
+  .type-section-title {
+    @apply text-base font-semibold tracking-tight text-foreground;
+  }
+
+  .type-card-title {
+    @apply text-sm font-semibold tracking-tight text-foreground;
+  }
+
+  .type-body {
+    @apply text-sm leading-6 text-foreground;
+  }
+
+  .type-secondary {
+    @apply text-xs leading-5 text-muted-foreground sm:text-sm;
+  }
+
+  .type-label {
+    @apply text-xs font-medium text-muted-foreground;
+  }
+
+  .type-numeric {
+    @apply font-mono font-semibold tabular-nums tracking-tight;
+  }
+}
+
+table [data-column-align="center"],
+table [data-column-align="actions"] {
+  text-align: center;
+}
+
+table td[data-column-align="actions"] > div {
+  justify-content: center;
+}
+
+@media print {
+  html,
+  body {
+    min-height: 0 !important;
+    margin: 0 !important;
+    background: #fff !important;
+  }
+
+  body * {
+    visibility: hidden !important;
+  }
+
+  .receipt-print-root,
+  .receipt-print-root * {
+    visibility: visible !important;
+  }
+
+  .receipt-print-root {
+    position: fixed;
+    inset: 0 auto auto 0;
+    display: block !important;
+    box-sizing: border-box;
+    width: 80mm;
+    max-width: 100%;
+    padding: 0;
+    color: #000;
+    background: #fff;
+    font-family: Tahoma, Arial, "Segoe UI", sans-serif;
+    font-size: 9pt;
+    line-height: 1.35;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .receipt-print-root * {
+    color: #000 !important;
+    background-color: transparent !important;
+    border-color: #000 !important;
+    box-shadow: none !important;
+  }
+
+  .receipt-print-root [dir="ltr"] {
+    unicode-bidi: isolate;
+  }
+
+  .receipt-print-header {
+    margin-bottom: 3mm;
+    padding-bottom: 2mm;
+    border-bottom: 1px solid #000;
+    text-align: center;
+  }
+
+  .receipt-print-header h1 {
+    margin: 0;
+    font-size: 13pt;
+    font-weight: 700;
+  }
+
+  .receipt-print-header p {
+    margin: 1mm 0 0;
+  }
+
+  .receipt-print-meta,
+  .receipt-print-items,
+  .receipt-print-total,
+  .receipt-print-comments {
+    margin-top: 3mm;
+  }
+
+  .receipt-print-field,
+  .receipt-print-item-main {
+    display: flex;
+    justify-content: space-between;
+    gap: 2mm;
+    padding: 1mm 0;
+  }
+
+  .receipt-print-field > :last-child,
+  .receipt-print-item-main > :last-child {
+    min-width: 0;
+    text-align: end;
+    overflow-wrap: anywhere;
+  }
+
+  .receipt-print-item-main > :first-child {
+    min-width: 0;
+  }
+
+  .receipt-print-items h2,
+  .receipt-print-comments h2 {
+    margin: 0 0 1mm;
+    padding-bottom: 1mm;
+    border-bottom: 1px solid #000;
+    font-size: 9pt;
+    font-weight: 700;
+  }
+
+  .receipt-print-item {
+    padding: 1.5mm 0;
+    border-bottom: 1px dashed #000;
+    break-inside: avoid;
+  }
+
+  .receipt-print-product,
+  .receipt-print-comments p {
+    overflow-wrap: anywhere;
+  }
+
+  .receipt-print-item-details {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 1mm 2mm;
+    font-size: 8pt;
+  }
+
+  .receipt-print-total {
+    padding-top: 2mm;
+    border-top: 1px solid #000;
+    font-weight: 700;
+  }
+
+  .receipt-print-comments p {
+    margin: 0;
+  }
+
+  @page {
+    margin: 3mm;
+  }
+
+  @media (max-width: 62mm) {
+    .receipt-print-root {
+      width: 58mm;
+    }
+  }
+}

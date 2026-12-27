@@ -1,0 +1,2337 @@
+{
+  "common": {
+    "appTitle": "Jacob",
+    "appDescription": "A modern Jacob management application.",
+    "language": "Language",
+    "english": "English",
+    "arabic": "Arabic",
+    "toggleTheme": "Toggle color theme",
+    "toggleThemeTitle": "Toggle light and dark themes"
+  },
+  "application": {
+    "name": "Jacob",
+    "tagline": "Retail management",
+    "navigation": "Application navigation",
+    "openNavigation": "Open navigation",
+    "closeNavigation": "Close navigation",
+    "collapseSidebar": "Collapse sidebar",
+    "expandSidebar": "Expand sidebar",
+    "workspaceLabel": "Workspace",
+    "workspaceName": "Management",
+    "developmentAdminNotice": "Development admin mode: this is a frontend-only identity. Backend API requests still require authentication."
+  },
+  "profile": {
+    "openMenu": "Open user menu",
+    "name": "POS Administrator",
+    "role": "Admin",
+    "email": "admin@example.com",
+    "profileAction": "Profile",
+    "settingsAction": "Settings",
+    "signOutAction": "Sign out"
+  },
+  "auth": {
+    "eyebrow": "Secure workspace access",
+    "title": "Welcome back",
+    "description": "Sign in to continue to your Jacob workspace and manage daily operations.",
+    "formTitle": "Sign in",
+    "formDescription": "Enter your account credentials to continue.",
+    "email": "Email address",
+    "password": "Password",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "submit": "Sign in",
+    "submitting": "Signing in…",
+    "validation": {
+      "emailRequired": "Enter your email address.",
+      "emailInvalid": "Enter a valid email address.",
+      "passwordRequired": "Enter your password.",
+      "invalidCredentials": "The email or password is incorrect.",
+      "loginFailed": "Sign-in could not be completed. Try again."
+    },
+    "accessDenied": {
+      "title": "Access denied",
+      "description": "Your account does not have permission to open this page.",
+      "backToDashboard": "Return to dashboard"
+    },
+    "states": {
+      "checkingSession": "Checking your session…"
+    }
+  },
+  "navigation": {
+    "home": "Home",
+    "products": "Products",
+    "inventory": "Inventory",
+    "sales": "Sales",
+    "primaryLabel": "Primary navigation",
+    "breadcrumbLabel": "Breadcrumb",
+    "placeholder": {
+      "title": "Under development",
+      "description": "This module is being prepared. Its functionality will be added in a later step."
+    },
+    "groups": {
+      "overview": "Overview",
+      "productsInventory": "Products & inventory",
+      "purchasing": "Purchasing",
+      "organization": "Organization",
+      "sales": "Sales",
+      "customers": "Customers",
+      "finance": "Finance",
+      "maintenance": "Maintenance"
+    },
+    "items": {
+      "dashboard": {
+        "label": "Dashboard",
+        "description": "Review business performance across your branches."
+      },
+      "cashierDashboard": {
+        "label": "Cashier dashboard",
+        "description": "Review today's sales and receipts for your assigned branch."
+      },
+      "productTypes": {
+        "label": "Product types",
+        "description": "Organize products into clear, reusable types."
+      },
+      "products": {
+        "label": "Products",
+        "description": "Manage the products registered in your system."
+      },
+      "inventory": {
+        "label": "Inventory",
+        "description": "Manage stock quantities and current product prices."
+      },
+      "branchInventory": {
+        "label": "Branch inventory",
+        "description": "Review product quantities assigned to each branch."
+      },
+      "stockHistory": {
+        "label": "Stock history",
+        "description": "Review previous stock entries and supplier details."
+      },
+      "stockTransfers": {
+        "label": "Stock transfers",
+        "description": "Manage transfers from central inventory to your branches."
+      },
+      "suppliers": {
+        "label": "Suppliers",
+        "description": "Manage supplier contact details and account information."
+      },
+      "supplierTransactions": {
+        "label": "Supplier transactions",
+        "description": "Review and manage payments made to suppliers."
+      },
+      "supplierDeposits": {
+        "label": "Supplier deposit dates",
+        "description": "Track scheduled supplier deposits and their amounts."
+      },
+      "branches": {
+        "label": "Branches",
+        "description": "Manage the branches available in your system."
+      },
+      "employees": {
+        "label": "Employees",
+        "description": "Manage employee accounts and review your own session."
+      },
+      "salesDashboard": {
+        "label": "Sales dashboard",
+        "description": "This is a placeholder, not a completed analytics dashboard."
+      },
+      "salesManagement": {
+        "label": "Sales management",
+        "description": "Review sales records, branch performance, and receipt details."
+      },
+      "clients": {
+        "label": "Clients",
+        "description": "Manage clients and review deferred balances."
+      },
+      "wallets": {
+        "label": "Wallets",
+        "description": "Manage wallets, wallet types, and sample transaction history."
+      },
+      "expenses": {
+        "label": "Expenses",
+        "description": "Manage business-wide expenses and review spending by date."
+      },
+      "maintenanceManagement": {
+        "label": "Maintenance management",
+        "description": "Maintenance tools will be implemented in a future step."
+      }
+    }
+  },
+  "clientsDashboard": {
+    "title": "Client management",
+    "description": "Review clients and their deferred balances.",
+    "tabs": {
+      "label": "Client management sections",
+      "clients": "Clients",
+      "deferred": "Deferred clients"
+    },
+    "filters": {
+      "branch": "Branch",
+      "allBranches": "All branches"
+    },
+    "table": {
+      "name": "Name",
+      "phoneNumber": "Phone number",
+      "actions": "Actions"
+    },
+    "clientEdit": {
+      "title": "Update client",
+      "description": "Update the details for {name}."
+    },
+    "clientDelete": {
+      "title": "Delete client",
+      "description": "Delete {name} from the client list?"
+    },
+    "deferred": {
+      "localOnlyNotice": "Deferred-client records are read-only because the backend does not currently provide update or delete endpoints.",
+      "mutationsUnavailable": "The backend does not provide update or delete operations for deferred-client records yet.",
+      "empty": "No deferred-client records are available.",
+      "table": {
+        "client": "Client",
+        "phoneNumber": "Phone number",
+        "amount": "Deferred amount",
+        "actions": "Actions"
+      },
+      "edit": {
+        "title": "Update deferred client",
+        "description": "Update the deferred amount for {name}."
+      },
+      "details": {
+        "title": "Deferred client details",
+        "description": "Review the client's deferred balance."
+      },
+      "delete": {
+        "title": "Delete deferred client",
+        "description": "Delete the deferred-client record for {name}?"
+      }
+    },
+    "resultsCount": "{count, plural, one {# client} other {# clients}}",
+    "states": {
+      "loading": "Loading clients…",
+      "loadError": "Clients could not be loaded. Try again.",
+      "updateError": "The client could not be updated.",
+      "deleteError": "The client could not be deleted.",
+      "unauthorized": "You are not authorized to view clients.",
+      "branchesError": "Branches could not be loaded.",
+      "noClients": "No clients found."
+    },
+    "pagination": {
+      "range": "Showing {start}–{end} of {total}",
+      "rows": "Rows",
+      "pageSize": "Rows per page",
+      "previous": "Previous",
+      "next": "Next",
+      "page": "Page {page} of {pages}"
+    },
+    "actions": {
+      "retry": "Retry",
+      "view": "View details",
+      "viewNamed": "View details for {name}",
+      "update": "Update",
+      "updateNamed": "Update deferred record for {name}",
+      "delete": "Delete",
+      "deleteNamed": "Delete deferred record for {name}",
+      "updateClientNamed": "Update client {name}",
+      "deleteClientNamed": "Delete client {name}",
+      "cancel": "Cancel",
+      "save": "Save",
+      "saving": "Saving…",
+      "deleting": "Deleting…"
+    },
+    "validation": {
+      "amount": "Enter a valid amount that is zero or greater.",
+      "clientRequired": "Enter both a client name and phone number."
+    },
+    "feedback": {
+      "updated": "Deferred-client record updated.",
+      "deleted": "Deferred-client record deleted.",
+      "clientUpdated": "Client updated.",
+      "clientDeleted": "Client deleted."
+    }
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "description": "A summary of your store activity.",
+    "sales": "Sales",
+    "orders": "Orders",
+    "products": "Products",
+    "branches": "Branches",
+    "welcome": "Welcome back, {name}",
+    "todayLabel": "Current date",
+    "overviewDescription": "Here is your business performance across all branches.",
+    "dateRange": {
+      "label": "Date range",
+      "options": {
+        "today": "Today",
+        "last7Days": "Last 7 days",
+        "last30Days": "Last 30 days",
+        "thisMonth": "This month"
+      }
+    },
+    "kpis": {
+      "sectionLabel": "Business performance indicators",
+      "sales": "Total sales",
+      "receipts": "Total receipts",
+      "branches": "Branches",
+      "products": "Products",
+      "vsPrevious": "vs. previous period"
+    },
+    "chart": {
+      "title": "Sales trend",
+      "description": "Sales performance for the selected period",
+      "accessibleLabel": "Area chart of sales over time",
+      "salesLabel": "Sales"
+    },
+    "branchPerformance": {
+      "title": "Branch performance",
+      "description": "Sales contribution across your branches",
+      "receipts": "{count, plural, one {{count, number, western} receipt} other {{count, number, western} receipts}}",
+      "contribution": "Sales contribution for {branch}"
+    },
+    "branchNames": {
+      "downtown": "Downtown",
+      "nasrCity": "Nasr City",
+      "alexandria": "Alexandria",
+      "giza": "Giza"
+    },
+    "topProducts": {
+      "title": "Top-selling products",
+      "description": "Best-performing products for the selected period",
+      "product": "Product",
+      "sku": "SKU",
+      "quantity": "Quantity sold",
+      "sales": "Sales"
+    },
+    "productNames": {
+      "arabicaCoffee": "Arabica coffee",
+      "wholeMilk": "Whole milk",
+      "mineralWater": "Mineral water",
+      "chocolateBar": "Chocolate bar",
+      "paperCups": "Paper cups"
+    },
+    "activity": {
+      "title": "Recent activity",
+      "description": "Illustrative business events"
+    },
+    "activities": {
+      "saleCompleted": {
+        "title": "Sale completed",
+        "description": "A new receipt was completed at Downtown."
+      },
+      "productAdded": {
+        "title": "Product added",
+        "description": "A new item was added to the product catalog."
+      },
+      "stockTransferred": {
+        "title": "Stock transferred",
+        "description": "Inventory was transferred to Alexandria."
+      },
+      "employeeAdded": {
+        "title": "Employee added",
+        "description": "A new employee profile was created."
+      },
+      "supplierTransaction": {
+        "title": "Supplier transaction recorded",
+        "description": "A supplier transaction was recorded for review."
+      }
+    },
+    "inventory": {
+      "title": "Inventory overview",
+      "description": "Stock availability across all branches",
+      "totalItems": "Units in inventory",
+      "products": "products",
+      "distribution": "Distribution of products by stock status",
+      "inStock": "In stock",
+      "lowStock": "Low stock",
+      "outOfStock": "Out of stock"
+    }
+  },
+  "cashierDashboard": {
+    "title": "Cashier Dashboard",
+    "todayLabel": "Today's date",
+    "welcome": "Welcome, {name}",
+    "overviewDescription": "Today's activity for {branch}.",
+    "actions": {
+      "createSale": "Create Sale",
+      "close": "Close",
+      "retry": "Retry"
+    },
+    "kpis": {
+      "sectionLabel": "Today's cashier performance",
+      "sales": "Today's total sales",
+      "receipts": "Today's receipts",
+      "completedSales": "Completed sales",
+      "averageReceipt": "Average completed receipt"
+    },
+    "receipts": {
+      "title": "Branch receipts",
+      "description": "Receipt activity for your assigned branch.",
+      "count": "{count, plural, one {{count, number, western} receipt} other {{count, number, western} receipts}}",
+      "reference": "Receipt number",
+      "time": "Time",
+      "amount": "Total amount",
+      "paymentMethod": "Payment method",
+      "status": "Sale status",
+      "salesman": "Salesman",
+      "employee": "Employee",
+      "actions": "Actions",
+      "view": "View details",
+      "viewNamed": "View receipt {reference}",
+      "print": "Print receipt",
+      "printNamed": "Print receipt {reference}",
+      "printTitle": "Sales receipt",
+      "detailsDescription": "Receipt summary",
+      "itemsTitle": "Products",
+      "dateTime": "Sale date and time",
+      "cashier": "Cashier",
+      "employeeId": "Employee ID",
+      "clientId": "Client ID",
+      "branch": "Branch",
+      "product": "Product",
+      "quantity": "Quantity",
+      "unitPrice": "Unit price",
+      "lineTotal": "Line total",
+      "subtotal": "Subtotal",
+      "discount": "Discount",
+      "salePercentage": "Sale percentage",
+      "allowedSalePercentage": "Allowed sale percentage",
+      "total": "Final total",
+      "confirmation": "Payment confirmed",
+      "confirmed": "Confirmed",
+      "notConfirmed": "Not confirmed",
+      "comments": "Comments",
+      "notAvailable": "Not available",
+      "itemsUnavailable": "Product line details are unavailable for this receipt.",
+      "emptyTitle": "No receipts",
+      "emptyDescription": "Receipts for your branch will appear here when available.",
+      "loading": "Loading receipts…",
+      "loadError": "Receipts could not be loaded. Try again.",
+      "printError": "The complete receipt could not be loaded for printing.",
+      "page": "Page {current} of {total}",
+      "previous": "Previous",
+      "next": "Next"
+    },
+    "paymentMethods": {
+      "cash": "Cash",
+      "card": "Card",
+      "mobileWallet": "Mobile wallet",
+      "wallet": "Wallet",
+      "ePayment": "Electronic payment"
+    },
+    "statuses": {
+      "pending": "Pending",
+      "paid": "Paid",
+      "canceled": "Canceled",
+      "completed": "Completed",
+      "rejected": "Payment rejected",
+      "refunded": "Refunded",
+      "voided": "Voided"
+    },
+    "branchCard": {
+      "title": "Current branch",
+      "description": "Your dashboard is scoped to this branch.",
+      "branch": "Branch",
+      "completed": "Completed sales",
+      "completedCount": "{count, plural, one {{count, number, western} sale} other {{count, number, western} sales}}",
+      "salesSection": "Branch supply",
+      "receiptsTotal": "Receipts total",
+      "salesTotal": "Sales total",
+      "maintenanceSum": "Maintenance sum",
+      "maintenanceTotal": "Maintenance total",
+      "loading": "Loading branch supply…",
+      "loadError": "Branch supply could not be loaded.",
+      "supplyUnavailable": "Supply data is not available for this branch.",
+      "unassigned": "No assigned branch is available."
+    },
+    "createSale": {
+      "title": "Create Sale",
+      "description": "Start a new sale for this branch.",
+      "nextStepTitle": "Sale workflow coming next",
+      "nextStepDescription": "Product selection, payment, and receipt confirmation will be added in the next step."
+    },
+    "states": {
+      "loading": "Loading cashier dashboard…",
+      "loadError": "Cashier dashboard data could not be loaded. Verify your cashier account and assigned branch, then retry."
+    }
+  },
+  "saleWorkflow": {
+    "title": "Create Sale",
+    "description": "Create a sale using your assigned branch.",
+    "salesman": "Salesman responsible",
+    "selectSalesman": "Select the responsible employee",
+    "clientPhone": "Client phone number",
+    "clientName": "Client name",
+    "productSearch": "Search products",
+    "productSearchPlaceholder": "Search by product name or serial number",
+    "productSelect": "Product",
+    "selectProduct": "Select a product",
+    "salesmenLoading": "Loading salesmen…",
+    "salesmenLoadError": "Salesmen could not be loaded.",
+    "salesmenEmpty": "No salesmen are available for this branch.",
+    "productsLoading": "Loading products…",
+    "productsLoadError": "Products could not be loaded.",
+    "productsEmpty": "No products are available.",
+    "productNoMatches": "No products match this search.",
+    "processOutcomeUncertain": "The request may have created a pending receipt. Do not process this sale again until you verify the receipt and inventory state.",
+    "productQuantity": "Quantity",
+    "addLineItem": "Add item",
+    "cartTitle": "Sale items",
+    "cartCount": "{count, plural, one {{count, number, western} item} other {{count, number, western} items}}",
+    "quantityNamed": "Quantity for {serialNumber}",
+    "allowedDiscount": "Allowed discount: {percentage}%",
+    "desiredDiscount": "Desired discount percentage",
+    "comments": "Comments (optional)",
+    "paymentMethod": "Payment method",
+    "selectPaymentMethod": "Select payment method",
+    "notAvailable": "Not available",
+    "operationError": "The sale request could not be completed. Try again.",
+    "sessionExpired": "Your session has expired or is not authorized. Sign in again.",
+    "confirmOutcomeUncertain": "Confirmation for receipt {receiptId} may have completed, but its outcome is unknown. Do not retry. Verify the receipt and inventory state before taking further action.",
+    "rejectUnavailable": "Rejection is not available yet. This receipt remains pending.",
+    "steps": {
+      "label": "Sale workflow steps",
+      "process": "Process Sale",
+      "confirm": "Confirm Sale"
+    },
+    "actions": {
+      "retry": "Retry",
+      "removeNamed": "Remove {serialNumber}",
+      "increaseNamed": "Increase quantity for {serialNumber}",
+      "decreaseNamed": "Decrease quantity for {serialNumber}",
+      "showReceipt": "Process sale",
+      "confirmPayment": "Confirm Payment",
+      "cancel": "Cancel",
+      "backToEdit": "Back to Edit",
+      "rejectSale": "Reject Sale",
+      "done": "Done"
+    },
+    "discard": {
+      "title": "Discard this sale?",
+      "description": "Your entered sale information will be lost if you close now.",
+      "keepEditing": "Keep editing",
+      "discard": "Discard sale"
+    },
+    "result": {
+      "successTitle": "Payment Confirmed Successfully",
+      "successMessage": "The payment was confirmed and the sale is complete."
+    },
+    "empty": {
+      "cartTitle": "No products in this sale",
+      "cartDescription": "Search for a product, select it, and add it to the sale."
+    },
+    "receipt": {
+      "title": "Receipt preview",
+      "description": "Review the backend-priced receipt and confirm the sale.",
+      "receiptPrice": "Receipt price"
+    },
+    "validation": {
+      "employeeUnavailable": "Your authenticated cashier session is unavailable.",
+      "salesmanRequired": "Select the responsible employee.",
+      "salesmanUnavailable": "The selected salesman is no longer available. Reload the list.",
+      "clientPhoneRequired": "Enter the client's phone number.",
+      "clientNameRequired": "Enter the client's name.",
+      "productRequired": "Select a product.",
+      "itemsRequired": "Add at least one product.",
+      "duplicateProduct": "This product is already in the sale.",
+      "quantityInvalid": "Each quantity must be a positive whole number.",
+      "discountInvalid": "Enter a valid discount percentage of zero or more.",
+      "discountTooHigh": "The discount cannot exceed the allowed {percentage}% for this receipt.",
+      "paymentRequired": "Select a payment method."
+    },
+    "feedback": {
+      "completed": "Sale confirmed successfully for receipt {reference}."
+    },
+    "states": {
+      "processing": "Processing sale…",
+      "confirming": "Confirming sale…"
+    }
+  },
+  "salesManagement": {
+    "title": "Sales Management",
+    "description": "Review and manage receipts across branches.",
+    "summary": {
+      "title": "Sales summary",
+      "totalSales": "Total sales amount",
+      "receipts": "Total receipts",
+      "completed": "Completed sales",
+      "rejected": "Rejected sales"
+    },
+    "records": {
+      "title": "Sales records",
+      "description": "Review receipts processed across your branches.",
+      "count": "{count, plural, one {{count, number, western} receipt} other {{count, number, western} receipts}}",
+      "page": "Page {current} of {total}",
+      "emptyTitle": "No sales found",
+      "emptyDescription": "Try changing the search or filters."
+    },
+    "filters": {
+      "search": "Search by receipt number",
+      "searchPlaceholder": "Search receipt number",
+      "searchExact": "Search matches the complete receipt number exactly.",
+      "searchAdminOnly": "Receipt-number search is available to administrators only.",
+      "branch": "Branch",
+      "allBranches": "All branches",
+      "status": "Status",
+      "allStatuses": "All statuses",
+      "from": "From",
+      "to": "To",
+      "clear": "Clear filters"
+    },
+    "table": {
+      "reference": "Receipt number",
+      "dateTime": "Date and time",
+      "branch": "Branch",
+      "cashier": "Cashier",
+      "salesman": "Salesman",
+      "amount": "Total amount",
+      "paymentMethod": "Payment method",
+      "status": "Sale status",
+      "actions": "Actions",
+      "view": "View receipt",
+      "viewNamed": "View receipt {reference}",
+      "edit": "Edit receipt",
+      "editNamed": "Edit receipt {reference}",
+      "delete": "Delete receipt",
+      "deleteNamed": "Delete receipt {reference}",
+      "unavailable": "Not available"
+    },
+    "edit": {
+      "title": "Edit receipt",
+      "description": "Update receipt-level fields. Line items cannot be edited.",
+      "branch": "Branch",
+      "employeeId": "Employee ID",
+      "clientId": "Client ID",
+      "receiptPrice": "Subtotal",
+      "salePercentage": "Discount percentage",
+      "allowedSalePercentage": "Maximum discount percentage",
+      "finalPrice": "Final total",
+      "paymentMethod": "Payment method",
+      "cash": "Cash",
+      "ePayment": "Electronic payment",
+      "confirmed": "Confirmed",
+      "yes": "Yes",
+      "no": "No",
+      "comments": "Comments",
+      "timestamp": "Receipt date and time",
+      "save": "Save changes",
+      "cancel": "Cancel",
+      "validation": {
+        "branchRequired": "Select a valid branch.",
+        "invalidId": "Enter a valid 24-character record ID.",
+        "invalidNumber": "Enter a number greater than or equal to zero.",
+        "invalidPaymentMethod": "Select a supported payment method.",
+        "invalidTimestamp": "Enter a valid date and time.",
+        "noChanges": "Change at least one field before saving."
+      }
+    },
+    "deleteDialog": {
+      "title": "Delete receipt?",
+      "description": "This permanently deletes receipt {reference} and its line items. This action cannot be undone.",
+      "confirm": "Delete receipt",
+      "cancel": "Cancel"
+    },
+    "feedback": {
+      "updated": "Receipt updated successfully.",
+      "deleted": "Receipt deleted successfully."
+    },
+    "analysis": {
+      "branchesTitle": "Sales by branch",
+      "branchesDescription": "Completed sale totals grouped by branch.",
+      "productsTitle": "Best-selling products",
+      "productsDescription": "Revenue and quantities from receipts with item details.",
+      "receipts": "Completed receipts",
+      "product": "Product",
+      "quantity": "Quantity sold",
+      "revenue": "Product revenue",
+      "noBranchData": "No branch sales data is available.",
+      "noProductData": "Product totals are unavailable because the existing receipts do not include item details."
+    },
+    "actions": {
+      "retry": "Retry",
+      "previous": "Previous",
+      "next": "Next",
+      "save": "Save changes",
+      "cancel": "Cancel",
+      "delete": "Delete"
+    },
+    "states": {
+      "loading": "Loading sales records…",
+      "error": "Sales records could not be loaded. Try again.",
+      "unauthorized": "Your session has expired. Sign in again.",
+      "detailsLoading": "Loading receipt details…",
+      "detailsError": "Receipt details could not be loaded. Try again.",
+      "saving": "Saving…",
+      "updateError": "The receipt could not be updated.",
+      "deleteError": "The receipt could not be deleted.",
+      "branchesError": "Branches could not be loaded."
+    }
+  },
+  "expenses": {
+    "title": "Expense Management",
+    "description": "Review and manage business-wide expenses. This view currently uses sample data.",
+    "sections": {
+      "label": "Expense management sections",
+      "expenses": "Expenses",
+      "deferred": "Deferred expenses"
+    },
+    "actions": {
+      "add": "Add expense",
+      "view": "View",
+      "edit": "Edit",
+      "delete": "Delete",
+      "create": "Create expense",
+      "saveChanges": "Save changes",
+      "cancel": "Cancel",
+      "close": "Close",
+      "clearFilter": "Clear date filter",
+      "retry": "Retry",
+      "viewNamed": "View {name}",
+      "editNamed": "Edit {name}",
+      "deleteNamed": "Delete {name}"
+    },
+    "table": {
+      "name": "Expense name",
+      "detail": "Details",
+      "price": "Amount",
+      "timestamp": "Date and time",
+      "actions": "Actions"
+    },
+    "filter": {
+      "timestampLabel": "Filter by date"
+    },
+    "resultsCount": "{count, plural, one {{count, number, western} expense} other {{count, number, western} expenses}}",
+    "pagination": {
+      "showing": "Showing {start}–{end} of {total}",
+      "pageSize": "Rows per page",
+      "previous": "Previous",
+      "next": "Next",
+      "page": "Page {page} of {total}"
+    },
+    "empty": {
+      "noExpensesTitle": "No expenses yet",
+      "noExpensesDescription": "Add an expense to start keeping track of business spending.",
+      "noMatchesTitle": "No expenses for this date",
+      "noMatchesDescription": "Try another date or clear the date filter."
+    },
+    "form": {
+      "addTitle": "Add expense",
+      "editTitle": "Edit expense",
+      "description": "Enter the expense details and date.",
+      "nameLabel": "Expense name",
+      "namePlaceholder": "e.g. Office supplies",
+      "detailLabel": "Details",
+      "detailPlaceholder": "Describe what this expense covers",
+      "priceLabel": "Amount (EGP)",
+      "pricePlaceholder": "0.00",
+      "timestampLabel": "Date and time",
+      "validation": {
+        "nameRequired": "Enter an expense name.",
+        "detailRequired": "Enter expense details.",
+        "priceInvalid": "Enter an amount greater than zero.",
+        "timestampRequired": "Choose a valid date and time."
+      }
+    },
+    "details": {
+      "id": "Record ID"
+    },
+    "delete": {
+      "title": "Delete expense?",
+      "description": "This will permanently delete “{name}” from the sample expense records."
+    },
+    "states": {
+      "loading": "Loading expenses…",
+      "notAvailable": "Not available"
+    },
+    "feedback": {
+      "created": "Expense created.",
+      "updated": "Expense updated.",
+      "deleted": "Expense deleted.",
+      "invalid": "Check the expense details and try again.",
+      "loadError": "Expenses could not be loaded. Try again.",
+      "loadOneError": "This expense could not be loaded. It may have been removed.",
+      "saveError": "The expense could not be saved. Try again.",
+      "deleteError": "The expense could not be deleted. Try again."
+    },
+    "deferred": {
+      "title": "Deferred Expenses",
+      "description": "Track upcoming expenses and mark them paid when settled.",
+      "localOnlyNotice": "UI preview only: deferred expense changes are held in this page and are not saved to the server.",
+      "actions": {
+        "add": "Add deferred expense",
+        "create": "Create deferred expense",
+        "saveChanges": "Save changes",
+        "cancel": "Cancel",
+        "close": "Close",
+        "view": "View details",
+        "edit": "Update",
+        "delete": "Delete",
+        "pay": "Pay",
+        "clearFilters": "Clear filters",
+        "viewNamed": "View deferred expense {name}",
+        "editNamed": "Update deferred expense {name}",
+        "deleteNamed": "Delete deferred expense {name}",
+        "payNamed": "Mark deferred expense {name} as paid"
+      },
+      "table": {
+        "deferredDate": "Deferred date",
+        "price": "Price",
+        "name": "Name",
+        "comments": "Comments",
+        "status": "Status"
+      },
+      "filter": {
+        "status": "Status",
+        "allStatuses": "All statuses",
+        "dateFrom": "Date from",
+        "dateTo": "Date to"
+      },
+      "status": {
+        "pending": "Pending",
+        "paid": "Paid"
+      },
+      "resultsCount": "{count, plural, one {{count, number, western} deferred expense} other {{count, number, western} deferred expenses}}",
+      "empty": {
+        "title": "No deferred expenses yet",
+        "description": "Add a deferred expense to keep track of upcoming payments.",
+        "noMatchesTitle": "No deferred expenses match these filters",
+        "noMatchesDescription": "Adjust or clear the selected status and date filters."
+      },
+      "form": {
+        "addTitle": "Add deferred expense",
+        "editTitle": "Update deferred expense",
+        "description": "Enter the due date and deferred expense details.",
+        "deferredDate": "Deferred date",
+        "price": "Price",
+        "pricePlaceholder": "0.00",
+        "name": "Name",
+        "namePlaceholder": "e.g. Annual insurance",
+        "comments": "Comments",
+        "commentsPlaceholder": "Optional notes",
+        "validation": {
+          "dateRequired": "Choose a valid deferred date.",
+          "priceInvalid": "Enter a price greater than zero.",
+          "nameRequired": "Enter a name."
+        }
+      },
+      "details": {
+        "description": "Deferred expense details",
+        "notAvailable": "Not available"
+      },
+      "delete": {
+        "title": "Delete deferred expense?",
+        "description": "This will permanently remove “{name}” from this page."
+      },
+      "feedback": {
+        "loading": "Loading deferred expenses…",
+        "loadError": "Deferred expenses could not be loaded.",
+        "unauthorized": "Your session has expired or you are not authorized.",
+        "saveError": "The deferred expense could not be saved.",
+        "deleteError": "The deferred expense could not be deleted.",
+        "payError": "The deferred expense could not be paid.",
+        "created": "Deferred expense created.",
+        "updated": "Deferred expense updated.",
+        "deleted": "Deferred expense deleted.",
+        "paid": "Deferred expense paid."
+      }
+    }
+  },
+  "wallets": {
+    "title": "Wallets Management",
+    "description": "Manage wallets and their types.",
+    "actions": {
+      "close": "Close",
+      "cancel": "Cancel",
+      "create": "Create",
+      "saving": "Saving…",
+      "saveChanges": "Save changes",
+      "delete": "Delete",
+      "deleting": "Deleting…",
+      "retry": "Retry",
+      "addWallet": "Add wallet",
+      "addType": "Add wallet type",
+      "clearFilters": "Clear filters",
+      "viewNamed": "View {name}",
+      "editNamed": "Edit {name}",
+      "deleteNamed": "Delete {name}"
+    },
+    "sections": {
+      "label": "Wallet management sections",
+      "wallets": "Wallets",
+      "types": "Wallet Types",
+      "transactions": "Transactions"
+    },
+    "summary": {
+      "title": "Wallet summary",
+      "wallets": "Wallets",
+      "totalBalance": "Balance on this page",
+      "totalCapacity": "Capacity on this page",
+      "availableCapacity": "Remaining capacity on this page",
+      "walletTypes": "Wallet types"
+    },
+    "search": {
+      "walletsLabel": "Search wallets",
+      "walletsPlaceholder": "Search by phone number",
+      "typesLabel": "Search wallet types",
+      "typesPlaceholder": "Search by type name"
+    },
+    "filter": {
+      "type": "Type",
+      "allTypes": "All types",
+      "allWallets": "All wallets"
+    },
+    "sort": {
+      "label": "Sort",
+      "phoneAsc": "Phone number A–Z",
+      "phoneDesc": "Phone number Z–A",
+      "balanceAsc": "Balance low to high",
+      "balanceDesc": "Balance high to low"
+    },
+    "resultsCount": "{count, plural, one {{count, number, western} result} other {{count, number, western} results}}",
+    "table": {
+      "phone": "Phone number",
+      "type": "Wallet type",
+      "balance": "Balance",
+      "actions": "Actions"
+    },
+    "typeTable": {
+      "name": "Name",
+      "capacity": "Capacity",
+      "daily": "Daily",
+      "monthly": "Monthly",
+      "walletCount": "Wallets on this page"
+    },
+    "unknownType": "Unknown wallet type",
+    "pagination": {
+      "range": "Showing {start}–{end} of {total}",
+      "rows": "Rows per page",
+      "page": "Page {page} of {pages}",
+      "previous": "Previous",
+      "next": "Next"
+    },
+    "empty": {
+      "noWalletMatches": "No matching wallets",
+      "noWallets": "No wallets yet",
+      "walletsDescription": "Add a wallet to start managing wallet balances.",
+      "noTypeMatches": "No matching wallet types",
+      "noTypes": "No wallet types yet",
+      "typesDescription": "Create a wallet type before adding a wallet.",
+      "noTransactions": "No transactions match these filters",
+      "transactionsDescription": "Try changing the wallet, type, or date filters."
+    },
+    "walletForm": {
+      "addTitle": "Add wallet",
+      "editTitle": "Edit wallet",
+      "description": "Enter the wallet contact, type, and current balance.",
+      "typeLabel": "Wallet type",
+      "selectType": "Select a wallet type",
+      "noTypes": "Create a wallet type before adding a wallet.",
+      "phoneLabel": "Phone number",
+      "phonePlaceholder": "Enter a phone number",
+      "balanceLabel": "Current balance"
+    },
+    "typeForm": {
+      "addTitle": "Add wallet type",
+      "editTitle": "Edit wallet type",
+      "description": "Set the wallet capacity and daily and monthly values.",
+      "nameLabel": "Name",
+      "capacityLabel": "Maximum capacity",
+      "dailyLimits": "Daily",
+      "monthlyLimits": "Monthly",
+      "amountLabel": "Amount",
+      "transferFees": "Transfer Fees",
+      "sameWalletFee": "Same Wallet Fee",
+      "differentWalletMinFee": "Different Wallet Minimum Fee",
+      "differentWalletMaxFee": "Different Wallet Maximum Fee"
+    },
+    "validation": {
+      "typeRequired": "Select a wallet type.",
+      "phoneRequired": "Enter a phone number.",
+      "amountInvalid": "Enter a valid amount that is zero or greater.",
+      "nameRequired": "Enter a wallet type name."
+    },
+    "details": {
+      "walletTitle": "Wallet details",
+      "typeTitle": "Wallet type details",
+      "walletDescription": "Current wallet and capacity information.",
+      "typeDescription": "Capacity and daily and monthly values for this wallet type.",
+      "capacity": "Maximum capacity",
+      "remainingCapacity": "Remaining capacity",
+      "remainingLimits": "Remaining Limits",
+      "dailyRemainingLimits": "Daily Remaining Limits",
+      "monthlyRemainingLimits": "Monthly Remaining Limits",
+      "remainingDepositAmount": "Remaining Deposit Amount",
+      "remainingTransferAmount": "Remaining Transfer Amount",
+      "notAvailable": "Not available"
+    },
+    "delete": {
+      "title": "Confirm deletion",
+      "walletDescription": "Delete wallet “{name}”? Sample transaction history will remain unchanged.",
+      "typeDescription": "Delete wallet type “{name}”?",
+      "typeInUse": "At least {count, plural, one {{count, number, western} wallet on this page uses} other {{count, number, western} wallets on this page use}} this type. Reassign or delete these wallets before deleting the type."
+    },
+    "errors": {
+      "typeInUse": "This wallet type is still assigned to one or more wallets.",
+      "walletNotFound": "The wallet no longer exists. Refresh the list and try again.",
+      "typeNotFound": "The wallet type no longer exists. Refresh the list and try again."
+    },
+    "feedback": {
+      "loadingWallets": "Loading wallets…",
+      "loadingTypes": "Loading wallet types…",
+      "loadingDetails": "Loading details…",
+      "walletsLoadError": "Wallets could not be loaded.",
+      "typesLoadError": "Wallet types could not be loaded.",
+      "detailsLoadError": "Details could not be loaded.",
+      "unauthorized": "Your session has expired. Please sign in again.",
+      "operationError": "The wallet operation could not be completed. Check the details and try again.",
+      "walletCreated": "Wallet created.",
+      "walletUpdated": "Wallet updated.",
+      "walletDeleted": "Wallet deleted.",
+      "typeCreated": "Wallet type created.",
+      "typeUpdated": "Wallet type updated.",
+      "typeDeleted": "Wallet type deleted.",
+      "saveError": "The changes could not be saved.",
+      "deleteError": "The record could not be deleted."
+    },
+    "futureActions": {
+      "deposit": "Deposit",
+      "withdraw": "Withdraw",
+      "transfer": "Transfer",
+      "walletLabel": "Source wallet",
+      "selectWallet": "Select a wallet",
+      "noWallets": "No wallets available",
+      "walletHint": "Choose a wallet from the currently loaded page before starting an operation."
+    },
+    "operationForm": {
+      "depositTitle": "Deposit",
+      "withdrawTitle": "Withdraw",
+      "transferTitle": "Transfer",
+      "depositDescription": "Enter the amount and fee to deposit into this wallet.",
+      "withdrawDescription": "Enter the amount and fee to withdraw from this wallet.",
+      "transferDescription": "Enter the amount, fee, and recipient phone number for this transfer.",
+      "phoneLabel": "Recipient phone number",
+      "phonePlaceholder": "Enter the recipient phone number",
+      "amountLabel": "Amount",
+      "transactionFeeLabel": "Transaction fee",
+      "amountInvalid": "Enter a valid amount greater than zero.",
+      "transactionFeeInvalid": "Enter a valid transaction fee of zero or more.",
+      "phoneRequired": "Enter the recipient phone number.",
+      "submit": "Submit operation"
+    },
+    "operationFeedback": {
+      "depositSuccess": "Deposit completed successfully.",
+      "withdrawSuccess": "Withdrawal completed successfully.",
+      "transferSuccess": "Transfer completed successfully. Amount sent: {send}."
+    },
+    "transactions": {
+      "apiDataNotice": "Transaction history is loaded from the backend. Transaction type is filtered on the server.",
+      "typeFilter": "Transaction type",
+      "date": "Date",
+      "wallet": "Wallet ID",
+      "type": "Type",
+      "amount": "Amount",
+      "fee": "Fee",
+      "phone": "Phone number",
+      "loading": "Loading transactions…",
+      "loadError": "Transactions could not be loaded.",
+      "detailsLoadError": "Transaction details could not be loaded.",
+      "detailsTitle": "Transaction details",
+      "detailsDescription": "Transaction information from the backend.",
+      "deleted": "Transaction deleted.",
+      "deleteError": "The transaction could not be deleted.",
+      "deleteTitle": "Delete transaction?",
+      "deleteDescription": "Delete transaction {id}? This action cannot be undone.",
+      "emptyDescription": "No transactions are available for this transaction type."
+    }
+  },
+  "productTypes": {
+    "title": "Product types",
+    "description": "Organize products into clear, reusable types.",
+    "actions": {
+      "add": "Add product type",
+      "edit": "Edit",
+      "delete": "Delete",
+      "editNamed": "Edit {name}",
+      "deleteNamed": "Delete {name}",
+      "close": "Close",
+      "cancel": "Cancel",
+      "create": "Create product type",
+      "saveChanges": "Save changes"
+    },
+    "search": {
+      "label": "Search product types",
+      "placeholder": "Search by name"
+    },
+    "resultsCount": "{count, plural, one {{count, number, western} product type} other {{count, number, western} product types}}",
+    "table": {
+      "name": "Name",
+      "id": "ID",
+      "createdAt": "Date created",
+      "actions": "Actions"
+    },
+    "empty": {
+      "noMatchesTitle": "No matching product types",
+      "noMatchesDescription": "Try another search term or clear your search.",
+      "noRecordsTitle": "No product types yet",
+      "noRecordsDescription": "Create a product type to begin organizing the product catalogue."
+    },
+    "form": {
+      "addTitle": "Add product type",
+      "editTitle": "Edit product type",
+      "description": "Enter a name for this product type.",
+      "nameLabel": "Name",
+      "namePlaceholder": "e.g. Cables & Adapters",
+      "validation": {
+        "required": "Enter a product type name."
+      }
+    },
+    "delete": {
+      "title": "Delete product type?",
+      "description": "This will remove “{name}” from the product types list. This action cannot be undone."
+    },
+    "feedback": {
+      "loading": "Loading product types…",
+      "created": "Product type created.",
+      "updated": "Product type updated.",
+      "deleted": "Product type deleted.",
+      "loadError": "Product types could not be loaded.",
+      "saveError": "The product type could not be saved.",
+      "deleteError": "The product type could not be deleted.",
+      "unauthorized": "Your session has expired. Please sign in again."
+    }
+  },
+  "products": {
+    "title": "Product Catalogue",
+    "description": "Manage the products registered in your system.",
+    "sections": {
+      "label": "Product sections",
+      "products": "Products",
+      "types": "Product types"
+    },
+    "actions": {
+      "add": "Add Product",
+      "edit": "Edit",
+      "delete": "Delete",
+      "viewNamed": "View {name}",
+      "edit": "Edit",
+      "editNamed": "Edit {name}",
+      "deleteNamed": "Delete {name}",
+      "clearFilters": "Clear filters",
+      "close": "Close",
+      "cancel": "Cancel",
+      "create": "Create product",
+      "saveChanges": "Save changes"
+    },
+    "search": {
+      "label": "Search products",
+      "placeholder": "Search by product name or serial number"
+    },
+    "filter": {
+      "label": "Product Type",
+      "allTypes": "All types"
+    },
+    "resultsCount": "{count, plural, one {{count, number, western} product} other {{count, number, western} products}}",
+    "table": {
+      "productName": "Product Name",
+      "serialNumber": "Serial Number",
+      "productType": "Product Type",
+      "actions": "Actions"
+    },
+    "unknownProductType": "Unknown product type",
+    "pagination": {
+      "showing": "Showing {start}–{end} of {total}",
+      "pageSize": "Rows per page",
+      "page": "Page {page} of {total}",
+      "previous": "Previous",
+      "next": "Next"
+    },
+    "empty": {
+      "noMatchesTitle": "No matching products",
+      "noMatchesDescription": "Try a different search or product type, or clear your filters.",
+      "noRecordsTitle": "No products yet",
+      "noRecordsDescription": "Add a product to start building your catalogue."
+    },
+    "form": {
+      "addTitle": "Add product",
+      "editTitle": "Edit product",
+      "createDescription": "Enter the product details and its serial number or barcode.",
+      "editDescription": "Update the product name and type. The serial number or barcode cannot be changed here.",
+      "nameLabel": "Product Name",
+      "namePlaceholder": "e.g. USB-C 65W Power Adapter",
+      "typeLabel": "Product Type",
+      "typePlaceholder": "Select a product type",
+      "serialNumberLabel": "Serial Number / Barcode",
+      "serialNumberPlaceholder": "Scan or enter a serial number or barcode",
+      "validation": {
+        "nameRequired": "Enter a product name.",
+        "serialNumberRequired": "Enter or scan a serial number or barcode.",
+        "typeRequired": "Select a product type.",
+        "noChanges": "Change the product name or type before saving."
+      }
+    },
+    "details": {
+      "description": "Product information"
+    },
+    "delete": {
+      "title": "Delete product?",
+      "description": "This will remove “{name}” from the product catalogue. This action cannot be undone."
+    },
+    "feedback": {
+      "loading": "Loading products…",
+      "created": "Product created.",
+      "createdSerial": "Product created. Serial number: {serialNumber}",
+      "updated": "Product updated.",
+      "deleted": "Product deleted.",
+      "loadError": "Products could not be loaded.",
+      "saveError": "The product could not be saved.",
+      "deleteError": "The product could not be deleted.",
+      "unauthorized": "Your session has expired. Please sign in again."
+    }
+  },
+  "inventory": {
+    "title": "Stock Management",
+    "description": "Manage product stock quantities and current prices.",
+    "sections": {
+      "navigationLabel": "Inventory management sections",
+      "tabs": {
+        "stock": "Stock Management",
+        "inventories": "Inventories",
+        "inventoryStocks": "Inventory Stocks"
+      },
+      "inventories": {
+        "title": "Inventories Management",
+        "description": "Create and manage the inventories used by your branches.",
+        "actions": {
+          "add": "Add Inventory",
+          "create": "Create inventory",
+          "editNamed": "Edit inventory {name}",
+          "deleteNamed": "Delete inventory {name}"
+        },
+        "table": {
+          "branchName": "Branch Name"
+        },
+        "empty": {
+          "title": "No inventories yet",
+          "description": "Add an inventory to get started."
+        },
+        "form": {
+          "addTitle": "Add Inventory",
+          "editTitle": "Edit Inventory",
+          "description": "Enter the branch name for this inventory.",
+          "branchName": "Branch Name",
+          "required": "Enter a branch name."
+        },
+        "delete": {
+          "title": "Delete inventory?",
+          "description": "This will remove “{name}” from the inventory list."
+        },
+        "feedback": {
+          "loading": "Loading inventories…",
+          "created": "Inventory created.",
+          "updated": "Inventory updated.",
+          "deleted": "Inventory deleted.",
+          "loadError": "Inventories could not be loaded.",
+          "saveError": "The inventory could not be saved.",
+          "deleteError": "The inventory could not be deleted."
+        }
+      },
+      "inventoryStocks": {
+        "title": "Inventory Stocks",
+        "description": "Manage stock assignments within a selected inventory.",
+        "actions": {
+          "add": "Add Stock to Inventory",
+          "create": "Add stock",
+          "editNamed": "Edit inventory stock {name}",
+          "deleteNamed": "Remove inventory stock {name}"
+        },
+        "filter": {
+          "inventory": "Inventory",
+          "selectInventory": "Select an inventory"
+        },
+        "search": {
+          "label": "Search inventory stock",
+          "placeholder": "Search by serial number"
+        },
+        "resultsCount": "{count} stock assignments in {inventory}",
+        "table": {
+          "product": "Product",
+          "notAvailable": "Not available"
+        },
+        "empty": {
+          "selectTitle": "Select an inventory",
+          "selectDescription": "Choose an inventory to view and manage its stocks.",
+          "noMatchesTitle": "No matching inventory stocks",
+          "noMatchesDescription": "Try another serial number or status.",
+          "noRecordsTitle": "No stocks in this inventory",
+          "noRecordsDescription": "Add a stock record to this inventory to get started."
+        },
+        "form": {
+          "addTitle": "Add Stock to Inventory",
+          "editTitle": "Update Inventory Stock",
+          "addDescription": "Assign an existing stock record to the selected inventory.",
+          "editDescription": "Update the status of this inventory stock assignment.",
+          "stock": "In-stock item",
+          "selectStock": "Select an in-stock item",
+          "loadingStocks": "Loading in-stock items…",
+          "noAvailableStocks": "There are no in-stock items available to assign.",
+          "selectStockRequired": "Select an in-stock item.",
+          "stockQuantity": "{quantity} available",
+          "quantity": "Inventory Quantity",
+          "validation": "Enter a whole number quantity of zero or greater."
+        },
+        "delete": {
+          "title": "Remove stock from inventory?",
+          "description": "This will remove the assignment for serial number “{serial}”."
+        },
+        "feedback": {
+          "loading": "Loading inventory stocks…",
+          "created": "Stock added to inventory.",
+          "updated": "Inventory stock updated.",
+          "deleted": "Stock removed from inventory.",
+          "loadError": "Inventory stocks could not be loaded.",
+          "inventoriesError": "Inventories could not be loaded.",
+          "availableStocksError": "In-stock items could not be loaded.",
+          "saveError": "The inventory stock could not be saved.",
+          "deleteError": "The inventory stock could not be removed."
+        }
+      }
+    },
+    "actions": {
+      "add": "Add Stock",
+      "view": "View",
+      "viewNamed": "View stock for {name}",
+      "editNamed": "Edit stock for {name}",
+      "deleteNamed": "Delete stock for {name}",
+      "edit": "Edit",
+      "delete": "Delete",
+      "clearFilters": "Clear filters",
+      "close": "Close",
+      "cancel": "Cancel",
+      "retry": "Retry",
+      "create": "Add stock",
+      "saveChanges": "Save changes"
+    },
+    "search": {
+      "label": "Search stock",
+      "placeholder": "Search by exact product serial number",
+      "localNote": "Serial-number search uses the stock search endpoint.",
+      "statusFilterNote": "The stock search endpoint does not return a status, so status filtering applies to the inventory list only."
+    },
+    "filter": {
+      "product": "Product",
+      "allProducts": "All products",
+      "status": "Status",
+      "allStatuses": "All statuses"
+    },
+    "status": {
+      "in-stock": "In stock",
+      "out-of-stock": "Out of stock",
+      "concluding": "Low stock"
+    },
+    "resultsCount": "{count, plural, one {{count, number, western} stock record} other {{count, number, western} stock records}}",
+    "table": {
+      "product": "Product",
+      "serialNumber": "Serial Number",
+      "quantity": "Quantity",
+      "status": "Status",
+      "sellingPrice": "Selling Price",
+      "wholesalePrice": "Wholesale Price",
+      "purchasePrice": "Purchase Price",
+      "view": "View",
+      "actions": "Actions"
+    },
+    "pagination": {
+      "showing": "Showing {start}–{end} of {total}",
+      "pageSize": "Rows per page",
+      "page": "Page {page} of {total}",
+      "previous": "Previous",
+      "next": "Next"
+    },
+    "empty": {
+      "noMatchesTitle": "No matching stock records",
+      "noMatchesDescription": "Try another search or product, or clear your filters.",
+      "noRecordsTitle": "No stock records yet",
+      "noRecordsDescription": "Add stock to a product to get started."
+    },
+    "form": {
+      "addTitle": "Add stock",
+      "editTitle": "Edit stock",
+      "addDescription": "Record a stock purchase and its supplier details.",
+      "editDescription": "Update stock quantity or current per-piece prices.",
+      "product": "Product",
+      "selectProduct": "Select a product",
+      "quantity": "Total Quantity",
+      "purchasePrice": "Batch Purchase Price",
+      "sellingPrice": "Batch Selling Price per Piece",
+      "wholesalePrice": "Batch Wholesale Price per Piece",
+      "supplier": "Supplier",
+      "selectSupplier": "Select a supplier",
+      "depositAmount": "Supplier Deposit Amount",
+      "nextDepositAmount": "Supplier Next Deposit Amount",
+      "nextDepositDate": "Next Deposit Date",
+      "comments": "Comments",
+      "commentsPlaceholder": "Add a note about this stock purchase",
+      "currentSellingPrice": "Current Selling Price per Piece",
+      "currentWholesalePrice": "Current Wholesale Price per Piece",
+      "currentPurchasePrice": "Current Purchase Price per Piece",
+      "validation": {
+        "required": "This field is required.",
+        "productRequired": "Select a product from the catalogue.",
+        "productSerialRequired": "The selected product has no serial number.",
+        "supplierRequired": "Select a supplier.",
+        "dateRequired": "Choose the next deposit date and time.",
+        "dateInvalid": "Enter a valid date and time.",
+        "commentsRequired": "Enter a comment for this stock record.",
+        "nonNegative": "Enter a valid number that is zero or greater.",
+        "integerRequired": "Enter a whole number for quantity."
+      }
+    },
+    "details": {
+      "description": "Stock and current product price details",
+      "productId": "Product Identifier",
+      "notAvailable": "Not available"
+    },
+    "delete": {
+      "title": "Delete stock record?",
+      "description": "This will remove the stock record for “{name}”. This action cannot be undone."
+    },
+    "feedback": {
+      "loading": "Loading inventory…",
+      "searching": "Searching by serial number…",
+      "loadingLookups": "Loading products and suppliers…",
+      "loadingDetails": "Loading stock details…",
+      "created": "Stock record added.",
+      "updated": "Stock record updated.",
+      "deleted": "Stock record deleted.",
+      "loadError": "Inventory could not be loaded.",
+      "searchError": "Stock could not be searched.",
+      "productsLoadError": "Products could not be loaded.",
+      "suppliersLoadError": "Suppliers could not be loaded.",
+      "detailsError": "Stock details could not be loaded.",
+      "saveError": "The stock record could not be saved.",
+      "deleteError": "The stock record could not be deleted.",
+      "unauthorized": "Your session has expired. Please sign in again."
+    }
+  },
+  "stockHistory": {
+    "title": "Stock History",
+    "description": "Review previous stock entries, products, and supplier details.",
+    "actions": {
+      "view": "View",
+      "viewDetails": "View details",
+      "viewNamed": "View history details for {name}",
+      "clearFilters": "Clear filters",
+      "close": "Close",
+      "retry": "Retry"
+    },
+    "search": {
+      "label": "Search stock history",
+      "placeholder": "Search by product name",
+      "localNote": "Search applies only to records on the currently loaded page."
+    },
+    "filter": {
+      "product": "Product",
+      "allProducts": "All products"
+    },
+    "resultsCount": "{count, plural, one {{count, number, western} history record} other {{count, number, western} history records}}",
+    "table": {
+      "product": "Product",
+      "supplier": "Supplier",
+      "date": "Date",
+      "quantity": "Quantity",
+      "batchSellingPrice": "Batch Selling Price",
+      "batchPurchasePrice": "Batch Purchase Price",
+      "batchWholesalePrice": "Batch Wholesale Price",
+      "profitMargin": "Profit Margin",
+      "actions": "Actions"
+    },
+    "pagination": {
+      "showing": "Showing {start}–{end} of {total}",
+      "pageSize": "Rows per page",
+      "page": "Page {page} of {total}",
+      "previous": "Previous",
+      "next": "Next"
+    },
+    "empty": {
+      "noMatchesTitle": "No matching history records",
+      "noMatchesDescription": "Try another product name or filter, or clear your filters.",
+      "noRecordsTitle": "No stock history yet",
+      "noRecordsDescription": "Stock entries will appear here when available."
+    },
+    "details": {
+      "description": "Stock history record details",
+      "productSection": "Product information",
+      "productId": "Product ID",
+      "supplierSection": "Supplier information",
+      "supplierPhone": "Supplier Phone Number",
+      "entrySection": "Stock entry information",
+      "notAvailable": "Not available"
+    },
+    "feedback": {
+      "loading": "Loading stock history…",
+      "loadingProducts": "Loading products…",
+      "loadingDetails": "Loading history details…",
+      "loadError": "Stock history could not be loaded.",
+      "productsError": "Products could not be loaded for filtering.",
+      "detailsError": "Stock history details could not be loaded.",
+      "unauthorized": "Your session has expired. Please sign in again."
+    }
+  },
+  "suppliers": {
+    "title": "Supplier Management",
+    "description": "Manage supplier contact details and account information.",
+    "actions": {
+      "add": "Add Supplier",
+      "view": "View",
+      "edit": "Edit",
+      "delete": "Delete",
+      "viewNamed": "View {name}",
+      "editNamed": "Edit {name}",
+      "deleteNamed": "Delete {name}",
+      "clearFilter": "Clear filter",
+      "close": "Close",
+      "cancel": "Cancel",
+      "create": "Create supplier",
+      "saveChanges": "Save changes",
+      "retry": "Retry"
+    },
+    "search": {
+      "label": "Search supplier phone numbers",
+      "placeholder": "Filter by phone number"
+    },
+    "resultsCount": "{count, plural, one {{count, number, western} supplier} other {{count, number, western} suppliers}}",
+    "table": {
+      "name": "Supplier Name",
+      "phoneNumber": "Phone Number",
+      "actions": "Actions"
+    },
+    "pagination": {
+      "showing": "Showing {start}–{end} of {total}",
+      "pageSize": "Rows per page",
+      "page": "Page {page} of {total}",
+      "previous": "Previous",
+      "next": "Next"
+    },
+    "empty": {
+      "noMatchesTitle": "No matching suppliers",
+      "noMatchesDescription": "Try a different phone number or clear the filter.",
+      "noSuppliersTitle": "No suppliers yet",
+      "noSuppliersDescription": "Add a supplier to make it available in stock records."
+    },
+    "form": {
+      "addTitle": "Add supplier",
+      "editTitle": "Edit supplier",
+      "description": "Enter the supplier contact details.",
+      "nameLabel": "Supplier Name",
+      "namePlaceholder": "e.g. Cairo Distribution Co.",
+      "phoneNumberLabel": "Phone Number",
+      "phoneNumberPlaceholder": "Enter a phone number",
+      "validation": {
+        "nameRequired": "Enter a supplier name.",
+        "phoneRequired": "Enter a phone number."
+      }
+    },
+    "details": {
+      "description": "Supplier and account information",
+      "defferedAmount": "Deferred Amount"
+    },
+    "delete": {
+      "title": "Delete supplier?",
+      "description": "This will remove “{name}” from the supplier list. This action cannot be undone."
+    },
+    "states": {
+      "loading": "Loading suppliers…",
+      "loadError": "Suppliers could not be loaded. Try again.",
+      "operationError": "The supplier operation could not be completed. Try again.",
+      "detailsError": "Supplier details could not be loaded. Try again.",
+      "unauthorized": "Your session has expired. Please sign in again."
+    },
+    "feedback": {
+      "created": "Supplier created.",
+      "updated": "Supplier updated.",
+      "deleted": "Supplier deleted."
+    }
+  },
+  "supplierRecords": {
+    "depositTitle": "Supplier Deposit Dates",
+    "depositDescription": "Review and manage scheduled supplier deposits.",
+    "transactionTitle": "Supplier Transactions",
+    "transactionDescription": "Record and review payments made to suppliers.",
+    "actions": {
+      "addDeposit": "Add Deposit Date",
+      "addTransaction": "Add Transaction",
+      "view": "View",
+      "edit": "Edit",
+      "delete": "Delete",
+      "viewNamed": "View record for {name}",
+      "editNamed": "Edit record for {name}",
+      "deleteNamed": "Delete record for {name}",
+      "clearFilter": "Clear filter",
+      "retry": "Retry",
+      "close": "Close",
+      "cancel": "Cancel",
+      "create": "Create",
+      "saveChanges": "Save changes"
+    },
+    "filters": {
+      "allSuppliers": "All suppliers"
+    },
+    "fields": {
+      "supplier": "Supplier",
+      "phoneNumber": "Phone number",
+      "depositAmount": "Deposit amount",
+      "depositDate": "Deposit date",
+      "nextDeposit": "Next deposit",
+      "transferredAmount": "Transferred amount",
+      "timestamp": "Recorded at",
+      "comments": "Comments",
+      "actions": "Actions"
+    },
+    "details": {
+      "notAvailable": "Not available"
+    },
+    "form": {
+      "selectSupplier": "Select a supplier",
+      "selectNextDeposit": "Select a scheduled deposit",
+      "noNextDeposits": "No scheduled deposits for this supplier"
+    },
+    "depositForm": {
+      "createTitle": "Add deposit date",
+      "editTitle": "Edit deposit date",
+      "description": "Enter the deposit amount and scheduled date."
+    },
+    "transactionForm": {
+      "createTitle": "Add supplier transaction",
+      "editTitle": "Edit supplier transaction",
+      "description": "Enter the payment amount and optional comments."
+    },
+    "depositDetails": {
+      "title": "Deposit date details"
+    },
+    "transactionDetails": {
+      "title": "Supplier transaction details"
+    },
+    "validation": {
+      "supplierRequired": "Select a supplier.",
+      "amountRequired": "Enter a valid amount.",
+      "dateRequired": "Select a deposit date.",
+      "dateInvalid": "Enter a valid deposit date.",
+      "nextDepositRequired": "Select a scheduled deposit."
+    },
+    "resultsCount": "{count, plural, one {{count, number, western} record} other {{count, number, western} records}}",
+    "pagination": {
+      "showing": "Showing {start}–{end} of {total}",
+      "pageSize": "Rows per page",
+      "page": "Page {page} of {total}",
+      "previous": "Previous",
+      "next": "Next"
+    },
+    "empty": {
+      "title": "No records yet",
+      "description": "Records will appear here after they are created.",
+      "filteredTitle": "No matching records",
+      "filteredDescription": "Try another supplier or clear the filter."
+    },
+    "delete": {
+      "title": "Delete record?",
+      "depositDescription": "This will remove the deposit date for {supplier}. This action cannot be undone.",
+      "transactionDescription": "This will remove the transaction for {supplier}. This action cannot be undone."
+    },
+    "feedback": {
+      "loading": "Loading supplier records…",
+      "loadError": "Supplier records could not be loaded.",
+      "suppliersError": "Supplier options could not be loaded.",
+      "saveError": "The supplier record could not be saved.",
+      "deleteError": "The supplier record could not be deleted.",
+      "unauthorized": "Your session has expired. Please sign in again.",
+      "depositCreated": "Deposit date created.",
+      "depositUpdated": "Deposit date updated.",
+      "depositDeleted": "Deposit date deleted.",
+      "transactionCreated": "Supplier transaction created.",
+      "transactionUpdated": "Supplier transaction updated.",
+      "transactionDeleted": "Supplier transaction deleted."
+    }
+  },
+  "branchInventory": {
+    "title": "Branch Inventory",
+    "description": "Review stock quantities held by each branch.",
+    "actions": {
+      "retry": "Retry",
+      "view": "View",
+      "viewNamed": "View {name}",
+      "edit": "Edit",
+      "editNamed": "Edit {name}",
+      "deleteNamed": "Delete {name}",
+      "close": "Close",
+      "cancel": "Cancel",
+      "save": "Save",
+      "delete": "Delete"
+    },
+    "search": {
+      "label": "Search branch stock",
+      "placeholder": "Search by exact product serial number"
+    },
+    "filter": {
+      "branch": "Branch",
+      "status": "Status",
+      "allStatuses": "All statuses",
+      "allBranches": "All branches",
+      "selectBranch": "Select a branch",
+      "selectBranchPrompt": "Select a branch to view its inventory.",
+      "noBranchesAvailable": "No branches are available."
+    },
+    "resultsCount": "{count, plural, one {{count, number, western} product} other {{count, number, western} products}}",
+    "status": {
+      "in-stock": "In stock",
+      "out-of-stock": "Out of stock",
+      "concluding": "Low stock"
+    },
+    "table": {
+      "product": "Product",
+      "serialNumber": "Serial Number",
+      "quantity": "Branch quantity",
+      "status": "Status",
+      "view": "View",
+      "actions": "Actions"
+    },
+    "pagination": {
+      "showing": "Showing {start}–{end} of {total}",
+      "pageSize": "Rows per page",
+      "page": "Page {page} of {total}",
+      "previous": "Previous",
+      "next": "Next"
+    },
+    "empty": {
+      "title": "No branch inventory found",
+      "description": "Inventory transferred to this branch will appear here."
+    },
+    "form": {
+      "title": "Update branch quantity",
+      "validation": {
+        "quantity": "Enter a non-negative whole number."
+      }
+    },
+    "details": {
+      "description": "Product and branch quantity details",
+      "productType": "Product Type",
+      "notAvailable": "Not available"
+    },
+    "delete": {
+      "title": "Delete branch inventory record?",
+      "description": "This will remove the branch inventory record for “{name}”. This action cannot be undone."
+    },
+    "feedback": {
+      "loading": "Loading branch inventory…",
+      "searching": "Searching branch stock…",
+      "searchError": "Branch stock could not be searched.",
+      "loadingDetails": "Loading inventory details…",
+      "loadError": "Branch inventory could not be loaded.",
+      "branchesError": "Branches could not be loaded.",
+      "detailsError": "Branch inventory details could not be loaded.",
+      "updateError": "Branch inventory could not be updated.",
+      "deleteError": "Branch inventory could not be deleted.",
+      "updated": "Branch inventory updated.",
+      "deleted": "Branch inventory deleted.",
+      "unauthorized": "Your session has expired. Please sign in again."
+    },
+    "sections": {
+      "label": "Branch inventory sections",
+      "inventory": "Branch stock",
+      "transferHistory": "Transfer history"
+    },
+    "transferHistory": {
+      "title": "Branch stock transfer history",
+      "description": "Review transfers from this branch to other branches or inventories.",
+      "localOnlyNotice": "UI preview only: transfer history changes are held in this page and are not sent to the server.",
+      "actions": {
+        "toBranch": "Transfer to branch",
+        "toInventory": "Transfer to inventory",
+        "create": "Create transfer",
+        "clearFilters": "Clear filters",
+        "editNamed": "Update transfer for {name}",
+        "deleteNamed": "Delete transfer for {name}",
+        "mutationsUnavailable": "Transfer history cannot be updated or deleted through the available API."
+      },
+      "filter": {
+        "targetType": "Target type",
+        "allTargetTypes": "All target types",
+        "source": "Source",
+        "allSources": "All sources",
+        "target": "Target",
+        "allTargets": "All targets",
+        "stock": "Stock",
+        "allStocks": "All stocks"
+      },
+      "targetType": {
+        "branch": "Branch",
+        "inventory": "Inventory"
+      },
+      "table": {
+        "source": "Source",
+        "target": "Target",
+        "targetType": "Target type",
+        "stock": "Stock",
+        "quantity": "Quantity"
+      },
+      "resultsCount": "{count, plural, one {{count, number, western} transfer} other {{count, number, western} transfers}}",
+      "pagination": {
+        "showing": "Showing {start}–{end} of {total}",
+        "pageSize": "Rows per page",
+        "page": "Page {page} of {total}",
+        "previous": "Previous",
+        "next": "Next"
+      },
+      "empty": {
+        "title": "No transfers found",
+        "description": "Create a branch stock transfer to see it listed here.",
+        "filteredDescription": "No transfers match the selected filters."
+      },
+      "form": {
+        "createTitle": {
+          "branch": "Transfer stock to a branch",
+          "inventory": "Transfer stock to an inventory"
+        },
+        "createDescription": {
+          "branch": "Choose a destination branch, branch stock, and quantity.",
+          "inventory": "Choose a destination inventory, branch stock, and quantity."
+        },
+        "editTitle": "Update branch stock transfer",
+        "editDescription": "Update the destination, stock, or transfer quantity.",
+        "userTarget": "Destination",
+        "selectTarget": {
+          "branch": "Select a branch",
+          "inventory": "Select an inventory"
+        },
+        "stock": "Branch stock",
+        "selectStock": "Select branch stock",
+        "selectStockForQuantity": "Select a stock item to see its available quantity.",
+        "availableQuantity": "Available quantity to transfer: {quantity}",
+        "quantity": "Quantity",
+        "quantityPlaceholder": "Enter quantity",
+        "validation": {
+          "targetRequired": "Select a destination.",
+          "stockRequired": "Select branch stock.",
+          "quantityInvalid": "Enter a positive whole number.",
+          "quantityExceedsAvailable": "Quantity cannot exceed the available {quantity}."
+        }
+      },
+      "delete": {
+        "title": "Delete this transfer?",
+        "description": "This will remove the local transfer of “{stock}” to “{target}”."
+      },
+      "feedback": {
+        "loadingOptions": "Loading branches, inventories, and branch stock…",
+        "created": "Stock transfer created.",
+        "createError": "The stock transfer could not be created.",
+        "mutationsUnavailable": "Branch transfer history supports listing and creation only; update and delete endpoints are not available.",
+        "optionsError": "Transfer form options could not be loaded.",
+        "unauthorized": "Your session has expired. Please sign in again.",
+        "selectSource": "Select a source branch before creating a transfer.",
+        "invalidOptions": "Choose a valid destination and stock item.",
+        "createdLocally": "Transfer added to this page only; it has not been sent to the server.",
+        "updatedLocally": "Transfer updated on this page only; it has not been sent to the server.",
+        "deletedLocally": "Transfer removed from this page only."
+      }
+    }
+  },
+  "branchManagement": {
+    "title": "Branch Management",
+    "description": "Manage the branches available in your system.",
+    "sections": {
+      "label": "Branch management sections",
+      "branches": "Branches",
+      "supplies": "Supply history"
+    },
+    "actions": {
+      "add": "Add Branch",
+      "supply": "Supply",
+      "supplying": "Supplying…",
+      "view": "View",
+      "edit": "Edit",
+      "delete": "Delete",
+      "viewNamed": "View {name}",
+      "editNamed": "Edit {name}",
+      "deleteNamed": "Delete {name}",
+      "close": "Close",
+      "cancel": "Cancel",
+      "create": "Create branch",
+      "saveChanges": "Save changes",
+      "retry": "Retry"
+    },
+    "resultsCount": "{count, plural, one {{count, number, western} branch} other {{count, number, western} branches}}",
+    "table": {
+      "name": "Branch Name",
+      "actions": "Actions"
+    },
+    "empty": {
+      "title": "No branches yet",
+      "description": "Add a branch to make it available across your system."
+    },
+    "form": {
+      "addTitle": "Add branch",
+      "editTitle": "Edit branch",
+      "description": "Enter a name for this branch.",
+      "nameLabel": "Branch Name",
+      "namePlaceholder": "e.g. Downtown Cairo Branch",
+      "validation": {
+        "required": "Enter a branch name."
+      }
+    },
+    "details": {
+      "description": "Branch information",
+      "id": "Branch ID",
+      "loadError": "Branch details could not be loaded. Try again.",
+      "supply": {
+        "title": "Sales and maintenance statistics",
+        "description": "Supply values reported for this branch.",
+        "sales": "Receipts and sales",
+        "maintenance": "Maintenance",
+        "receiptsTotal": "Receipts total",
+        "salesTotal": "Sales total",
+        "maintenanceSum": "Maintenance sum",
+        "maintenanceTotal": "Maintenance total",
+        "timestamp": "Supply timestamp",
+        "loading": "Loading supply data…",
+        "unavailable": "Supply data is not available for this branch.",
+        "missingTimestamp": "Timestamp is not available."
+      }
+    },
+    "delete": {
+      "title": "Delete branch?",
+      "description": "This will remove “{name}” from the branch list. This action cannot be undone."
+    },
+    "states": {
+      "loading": "Loading branches…",
+      "loadError": "Branches could not be loaded. Try again.",
+      "operationError": "The branch could not be updated. Try again.",
+      "unauthorized": "Your session has expired. Please sign in again."
+    },
+    "feedback": {
+      "created": "Branch created.",
+      "updated": "Branch updated.",
+      "deleted": "Branch deleted.",
+      "supplied": "Branch supply snapshot created."
+    },
+    "supplies": {
+      "title": "Branch supplies history",
+      "description": "Review supply and maintenance records by branch.",
+      "actions": {
+        "view": "View details",
+        "edit": "Update",
+        "delete": "Delete",
+        "clearFilters": "Clear filters",
+        "viewNamed": "View supply for {name}",
+        "editNamed": "Update supply for {name}",
+        "deleteNamed": "Delete supply for {name}"
+      },
+      "table": {
+        "receiptsTotal": "Receipts total",
+        "salesTotal": "Sales total",
+        "maintenanceSum": "Maintenance sum",
+        "maintenanceTotal": "Maintenance total",
+        "branch": "Branch",
+        "timestamp": "Date and time"
+      },
+      "filter": {
+        "branch": "Branch",
+        "allBranches": "All branches",
+        "dateFrom": "Date from",
+        "dateTo": "Date to"
+      },
+      "resultsCount": "{count, plural, one {{count, number, western} supply record} other {{count, number, western} supply records}}",
+      "pagination": {
+        "showing": "Showing {start}–{end} of {total}",
+        "pageSize": "Rows per page",
+        "page": "Page {page} of {total}",
+        "previous": "Previous",
+        "next": "Next"
+      },
+      "empty": {
+        "title": "No supply records yet",
+        "description": "Supply snapshots created from branch details appear here.",
+        "filteredDescription": "No supply records match the selected filters."
+      },
+      "form": {
+        "editTitle": "Update branch supply",
+        "description": "Update the totals for this supply snapshot. Its branch and timestamp are fixed.",
+        "selectBranch": "Select a branch",
+        "validation": {
+          "required": "Choose a branch, a valid timestamp, and non-negative values for all totals."
+        }
+      },
+      "details": {
+        "description": "Branch supply totals and timestamp"
+      },
+      "delete": {
+        "title": "Delete supply record?",
+        "description": "This will delete the supply record for “{branch}” from the server."
+      },
+      "feedback": {
+        "loading": "Loading branch supplies…",
+        "loadError": "Branch supply history could not be loaded.",
+        "unauthorized": "Your session has expired. Please sign in again.",
+        "updateError": "The supply record could not be updated.",
+        "deleteError": "The supply record could not be deleted.",
+        "updated": "Supply record updated.",
+        "deleted": "Supply record deleted."
+      }
+    }
+  },
+  "employees": {
+    "title": "Employee Management",
+    "description": "Manage employee accounts and review your own session.",
+    "sections": {
+      "label": "Employee management sections",
+      "employees": "Employees",
+      "sessions": "Employee sessions",
+      "sessionHistory": "Session history",
+      "ownSession": "My session"
+    },
+    "actions": {
+      "add": "Add Employee",
+      "view": "View",
+      "edit": "Edit",
+      "delete": "Delete",
+      "activate": "Activate",
+      "deactivate": "Deactivate",
+      "regeneratePassword": "Regenerate password",
+      "viewNamed": "View {name}",
+      "editNamed": "Edit {name}",
+      "deleteNamed": "Delete {name}",
+      "activateNamed": "Activate {name}",
+      "deactivateNamed": "Deactivate {name}",
+      "regeneratePasswordNamed": "Regenerate password for {name}",
+      "clearFilters": "Clear filters",
+      "close": "Close",
+      "cancel": "Cancel",
+      "create": "Create employee",
+      "save": "Save",
+      "saving": "Saving…",
+      "deleting": "Deleting…",
+      "saveChanges": "Save changes",
+      "retry": "Retry"
+    },
+    "filters": {
+      "branch": "Branch",
+      "allBranches": "All branches",
+      "role": "Role",
+      "allRoles": "All roles",
+      "status": "Status",
+      "allStatuses": "All statuses"
+    },
+    "roles": {
+      "admin": "Admin",
+      "inventory-man": "Inventory Manager",
+      "cashier": "Cashier",
+      "salesman": "Salesman",
+      "sales-man": "Sales Man"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "resultsCount": "{count, plural, one {{count, number, western} employee} other {{count, number, western} employees}}",
+    "table": {
+      "name": "Name",
+      "email": "Email",
+      "role": "Role",
+      "branch": "Branch",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "sessions": {
+      "title": "Employee sessions",
+      "description": "Current session status for employees.",
+      "routeUnavailable": "The backend currently uses the session-history route for both history and current sessions. A distinct current-session endpoint is needed before this list can be populated.",
+      "table": {
+        "employee": "Employee name",
+        "status": "Status",
+        "timestamp": "Time"
+      },
+      "status": {
+        "open": "Open",
+        "close": "Closed"
+      },
+      "notStartedYet": "Not started yet",
+      "empty": "No employee sessions are available."
+    },
+    "sessionHistory": {
+      "title": "Employee session history",
+      "description": "Review and manage previous employee sessions.",
+      "table": {
+        "employee": "Employee name",
+        "start": "Start",
+        "end": "End"
+      },
+      "actions": {
+        "update": "Update",
+        "updateNamed": "Update session for {name}",
+        "delete": "Delete",
+        "deleteNamed": "Delete session for {name}"
+      },
+      "empty": "No employee session history is available.",
+      "loadError": "Employee session history could not be loaded.",
+      "updated": "Employee session history updated.",
+      "deleted": "Employee session history deleted.",
+      "updateError": "The session history record could not be updated.",
+      "deleteError": "The session history record could not be deleted.",
+      "editTitle": "Update employee session",
+      "editDescription": "Update the start and end times for {name}.",
+      "deleteTitle": "Delete employee session?",
+      "deleteDescription": "Delete the session history record for {name}?",
+      "validation": {
+        "required": "Enter a start time, an end time, or both.",
+        "invalid": "Enter valid session dates."
+      }
+    },
+    "ownSession": {
+      "title": "My employee session",
+      "description": "Open or close your work session and review its elapsed time.",
+      "actions": {
+        "open": "Open session",
+        "close": "Close session"
+      },
+      "elapsedTime": "Time elapsed",
+      "noRunningSession": "There isn't any running session.",
+      "yourSessionStartedAt": "Your session has started at {start}.",
+      "beforeSix": "Session time is not before 6 AM.",
+      "afterEleven": "Session time is not before 11 AM.",
+      "serverActionsUnavailable": "Session information is unavailable until you sign in.",
+      "scheduleErrorsReturnedByServer": "The server will report if a session cannot be opened because of its allowed time window.",
+      "loadError": "Your session could not be loaded.",
+      "operationError": "The session action could not be completed.",
+      "loading": "Loading your session…"
+    },
+    "pagination": {
+      "showing": "Showing {start}–{end} of {total}",
+      "pageSize": "Rows per page",
+      "page": "Page {page} of {total}",
+      "previous": "Previous",
+      "next": "Next"
+    },
+    "empty": {
+      "noMatchesTitle": "No matching employees",
+      "noMatchesDescription": "Try different filters or clear your filters.",
+      "noEmployeesTitle": "No employees yet",
+      "noEmployeesDescription": "Add an employee to manage access to your system."
+    },
+    "form": {
+      "addTitle": "Add employee",
+      "editTitle": "Edit employee",
+      "createDescription": "Enter the employee details and choose their role.",
+      "editDescription": "Update the employee name, role, or branch assignment.",
+      "name": "Name",
+      "namePlaceholder": "Enter employee name",
+      "role": "Role",
+      "selectRole": "Select a role",
+      "branch": "Branch",
+      "selectBranch": "Select a branch",
+      "validation": {
+        "nameRequired": "Enter an employee name.",
+        "roleRequired": "Select an employee role.",
+        "branchRequired": "Select a branch for this role."
+      }
+    },
+    "details": {
+      "description": "Employee account and assignment details",
+      "id": "Employee ID"
+    },
+    "delete": {
+      "title": "Delete employee?",
+      "description": "This will remove “{name}” from the employee list. This action cannot be undone."
+    },
+    "password": {
+      "confirmTitle": "Regenerate password?",
+      "confirmDescription": "A new password will be generated for {name}. The current password will no longer work."
+    },
+    "credentials": {
+      "title": "Employee credentials",
+      "description": "These backend-issued credentials are displayed only once. Store them securely before closing.",
+      "email": "Email",
+      "password": "Temporary password",
+      "oneTimeNotice": "The password will not be shown again after you close this panel."
+    },
+    "notAvailable": "Not assigned",
+    "states": {
+      "loading": "Loading employees…",
+      "loadError": "Employees could not be loaded. Try again.",
+      "operationError": "The employee operation could not be completed. Try again.",
+      "unauthorized": "Your session has expired or you are not authorized. Sign in again.",
+      "branchesError": "Branches could not be loaded for employee assignments.",
+      "detailsError": "Employee details could not be loaded. Try again.",
+      "detailsLoading": "Loading employee details…"
+    },
+    "feedback": {
+      "created": "Employee created.",
+      "updated": "Employee updated.",
+      "deleted": "Employee deleted.",
+      "activated": "Employee activated.",
+      "deactivated": "Employee deactivated.",
+      "passwordRegenerated": "Employee password regenerated."
+    }
+  },
+  "transfers": {
+    "title": "Inventory Transfers",
+    "description": "Manage transfers from central inventory to your branches.",
+    "actions": {
+      "new": "New Transfer",
+      "view": "View",
+      "edit": "Edit",
+      "delete": "Delete",
+      "viewNamed": "View transfer for {name}",
+      "editNamed": "Edit transfer for {name}",
+      "deleteNamed": "Delete transfer for {name}",
+      "clearFilters": "Clear filters",
+      "close": "Close",
+      "cancel": "Cancel",
+      "create": "Create transfer",
+      "saveChanges": "Save changes",
+      "retry": "Retry"
+    },
+    "filter": {
+      "branch": "Branch",
+      "allBranches": "All branches",
+      "product": "Product",
+      "allProducts": "All products"
+    },
+    "resultsCount": "{count, plural, one {{count, number, western} transfer} other {{count, number, western} transfers}}",
+    "table": {
+      "branch": "Branch",
+      "product": "Product",
+      "timestamp": "Transfer date",
+      "quantity": "Quantity",
+      "actions": "Actions"
+    },
+    "pagination": {
+      "showing": "Showing {start}–{end} of {total}",
+      "pageSize": "Rows per page",
+      "page": "Page {page} of {total}",
+      "previous": "Previous",
+      "next": "Next"
+    },
+    "empty": {
+      "noMatchesTitle": "No matching transfers",
+      "noMatchesDescription": "Try another branch or product, or clear your filters.",
+      "noTransfersTitle": "No transfers yet",
+      "noTransfersDescription": "Create a transfer from central inventory to a branch."
+    },
+    "form": {
+      "createTitle": "New transfer",
+      "editTitle": "Edit transfer",
+      "createDescription": "Select a branch, product, and quantity to transfer.",
+      "editDescription": "Update the branch, product, or quantity for this transfer.",
+      "branch": "Branch",
+      "selectBranch": "Select a branch",
+      "product": "Product",
+      "selectProduct": "Select a product",
+      "availableQuantity": "Available quantity to transfer: {quantity}",
+      "loadingAvailableQuantity": "Loading available quantity…",
+      "availableQuantityError": "Available quantity could not be loaded.",
+      "quantity": "Quantity",
+      "quantityPlaceholder": "Enter a whole number greater than zero",
+      "summaryTitle": "Transfer summary",
+      "validation": {
+        "branchRequired": "Select a branch.",
+        "productRequired": "Select a product.",
+        "quantityRequired": "Enter a quantity.",
+        "quantityInvalid": "Quantity must be a positive whole number."
+      }
+    },
+    "details": {
+      "description": "Transfer information",
+      "branchId": "Branch ID",
+      "productId": "Product ID",
+      "notAvailable": "Not available"
+    },
+    "delete": {
+      "title": "Delete transfer?",
+      "description": "This will remove the transfer of “{product}” to “{branch}”. This action cannot be undone."
+    },
+    "feedback": {
+      "created": "Transfer created.",
+      "updated": "Transfer updated.",
+      "deleted": "Transfer deleted.",
+      "loading": "Loading transfers…",
+      "loadingOptions": "Loading branches and products…",
+      "loadingDetails": "Loading transfer details…",
+      "loadError": "Transfers could not be loaded.",
+      "optionsError": "Branch or product options could not be loaded.",
+      "detailsError": "Transfer details could not be loaded.",
+      "saveError": "The transfer could not be saved.",
+      "deleteError": "The transfer could not be deleted.",
+      "unauthorized": "Your session has expired. Sign in again."
+    }
+  },
+  "designSystem": {
+    "eyebrow": "POS / FOUNDATION",
+    "title": "Design system",
+    "intro": "A practical foundation for a clear, consistent Jacob experience.",
+    "typography": {
+      "title": "Typography",
+      "description": "A flexible system with Arabic-friendly system fallbacks.",
+      "pageTitleLabel": "Page title",
+      "pageTitleExample": "Clear hierarchy, confident type",
+      "sectionHeadingLabel": "Section heading",
+      "sectionHeadingExample": "A section heading",
+      "cardTitleLabel": "Card title",
+      "cardTitleExample": "A concise card title",
+      "bodyLabel": "Body text",
+      "bodyExample": "Comfortable body text for interface content and supporting descriptions.",
+      "secondaryLabel": "Secondary text",
+      "secondaryExample": "Subdued text for hints, descriptions, and secondary details.",
+      "smallLabel": "Small label",
+      "smallLabelExample": "LAST UPDATED",
+      "numericLabel": "Numeric value",
+      "numericExample": "1,240.50"
+    },
+    "buttons": {
+      "title": "Buttons",
+      "description": "Consistent states and sizes.",
+      "primary": "Primary action",
+      "secondary": "Secondary",
+      "outline": "Outline",
+      "destructive": "Destructive",
+      "moreOptions": "More options",
+      "small": "Small",
+      "default": "Default",
+      "large": "Large",
+      "disabled": "Disabled"
+    },
+    "inputs": {
+      "title": "Inputs",
+      "description": "Form controls with clear focus and disabled states.",
+      "sampleLabel": "Sample text field",
+      "samplePlaceholder": "Enter a value",
+      "disabledLabel": "Disabled field",
+      "disabledPlaceholder": "Unavailable"
+    },
+    "cards": {
+      "title": "Cards and currency",
+      "description": "Surface styles and locale-ready Egyptian pound formatting.",
+      "surfaceTitle": "Surface card",
+      "surfaceDescription": "A reusable container for grouped interface content.",
+      "currencyLabel": "Currency example · EGP",
+      "actionTitle": "Card with an action",
+      "actionDescription": "Card slots keep spacing predictable and composable.",
+      "learnMore": "Learn more"
+    },
+    "statuses": {
+      "title": "Status badges",
+      "description": "Semantic color variants for common status communication.",
+      "primary": "Primary",
+      "neutral": "Neutral",
+      "success": "Success",
+      "warning": "Warning",
+      "destructive": "Destructive",
+      "outline": "Outline"
+    },
+    "skeletons": {
+      "title": "Loading skeletons",
+      "description": "Subtle placeholders for content loading states."
+    }
+  },
+  "validation": {
+    "required": "This field is required.",
+    "invalidEmail": "Enter a valid email address.",
+    "invalidAmount": "Enter a valid amount."
+  }
+}

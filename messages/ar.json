@@ -1,0 +1,2338 @@
+{
+  "common": {
+    "appTitle": "نظام نقاط البيع",
+    "appDescription": "نظام حديث لإدارة نقاط البيع.",
+    "language": "اللغة",
+    "english": "الإنجليزية",
+    "arabic": "العربية",
+    "toggleTheme": "تبديل السمة",
+    "toggleThemeTitle": "التبديل بين السمتين الفاتحة والداكنة"
+  },
+  "application": {
+    "name": "نقاط البيع",
+    "tagline": "إدارة تجارة التجزئة",
+    "navigation": "التنقل في التطبيق",
+    "openNavigation": "فتح قائمة التنقل",
+    "closeNavigation": "إغلاق قائمة التنقل",
+    "collapseSidebar": "طي الشريط الجانبي",
+    "expandSidebar": "توسيع الشريط الجانبي",
+    "workspaceLabel": "مساحة العمل",
+    "workspaceName": "الإدارة",
+    "developmentAdminNotice": "وضع المسؤول للتطوير: هذه هوية محلية للواجهة فقط. تظل طلبات واجهة الخادم بحاجة إلى مصادقة."
+  },
+  "profile": {
+    "openMenu": "فتح قائمة المستخدم",
+    "name": "مسؤول نقاط البيع",
+    "role": "المسؤول",
+    "email": "admin@example.com",
+    "profileAction": "الملف الشخصي",
+    "settingsAction": "الإعدادات",
+    "signOutAction": "تسجيل الخروج"
+  },
+  "auth": {
+    "eyebrow": "دخول آمن إلى مساحة العمل",
+    "title": "مرحبًا بعودتك",
+    "description": "سجّل الدخول للمتابعة إلى مساحة نقاط البيع وإدارة العمليات اليومية.",
+    "formTitle": "تسجيل الدخول",
+    "formDescription": "أدخل بيانات حسابك للمتابعة.",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "showPassword": "إظهار كلمة المرور",
+    "hidePassword": "إخفاء كلمة المرور",
+    "submit": "تسجيل الدخول",
+    "submitting": "جارٍ تسجيل الدخول…",
+    "validation": {
+      "emailRequired": "أدخل بريدك الإلكتروني.",
+      "emailInvalid": "أدخل بريدًا إلكترونيًا صالحًا.",
+      "passwordRequired": "أدخل كلمة المرور.",
+      "invalidCredentials": "البريد الإلكتروني أو كلمة المرور غير صحيحة.",
+      "loginFailed": "تعذّر تسجيل الدخول. حاول مرة أخرى."
+    },
+    "accessDenied": {
+      "title": "الوصول مرفوض",
+      "description": "لا يملك حسابك صلاحية فتح هذه الصفحة.",
+      "backToDashboard": "العودة إلى لوحة التحكم"
+    },
+    "states": {
+      "checkingSession": "جارٍ التحقق من جلستك…"
+    }
+  },
+  "navigation": {
+    "home": "الرئيسية",
+    "products": "المنتجات",
+    "inventory": "المخزون",
+    "sales": "المبيعات",
+    "primaryLabel": "التنقل الرئيسي",
+    "breadcrumbLabel": "مسار التنقل",
+    "placeholder": {
+      "title": "قيد التطوير",
+      "description": "نعمل على تجهيز هذه الوحدة. ستُضاف وظائفها في خطوة لاحقة."
+    },
+    "groups": {
+      "overview": "نظرة عامة",
+      "productsInventory": "المنتجات والمخزون",
+      "purchasing": "المشتريات",
+      "organization": "المؤسسة",
+      "sales": "المبيعات",
+      "customers": "العملاء",
+      "finance": "المالية",
+      "maintenance": "الصيانة"
+    },
+    "items": {
+      "dashboard": {
+        "label": "لوحة التحكم",
+        "description": "راجع أداء نشاطك التجاري في جميع الفروع."
+      },
+      "cashierDashboard": {
+        "label": "لوحة أمين الصندوق",
+        "description": "راجع مبيعات وإيصالات اليوم للفرع المعيّن لك."
+      },
+      "productTypes": {
+        "label": "أنواع المنتجات",
+        "description": "نظّم المنتجات ضمن أنواع واضحة قابلة لإعادة الاستخدام."
+      },
+      "products": {
+        "label": "المنتجات",
+        "description": "أدِر المنتجات المسجلة في النظام."
+      },
+      "inventory": {
+        "label": "المخزون",
+        "description": "أدِر كميات المخزون والأسعار الحالية للمنتجات."
+      },
+      "branchInventory": {
+        "label": "مخزون الفروع",
+        "description": "راجع كميات المنتجات المعيّنة لكل فرع."
+      },
+      "stockHistory": {
+        "label": "سجل المخزون",
+        "description": "راجع إدخالات المخزون السابقة وتفاصيل الموردين."
+      },
+      "stockTransfers": {
+        "label": "تحويلات المخزون",
+        "description": "أدِر عمليات التحويل من المخزون المركزي إلى الفروع."
+      },
+      "suppliers": {
+        "label": "الموردون",
+        "description": "أدِر بيانات اتصال الموردين ومعلومات حساباتهم."
+      },
+      "supplierTransactions": {
+        "label": "معاملات الموردين",
+        "description": "راجع المدفوعات للموردين وأدِرها."
+      },
+      "supplierDeposits": {
+        "label": "مواعيد إيداع الموردين",
+        "description": "تابع مواعيد إيداع الموردين المجدولة ومبالغها."
+      },
+      "branches": {
+        "label": "الفروع",
+        "description": "أدِر الفروع المتاحة في نظامك."
+      },
+      "employees": {
+        "label": "الموظفون",
+        "description": "أدِر حسابات الموظفين وراجع جلستك الخاصة."
+      },
+      "salesDashboard": {
+        "label": "لوحة المبيعات",
+        "description": "هذه صفحة تمهيدية وليست لوحة تحليلات مكتملة."
+      },
+      "salesManagement": {
+        "label": "إدارة المبيعات",
+        "description": "راجع سجلات المبيعات وأداء الفروع وتفاصيل الإيصالات."
+      },
+      "clients": {
+        "label": "العملاء",
+        "description": "أدِر العملاء وراجع أرصدتهم المؤجلة."
+      },
+      "wallets": {
+        "label": "المحافظ",
+        "description": "أدِر المحافظ وأنواعها وسجل المعاملات التجريبي."
+      },
+      "expenses": {
+        "label": "المصروفات",
+        "description": "أدِر مصروفات النشاط التجاري وراجعها حسب التاريخ."
+      },
+      "maintenanceManagement": {
+        "label": "إدارة الصيانة",
+        "description": "ستُضاف أدوات الصيانة في خطوة لاحقة."
+      }
+    }
+  },
+  "clientsDashboard": {
+    "title": "إدارة العملاء",
+    "description": "راجع العملاء وأرصدتهم المؤجلة.",
+    "tabs": {
+      "label": "أقسام إدارة العملاء",
+      "clients": "العملاء",
+      "deferred": "العملاء المؤجلون"
+    },
+    "filters": {
+      "branch": "الفرع",
+      "allBranches": "جميع الفروع"
+    },
+    "table": {
+      "name": "الاسم",
+      "phoneNumber": "رقم الهاتف",
+      "actions": "الإجراءات"
+    },
+    "clientEdit": {
+      "title": "تحديث العميل",
+      "description": "حدّث بيانات العميل {name}."
+    },
+    "clientDelete": {
+      "title": "حذف العميل",
+      "description": "هل تريد حذف {name} من قائمة العملاء؟"
+    },
+    "deferred": {
+      "localOnlyNotice": "سجلات العملاء المؤجلين للقراءة فقط لأن الخادم لا يوفر حاليًا نقاط نهاية للتحديث أو الحذف.",
+      "mutationsUnavailable": "لا يوفر الخادم عمليات تحديث أو حذف لسجلات العملاء المؤجلين حتى الآن.",
+      "empty": "لا توجد سجلات للعملاء المؤجلين.",
+      "table": {
+        "client": "العميل",
+        "phoneNumber": "رقم الهاتف",
+        "amount": "المبلغ المؤجل",
+        "actions": "الإجراءات"
+      },
+      "edit": {
+        "title": "تحديث العميل المؤجل",
+        "description": "حدّث المبلغ المؤجل للعميل {name}."
+      },
+      "details": {
+        "title": "تفاصيل العميل المؤجل",
+        "description": "راجع الرصيد المؤجل للعميل."
+      },
+      "delete": {
+        "title": "حذف العميل المؤجل",
+        "description": "هل تريد حذف سجل العميل المؤجل {name}؟"
+      }
+    },
+    "resultsCount": "{count, plural, one {عميل واحد} two {عميلان} few {# عملاء} many {# عميلًا} other {# عميل}}",
+    "states": {
+      "loading": "جارٍ تحميل العملاء…",
+      "loadError": "تعذّر تحميل العملاء. حاول مرة أخرى.",
+      "updateError": "تعذّر تحديث العميل.",
+      "deleteError": "تعذّر حذف العميل.",
+      "unauthorized": "ليس لديك صلاحية لعرض العملاء.",
+      "branchesError": "تعذّر تحميل الفروع.",
+      "noClients": "لم يتم العثور على عملاء."
+    },
+    "pagination": {
+      "range": "عرض {start}–{end} من {total}",
+      "rows": "الصفوف",
+      "pageSize": "عدد الصفوف في الصفحة",
+      "previous": "السابق",
+      "next": "التالي",
+      "page": "الصفحة {page} من {pages}"
+    },
+    "actions": {
+      "retry": "إعادة المحاولة",
+      "view": "عرض التفاصيل",
+      "viewNamed": "عرض تفاصيل {name}",
+      "update": "تحديث",
+      "updateNamed": "تحديث سجل {name} المؤجل",
+      "delete": "حذف",
+      "deleteNamed": "حذف سجل {name} المؤجل",
+      "updateClientNamed": "تحديث العميل {name}",
+      "deleteClientNamed": "حذف العميل {name}",
+      "cancel": "إلغاء",
+      "save": "حفظ",
+      "saving": "جارٍ الحفظ…",
+      "deleting": "جارٍ الحذف…"
+    },
+    "validation": {
+      "amount": "أدخل مبلغًا صالحًا يساوي صفرًا أو أكثر.",
+      "clientRequired": "أدخل اسم العميل ورقم هاتفه."
+    },
+    "feedback": {
+      "updated": "تم تحديث سجل العميل المؤجل.",
+      "deleted": "تم حذف سجل العميل المؤجل.",
+      "clientUpdated": "تم تحديث العميل.",
+      "clientDeleted": "تم حذف العميل."
+    }
+  },
+  "dashboard": {
+    "title": "لوحة التحكم",
+    "description": "ملخص لنشاط متجرك.",
+    "sales": "المبيعات",
+    "orders": "الطلبات",
+    "products": "المنتجات",
+    "branches": "الفروع",
+    "welcome": "مرحبًا بعودتك، {name}",
+    "todayLabel": "التاريخ الحالي",
+    "overviewDescription": "إليك ملخص أداء نشاطك التجاري في جميع الفروع.",
+    "dateRange": {
+      "label": "الفترة الزمنية",
+      "options": {
+        "today": "اليوم",
+        "last7Days": "آخر ٧ أيام",
+        "last30Days": "آخر ٣٠ يومًا",
+        "thisMonth": "هذا الشهر"
+      }
+    },
+    "kpis": {
+      "sectionLabel": "مؤشرات أداء النشاط التجاري",
+      "sales": "إجمالي المبيعات",
+      "receipts": "إجمالي الإيصالات",
+      "branches": "الفروع",
+      "products": "المنتجات",
+      "vsPrevious": "مقارنة بالفترة السابقة"
+    },
+    "chart": {
+      "title": "اتجاه المبيعات",
+      "description": "أداء المبيعات خلال الفترة المحددة",
+      "accessibleLabel": "مخطط مساحي للمبيعات عبر الزمن",
+      "salesLabel": "المبيعات"
+    },
+    "branchPerformance": {
+      "title": "أداء الفروع",
+      "description": "مساهمة الفروع في إجمالي المبيعات",
+      "receipts": "{count, plural, zero {لا توجد إيصالات} one {إيصال واحد} two {إيصالان} few {{count, number, western} إيصالات} many {{count, number, western} إيصالًا} other {{count, number, western} إيصال}}",
+      "contribution": "مساهمة فرع {branch} في المبيعات"
+    },
+    "branchNames": {
+      "downtown": "وسط البلد",
+      "nasrCity": "مدينة نصر",
+      "alexandria": "الإسكندرية",
+      "giza": "الجيزة"
+    },
+    "topProducts": {
+      "title": "المنتجات الأعلى مبيعًا",
+      "description": "أفضل المنتجات أداءً خلال الفترة المحددة",
+      "product": "المنتج",
+      "sku": "رمز المنتج",
+      "quantity": "الكمية المباعة",
+      "sales": "المبيعات"
+    },
+    "productNames": {
+      "arabicaCoffee": "قهوة أرابيكا",
+      "wholeMilk": "حليب كامل الدسم",
+      "mineralWater": "مياه معدنية",
+      "chocolateBar": "لوح شوكولاتة",
+      "paperCups": "أكواب ورقية"
+    },
+    "activity": {
+      "title": "النشاط الأخير",
+      "description": "أمثلة توضيحية على أحداث النشاط التجاري"
+    },
+    "activities": {
+      "saleCompleted": {
+        "title": "اكتملت عملية بيع",
+        "description": "تم إصدار إيصال جديد في فرع وسط البلد."
+      },
+      "productAdded": {
+        "title": "أُضيف منتج",
+        "description": "أُضيف صنف جديد إلى قائمة المنتجات."
+      },
+      "stockTransferred": {
+        "title": "نُقل مخزون",
+        "description": "نُقلت كمية من المخزون إلى فرع الإسكندرية."
+      },
+      "employeeAdded": {
+        "title": "أُضيف موظف",
+        "description": "أُنشئ ملف موظف جديد."
+      },
+      "supplierTransaction": {
+        "title": "سُجلت معاملة مورد",
+        "description": "سُجلت معاملة مورد لمراجعتها."
+      }
+    },
+    "inventory": {
+      "title": "نظرة عامة على المخزون",
+      "description": "توفر المخزون في جميع الفروع",
+      "totalItems": "وحدات المخزون",
+      "products": "منتجًا",
+      "distribution": "توزيع المنتجات حسب حالة المخزون",
+      "inStock": "متوفر",
+      "lowStock": "مخزون منخفض",
+      "outOfStock": "نفد المخزون"
+    }
+  },
+  "cashierDashboard": {
+    "title": "لوحة أمين الصندوق",
+    "todayLabel": "تاريخ اليوم",
+    "welcome": "مرحبًا، {name}",
+    "overviewDescription": "نشاط اليوم في {branch}.",
+    "actions": {
+      "createSale": "إنشاء عملية بيع",
+      "close": "إغلاق",
+      "retry": "إعادة المحاولة"
+    },
+    "kpis": {
+      "sectionLabel": "أداء أمين الصندوق اليوم",
+      "sales": "إجمالي مبيعات اليوم",
+      "receipts": "إيصالات اليوم",
+      "completedSales": "المبيعات المكتملة",
+      "averageReceipt": "متوسط الإيصال المكتمل"
+    },
+    "receipts": {
+      "title": "إيصالات الفرع",
+      "description": "نشاط الإيصالات في الفرع المعيّن لك.",
+      "count": "{count, plural, zero {لا توجد إيصالات} one {إيصال واحد} two {إيصالان} few {{count, number, western} إيصالات} many {{count, number, western} إيصالًا} other {{count, number, western} إيصال}}",
+      "reference": "رقم الإيصال",
+      "time": "الوقت",
+      "amount": "الإجمالي",
+      "paymentMethod": "طريقة الدفع",
+      "status": "حالة البيع",
+      "salesman": "مندوب المبيعات",
+      "employee": "الموظف",
+      "actions": "الإجراءات",
+      "view": "عرض التفاصيل",
+      "viewNamed": "عرض الإيصال {reference}",
+      "print": "طباعة الإيصال",
+      "printNamed": "طباعة الإيصال {reference}",
+      "printTitle": "إيصال بيع",
+      "detailsDescription": "ملخص الإيصال",
+      "itemsTitle": "المنتجات",
+      "dateTime": "تاريخ ووقت البيع",
+      "cashier": "أمين الصندوق",
+      "employeeId": "معرّف الموظف",
+      "clientId": "معرّف العميل",
+      "branch": "الفرع",
+      "product": "المنتج",
+      "quantity": "الكمية",
+      "unitPrice": "سعر الوحدة",
+      "lineTotal": "إجمالي البند",
+      "subtotal": "المجموع الفرعي",
+      "discount": "الخصم",
+      "salePercentage": "نسبة الخصم",
+      "allowedSalePercentage": "نسبة الخصم المسموح بها",
+      "total": "الإجمالي النهائي",
+      "confirmation": "تأكيد الدفع",
+      "confirmed": "مؤكد",
+      "notConfirmed": "غير مؤكد",
+      "comments": "ملاحظات",
+      "notAvailable": "غير متاح",
+      "itemsUnavailable": "تفاصيل بنود المنتجات غير متاحة لهذا الإيصال.",
+      "emptyTitle": "لا توجد إيصالات",
+      "emptyDescription": "ستظهر إيصالات فرعك هنا عند توفرها.",
+      "loading": "جارٍ تحميل الإيصالات…",
+      "loadError": "تعذّر تحميل الإيصالات. حاول مرة أخرى.",
+      "printError": "تعذّر تحميل الإيصال الكامل للطباعة.",
+      "page": "الصفحة {current} من {total}",
+      "previous": "السابق",
+      "next": "التالي"
+    },
+    "paymentMethods": {
+      "cash": "نقدًا",
+      "card": "بطاقة",
+      "mobileWallet": "محفظة إلكترونية",
+      "wallet": "المحفظة",
+      "ePayment": "دفع إلكتروني"
+    },
+    "statuses": {
+      "pending": "قيد الانتظار",
+      "paid": "مدفوع",
+      "canceled": "ملغي",
+      "completed": "مكتملة",
+      "rejected": "الدفع مرفوض",
+      "refunded": "مستردة",
+      "voided": "ملغاة"
+    },
+    "branchCard": {
+      "title": "الفرع الحالي",
+      "description": "تعرض هذه اللوحة بيانات هذا الفرع فقط.",
+      "branch": "الفرع",
+      "completed": "المبيعات المكتملة",
+      "completedCount": "{count, plural, zero {لا توجد مبيعات} one {عملية بيع واحدة} two {عمليتا بيع} few {{count, number, western} عمليات بيع} many {{count, number, western} عملية بيع} other {{count, number, western} عملية بيع}}",
+      "salesSection": "بيانات توريد الفرع",
+      "receiptsTotal": "إجمالي الإيصالات",
+      "salesTotal": "إجمالي المبيعات",
+      "maintenanceSum": "مجموع الصيانة",
+      "maintenanceTotal": "إجمالي الصيانة",
+      "loading": "جارٍ تحميل بيانات توريد الفرع…",
+      "loadError": "تعذّر تحميل بيانات توريد الفرع.",
+      "supplyUnavailable": "بيانات التوريد غير متاحة لهذا الفرع.",
+      "unassigned": "لا يوجد فرع معيّن متاح."
+    },
+    "createSale": {
+      "title": "إنشاء عملية بيع",
+      "description": "ابدأ عملية بيع جديدة لهذا الفرع.",
+      "nextStepTitle": "سير عمل البيع في الخطوة التالية",
+      "nextStepDescription": "ستُضاف في الخطوة التالية عمليات اختيار المنتجات والدفع وتأكيد الإيصال."
+    },
+    "states": {
+      "loading": "جارٍ تحميل لوحة أمين الصندوق…",
+      "loadError": "تعذّر تحميل بيانات لوحة أمين الصندوق. تحقق من حسابك والفرع المعيّن لك ثم أعد المحاولة."
+    }
+  },
+  "saleWorkflow": {
+    "title": "إنشاء عملية بيع",
+    "description": "أنشئ عملية بيع باستخدام الفرع المعيّن لحسابك.",
+    "salesman": "الموظف المسؤول عن البيع",
+    "selectSalesman": "اختر الموظف المسؤول",
+    "clientPhone": "رقم هاتف العميل",
+    "clientName": "اسم العميل",
+    "productSearch": "البحث عن المنتجات",
+    "productSearchPlaceholder": "ابحث باسم المنتج أو رقمه التسلسلي",
+    "productSelect": "المنتج",
+    "selectProduct": "اختر منتجًا",
+    "salesmenLoading": "جارٍ تحميل مندوبي المبيعات…",
+    "salesmenLoadError": "تعذّر تحميل مندوبي المبيعات.",
+    "salesmenEmpty": "لا يوجد مندوبو مبيعات متاحون لهذا الفرع.",
+    "productsLoading": "جارٍ تحميل المنتجات…",
+    "productsLoadError": "تعذّر تحميل المنتجات.",
+    "productsEmpty": "لا توجد منتجات متاحة.",
+    "productNoMatches": "لا توجد منتجات تطابق هذا البحث.",
+    "processOutcomeUncertain": "ربما أنشأ الطلب إيصالًا قيد الانتظار. لا تعالج عملية البيع مرة أخرى قبل التحقق من حالة الإيصال والمخزون.",
+    "productQuantity": "الكمية",
+    "addLineItem": "إضافة عنصر",
+    "cartTitle": "عناصر البيع",
+    "cartCount": "{count, plural, zero {لا توجد عناصر} one {عنصر واحد} two {عنصران} few {{count, number, western} عناصر} many {{count, number, western} عنصرًا} other {{count, number, western} عنصر}}",
+    "quantityNamed": "كمية {serialNumber}",
+    "allowedDiscount": "الخصم المسموح: {percentage}٪",
+    "desiredDiscount": "نسبة الخصم المطلوبة",
+    "comments": "ملاحظات (اختياري)",
+    "paymentMethod": "طريقة الدفع",
+    "selectPaymentMethod": "اختر طريقة الدفع",
+    "notAvailable": "غير متوفر",
+    "operationError": "تعذّر إكمال طلب البيع. حاول مرة أخرى.",
+    "sessionExpired": "انتهت صلاحية الجلسة أو ليست لديك صلاحية. سجّل الدخول مرة أخرى.",
+    "confirmOutcomeUncertain": "ربما اكتمل تأكيد الإيصال {receiptId}، لكن النتيجة غير معروفة. لا تعاود الإرسال. تحقّق من حالة الإيصال والمخزون قبل اتخاذ أي إجراء آخر.",
+    "rejectUnavailable": "الرفض غير متاح حاليًا. يظل هذا الإيصال قيد الانتظار.",
+    "steps": {
+      "label": "خطوات عملية البيع",
+      "process": "معالجة البيع",
+      "confirm": "تأكيد البيع"
+    },
+    "actions": {
+      "retry": "إعادة المحاولة",
+      "removeNamed": "إزالة {serialNumber}",
+      "increaseNamed": "زيادة كمية {serialNumber}",
+      "decreaseNamed": "تقليل كمية {serialNumber}",
+      "showReceipt": "معالجة البيع",
+      "confirmPayment": "تأكيد الدفع",
+      "cancel": "إلغاء",
+      "backToEdit": "العودة للتعديل",
+      "rejectSale": "رفض البيع",
+      "done": "تم"
+    },
+    "discard": {
+      "title": "هل تريد إلغاء عملية البيع؟",
+      "description": "ستفقد بيانات البيع التي أدخلتها إذا أغلقت الآن.",
+      "keepEditing": "متابعة التعديل",
+      "discard": "إلغاء البيع"
+    },
+    "result": {
+      "successTitle": "تم تأكيد الدفع بنجاح",
+      "successMessage": "تم تأكيد الدفع واكتملت عملية البيع."
+    },
+    "empty": {
+      "cartTitle": "لا توجد منتجات في عملية البيع",
+      "cartDescription": "ابحث عن منتج واختره ثم أضفه إلى عملية البيع."
+    },
+    "receipt": {
+      "title": "معاينة الإيصال",
+      "description": "راجع الإيصال المسعّر من الخادم ثم أكّد عملية البيع.",
+      "receiptPrice": "سعر الإيصال"
+    },
+    "validation": {
+      "employeeUnavailable": "جلسة أمين الصندوق المصادق عليها غير متاحة.",
+      "salesmanRequired": "اختر الموظف المسؤول عن البيع.",
+      "salesmanUnavailable": "مندوب المبيعات المحدد لم يعد متاحًا. أعد تحميل القائمة.",
+      "clientPhoneRequired": "أدخل رقم هاتف العميل.",
+      "clientNameRequired": "أدخل اسم العميل.",
+      "productRequired": "اختر منتجًا.",
+      "itemsRequired": "أضف منتجًا واحدًا على الأقل.",
+      "duplicateProduct": "هذا المنتج مضاف بالفعل.",
+      "quantityInvalid": "يجب أن تكون كل كمية عددًا صحيحًا موجبًا.",
+      "discountInvalid": "أدخل نسبة خصم صالحة لا تقل عن صفر.",
+      "discountTooHigh": "يجب ألا يتجاوز الخصم النسبة المسموح بها لهذا الإيصال ({percentage}٪).",
+      "paymentRequired": "اختر طريقة الدفع."
+    },
+    "feedback": {
+      "completed": "تم تأكيد البيع بنجاح للإيصال {reference}."
+    },
+    "states": {
+      "processing": "جارٍ معالجة البيع…",
+      "confirming": "جارٍ تأكيد البيع…"
+    }
+  },
+  "salesManagement": {
+    "title": "إدارة المبيعات",
+    "description": "راجع الإيصالات وأدِرها عبر الفروع.",
+    "summary": {
+      "title": "ملخص المبيعات",
+      "totalSales": "إجمالي قيمة المبيعات",
+      "receipts": "إجمالي الإيصالات",
+      "completed": "المبيعات المكتملة",
+      "rejected": "المبيعات المرفوضة"
+    },
+    "records": {
+      "title": "سجلات المبيعات",
+      "description": "راجع الإيصالات المسجلة في جميع فروعك.",
+      "count": "{count, plural, zero {لا توجد إيصالات} one {إيصال واحد} two {إيصالان} few {{count, number, western} إيصالات} many {{count, number, western} إيصالًا} other {{count, number, western} إيصال}}",
+      "page": "الصفحة {current} من {total}",
+      "emptyTitle": "لم يتم العثور على مبيعات",
+      "emptyDescription": "جرّب تغيير البحث أو عوامل التصفية."
+    },
+    "filters": {
+      "search": "البحث برقم الإيصال",
+      "searchPlaceholder": "ابحث برقم الإيصال",
+      "searchExact": "يبحث هذا الحقل عن رقم الإيصال كاملًا وبمطابقة تامة.",
+      "searchAdminOnly": "البحث برقم الإيصال متاح للمسؤولين فقط.",
+      "branch": "الفرع",
+      "allBranches": "جميع الفروع",
+      "status": "الحالة",
+      "allStatuses": "جميع الحالات",
+      "from": "من",
+      "to": "إلى",
+      "clear": "مسح عوامل التصفية"
+    },
+    "table": {
+      "reference": "رقم الإيصال",
+      "dateTime": "التاريخ والوقت",
+      "branch": "الفرع",
+      "cashier": "أمين الصندوق",
+      "salesman": "مندوب المبيعات",
+      "amount": "الإجمالي",
+      "paymentMethod": "طريقة الدفع",
+      "status": "حالة البيع",
+      "actions": "الإجراءات",
+      "view": "عرض الإيصال",
+      "viewNamed": "عرض الإيصال {reference}",
+      "edit": "تعديل الإيصال",
+      "editNamed": "تعديل الإيصال {reference}",
+      "delete": "حذف الإيصال",
+      "deleteNamed": "حذف الإيصال {reference}",
+      "unavailable": "غير متاح"
+    },
+    "edit": {
+      "title": "تعديل الإيصال",
+      "description": "حدّث حقول الإيصال. لا يمكن تعديل عناصر الإيصال.",
+      "branch": "الفرع",
+      "employeeId": "معرّف الموظف",
+      "clientId": "معرّف العميل",
+      "receiptPrice": "المجموع الفرعي",
+      "salePercentage": "نسبة الخصم",
+      "allowedSalePercentage": "نسبة الخصم القصوى",
+      "finalPrice": "الإجمالي النهائي",
+      "paymentMethod": "طريقة الدفع",
+      "cash": "نقدًا",
+      "ePayment": "دفع إلكتروني",
+      "confirmed": "مؤكد",
+      "yes": "نعم",
+      "no": "لا",
+      "comments": "التعليقات",
+      "timestamp": "تاريخ ووقت الإيصال",
+      "save": "حفظ التغييرات",
+      "cancel": "إلغاء",
+      "validation": {
+        "branchRequired": "اختر فرعًا صالحًا.",
+        "invalidId": "أدخل معرّف سجل صالحًا مكوّنًا من 24 حرفًا.",
+        "invalidNumber": "أدخل رقمًا أكبر من أو يساوي صفرًا.",
+        "invalidPaymentMethod": "اختر طريقة دفع مدعومة.",
+        "invalidTimestamp": "أدخل تاريخًا ووقتًا صالحين.",
+        "noChanges": "غيّر حقلًا واحدًا على الأقل قبل الحفظ."
+      }
+    },
+    "deleteDialog": {
+      "title": "هل تريد حذف الإيصال؟",
+      "description": "سيؤدي ذلك إلى حذف الإيصال {reference} وعناصره نهائيًا. لا يمكن التراجع عن هذا الإجراء.",
+      "confirm": "حذف الإيصال",
+      "cancel": "إلغاء"
+    },
+    "feedback": {
+      "updated": "تم تحديث الإيصال بنجاح.",
+      "deleted": "تم حذف الإيصال بنجاح."
+    },
+    "analysis": {
+      "branchesTitle": "المبيعات حسب الفرع",
+      "branchesDescription": "إجماليات المبيعات المكتملة مجمعة حسب الفرع.",
+      "productsTitle": "المنتجات الأكثر مبيعًا",
+      "productsDescription": "الإيرادات والكميات من الإيصالات التي تتضمن تفاصيل المنتجات.",
+      "receipts": "الإيصالات المكتملة",
+      "product": "المنتج",
+      "quantity": "الكمية المباعة",
+      "revenue": "إيراد المنتج",
+      "noBranchData": "بيانات مبيعات الفروع غير متاحة.",
+      "noProductData": "إجماليات المنتجات غير متاحة لأن الإيصالات الحالية لا تتضمن تفاصيل المنتجات."
+    },
+    "actions": {
+      "retry": "إعادة المحاولة",
+      "previous": "السابق",
+      "next": "التالي",
+      "save": "حفظ التغييرات",
+      "cancel": "إلغاء",
+      "delete": "حذف"
+    },
+    "states": {
+      "loading": "جارٍ تحميل سجلات المبيعات…",
+      "error": "تعذّر تحميل سجلات المبيعات. حاول مرة أخرى.",
+      "unauthorized": "انتهت صلاحية جلستك. سجّل الدخول مجددًا.",
+      "detailsLoading": "جارٍ تحميل تفاصيل الإيصال…",
+      "detailsError": "تعذّر تحميل تفاصيل الإيصال. حاول مرة أخرى.",
+      "saving": "جارٍ الحفظ…",
+      "updateError": "تعذّر تحديث الإيصال.",
+      "deleteError": "تعذّر حذف الإيصال.",
+      "branchesError": "تعذّر تحميل الفروع."
+    }
+  },
+  "expenses": {
+    "title": "إدارة المصروفات",
+    "description": "راجع مصروفات النشاط التجاري وأدِرها. تستخدم هذه الصفحة بيانات تجريبية حاليًا.",
+    "sections": {
+      "label": "أقسام إدارة المصروفات",
+      "expenses": "المصروفات",
+      "deferred": "المصروفات المؤجلة"
+    },
+    "actions": {
+      "add": "إضافة مصروف",
+      "view": "عرض",
+      "edit": "تعديل",
+      "delete": "حذف",
+      "create": "إنشاء مصروف",
+      "saveChanges": "حفظ التغييرات",
+      "cancel": "إلغاء",
+      "close": "إغلاق",
+      "clearFilter": "مسح تصفية التاريخ",
+      "retry": "إعادة المحاولة",
+      "viewNamed": "عرض {name}",
+      "editNamed": "تعديل {name}",
+      "deleteNamed": "حذف {name}"
+    },
+    "table": {
+      "name": "اسم المصروف",
+      "detail": "التفاصيل",
+      "price": "المبلغ",
+      "timestamp": "التاريخ والوقت",
+      "actions": "الإجراءات"
+    },
+    "filter": {
+      "timestampLabel": "تصفية حسب التاريخ"
+    },
+    "resultsCount": "{count, plural, zero {لا توجد مصروفات} one {مصروف واحد} two {مصروفان} few {{count, number, western} مصروفات} many {{count, number, western} مصروفًا} other {{count, number, western} مصروف}}",
+    "pagination": {
+      "showing": "عرض {start}–{end} من {total}",
+      "pageSize": "عدد الصفوف في الصفحة",
+      "previous": "السابق",
+      "next": "التالي",
+      "page": "الصفحة {page} من {total}"
+    },
+    "empty": {
+      "noExpensesTitle": "لا توجد مصروفات بعد",
+      "noExpensesDescription": "أضف مصروفًا لبدء متابعة نفقات النشاط التجاري.",
+      "noMatchesTitle": "لا توجد مصروفات في هذا التاريخ",
+      "noMatchesDescription": "جرّب تاريخًا آخر أو امسح تصفية التاريخ."
+    },
+    "form": {
+      "addTitle": "إضافة مصروف",
+      "editTitle": "تعديل مصروف",
+      "description": "أدخل تفاصيل المصروف وتاريخه.",
+      "nameLabel": "اسم المصروف",
+      "namePlaceholder": "مثال: مستلزمات المكتب",
+      "detailLabel": "التفاصيل",
+      "detailPlaceholder": "صف ما يغطيه هذا المصروف",
+      "priceLabel": "المبلغ (جنيه مصري)",
+      "pricePlaceholder": "0.00",
+      "timestampLabel": "التاريخ والوقت",
+      "validation": {
+        "nameRequired": "أدخل اسم المصروف.",
+        "detailRequired": "أدخل تفاصيل المصروف.",
+        "priceInvalid": "أدخل مبلغًا أكبر من صفر.",
+        "timestampRequired": "اختر تاريخًا ووقتًا صالحين."
+      }
+    },
+    "details": {
+      "id": "معرّف السجل"
+    },
+    "delete": {
+      "title": "هل تريد حذف المصروف؟",
+      "description": "سيُحذف «{name}» نهائيًا من سجلات المصروفات التجريبية."
+    },
+    "states": {
+      "loading": "جارٍ تحميل المصروفات…",
+      "notAvailable": "غير متاح"
+    },
+    "feedback": {
+      "created": "تم إنشاء المصروف.",
+      "updated": "تم تحديث المصروف.",
+      "deleted": "تم حذف المصروف.",
+      "invalid": "تحقق من تفاصيل المصروف ثم حاول مرة أخرى.",
+      "loadError": "تعذّر تحميل المصروفات. حاول مرة أخرى.",
+      "loadOneError": "تعذّر تحميل هذا المصروف. ربما حُذف.",
+      "saveError": "تعذّر حفظ المصروف. حاول مرة أخرى.",
+      "deleteError": "تعذّر حذف المصروف. حاول مرة أخرى."
+    },
+    "deferred": {
+      "title": "المصروفات المؤجلة",
+      "description": "تابع المصروفات القادمة وحددها كمدفوعة بعد تسويتها.",
+      "localOnlyNotice": "معاينة للواجهة فقط: تُحفظ تغييرات المصروفات المؤجلة في هذه الصفحة ولا تُرسل إلى الخادم.",
+      "actions": {
+        "add": "إضافة مصروف مؤجل",
+        "create": "إنشاء مصروف مؤجل",
+        "saveChanges": "حفظ التغييرات",
+        "saving": "جارٍ الحفظ…",
+        "cancel": "إلغاء",
+        "close": "إغلاق",
+        "view": "عرض التفاصيل",
+        "edit": "تحديث",
+        "delete": "حذف",
+        "pay": "دفع",
+        "clearFilters": "مسح عوامل التصفية",
+        "viewNamed": "عرض تفاصيل المصروف المؤجل {name}",
+        "editNamed": "تحديث المصروف المؤجل {name}",
+        "deleteNamed": "حذف المصروف المؤجل {name}",
+        "payNamed": "تحديد المصروف المؤجل {name} كمدفوع"
+      },
+      "table": {
+        "deferredDate": "تاريخ الاستحقاق",
+        "price": "المبلغ",
+        "name": "الاسم",
+        "comments": "التعليقات",
+        "status": "الحالة"
+      },
+      "filter": {
+        "status": "الحالة",
+        "allStatuses": "جميع الحالات",
+        "dateFrom": "من تاريخ",
+        "dateTo": "إلى تاريخ"
+      },
+      "status": {
+        "pending": "معلّق",
+        "paid": "مدفوع"
+      },
+      "resultsCount": "{count, plural, zero {لا توجد مصروفات مؤجلة} one {مصروف مؤجل واحد} two {مصروفان مؤجلان} few {{count, number, western} مصروفات مؤجلة} many {{count, number, western} مصروفًا مؤجلًا} other {{count, number, western} مصروف مؤجل}}",
+      "empty": {
+        "title": "لا توجد مصروفات مؤجلة بعد",
+        "description": "أضف مصروفًا مؤجلًا لمتابعة المدفوعات القادمة.",
+        "noMatchesTitle": "لا توجد مصروفات مؤجلة تطابق عوامل التصفية",
+        "noMatchesDescription": "عدّل عوامل تصفية الحالة والتاريخ أو امسحها."
+      },
+      "form": {
+        "addTitle": "إضافة مصروف مؤجل",
+        "editTitle": "تحديث مصروف مؤجل",
+        "description": "أدخل تاريخ الاستحقاق وتفاصيل المصروف المؤجل.",
+        "deferredDate": "تاريخ الاستحقاق",
+        "price": "المبلغ",
+        "pricePlaceholder": "0.00",
+        "name": "الاسم",
+        "namePlaceholder": "مثال: التأمين السنوي",
+        "comments": "التعليقات",
+        "commentsPlaceholder": "ملاحظات اختيارية",
+        "validation": {
+          "dateRequired": "اختر تاريخ استحقاق صالحًا.",
+          "priceInvalid": "أدخل مبلغًا أكبر من صفر.",
+          "nameRequired": "أدخل الاسم."
+        }
+      },
+      "details": {
+        "description": "تفاصيل المصروف المؤجل",
+        "notAvailable": "غير متوفر"
+      },
+      "delete": {
+        "title": "حذف المصروف المؤجل؟",
+        "description": "سيؤدي ذلك إلى إزالة «{name}» نهائيًا من هذه الصفحة."
+      },
+      "feedback": {
+        "loading": "جارٍ تحميل المصروفات المؤجلة…",
+        "loadError": "تعذّر تحميل المصروفات المؤجلة.",
+        "unauthorized": "انتهت صلاحية الجلسة أو لا تملك الصلاحية.",
+        "saveError": "تعذّر حفظ المصروف المؤجل.",
+        "deleteError": "تعذّر حذف المصروف المؤجل.",
+        "payError": "تعذّر دفع المصروف المؤجل.",
+        "created": "تم إنشاء المصروف المؤجل.",
+        "updated": "تم تحديث المصروف المؤجل.",
+        "deleted": "تم حذف المصروف المؤجل.",
+        "paid": "تم دفع المصروف المؤجل."
+      }
+    }
+  },
+  "wallets": {
+    "title": "إدارة المحافظ",
+    "description": "أدِر المحافظ وأنواعها.",
+    "actions": {
+      "close": "إغلاق",
+      "cancel": "إلغاء",
+      "create": "إنشاء",
+      "saving": "جارٍ الحفظ…",
+      "saveChanges": "حفظ التغييرات",
+      "delete": "حذف",
+      "deleting": "جارٍ الحذف…",
+      "retry": "إعادة المحاولة",
+      "addWallet": "إضافة محفظة",
+      "addType": "إضافة نوع محفظة",
+      "clearFilters": "مسح عوامل التصفية",
+      "viewNamed": "عرض {name}",
+      "editNamed": "تعديل {name}",
+      "deleteNamed": "حذف {name}"
+    },
+    "sections": {
+      "label": "أقسام إدارة المحافظ",
+      "wallets": "المحافظ",
+      "types": "أنواع المحافظ",
+      "transactions": "المعاملات"
+    },
+    "summary": {
+      "title": "ملخص المحافظ",
+      "wallets": "المحافظ",
+      "totalBalance": "الرصيد في هذه الصفحة",
+      "totalCapacity": "السعة في هذه الصفحة",
+      "availableCapacity": "السعة المتبقية في هذه الصفحة",
+      "walletTypes": "أنواع المحافظ"
+    },
+    "search": {
+      "walletsLabel": "البحث في المحافظ",
+      "walletsPlaceholder": "ابحث برقم الهاتف",
+      "typesLabel": "البحث عن أنواع المحافظ",
+      "typesPlaceholder": "ابحث باسم النوع"
+    },
+    "filter": {
+      "type": "النوع",
+      "allTypes": "جميع الأنواع",
+      "allWallets": "جميع المحافظ"
+    },
+    "sort": {
+      "label": "الترتيب",
+      "phoneAsc": "رقم الهاتف تصاعديًا",
+      "phoneDesc": "رقم الهاتف تنازليًا",
+      "balanceAsc": "الرصيد من الأقل للأعلى",
+      "balanceDesc": "الرصيد من الأعلى للأقل"
+    },
+    "resultsCount": "{count, plural, zero {لا توجد نتائج} one {نتيجة واحدة} two {نتيجتان} few {{count, number, western} نتائج} many {{count, number, western} نتيجة} other {{count, number, western} نتيجة}}",
+    "table": {
+      "phone": "رقم الهاتف",
+      "type": "نوع المحفظة",
+      "balance": "الرصيد",
+      "actions": "الإجراءات"
+    },
+    "typeTable": {
+      "name": "الاسم",
+      "capacity": "السعة",
+      "daily": "اليومي",
+      "monthly": "الشهري",
+      "walletCount": "المحافظ في هذه الصفحة"
+    },
+    "unknownType": "نوع محفظة غير معروف",
+    "pagination": {
+      "range": "عرض {start}–{end} من {total}",
+      "rows": "عدد الصفوف في الصفحة",
+      "page": "الصفحة {page} من {pages}",
+      "previous": "السابق",
+      "next": "التالي"
+    },
+    "empty": {
+      "noWalletMatches": "لا توجد محافظ مطابقة",
+      "noWallets": "لا توجد محافظ بعد",
+      "walletsDescription": "أضف محفظة لبدء إدارة الأرصدة.",
+      "noTypeMatches": "لا توجد أنواع محافظ مطابقة",
+      "noTypes": "لا توجد أنواع محافظ بعد",
+      "typesDescription": "أنشئ نوع محفظة قبل إضافة محفظة.",
+      "noTransactions": "لا توجد معاملات تطابق عوامل التصفية",
+      "transactionsDescription": "جرّب تغيير المحفظة أو النوع أو التاريخ."
+    },
+    "walletForm": {
+      "addTitle": "إضافة محفظة",
+      "editTitle": "تعديل المحفظة",
+      "description": "أدخل معلومات التواصل ونوع المحفظة ورصيدها الحالي.",
+      "typeLabel": "نوع المحفظة",
+      "selectType": "اختر نوع المحفظة",
+      "noTypes": "أنشئ نوع محفظة قبل إضافة محفظة.",
+      "phoneLabel": "رقم الهاتف",
+      "phonePlaceholder": "أدخل رقم الهاتف",
+      "balanceLabel": "الرصيد الحالي"
+    },
+    "typeForm": {
+      "addTitle": "إضافة نوع محفظة",
+      "editTitle": "تعديل نوع المحفظة",
+      "description": "حدّد سعة المحفظة وقيمتيها اليومية والشهرية.",
+      "nameLabel": "الاسم",
+      "capacityLabel": "السعة القصوى",
+      "dailyLimits": "اليومي",
+      "monthlyLimits": "الشهري",
+      "amountLabel": "المبلغ",
+      "transferFees": "رسوم التحويل",
+      "sameWalletFee": "رسوم التحويل إلى المحفظة نفسها",
+      "differentWalletMinFee": "الحد الأدنى لرسوم التحويل إلى محفظة أخرى",
+      "differentWalletMaxFee": "الحد الأقصى لرسوم التحويل إلى محفظة أخرى"
+    },
+    "validation": {
+      "typeRequired": "اختر نوع المحفظة.",
+      "phoneRequired": "أدخل رقم الهاتف.",
+      "amountInvalid": "أدخل مبلغًا صالحًا يساوي صفرًا أو أكثر.",
+      "nameRequired": "أدخل اسم نوع المحفظة."
+    },
+    "details": {
+      "walletTitle": "تفاصيل المحفظة",
+      "typeTitle": "تفاصيل نوع المحفظة",
+      "walletDescription": "معلومات المحفظة والسعة الحالية.",
+      "typeDescription": "السعة والقيمتان اليومية والشهرية لهذا النوع من المحافظ.",
+      "capacity": "السعة القصوى",
+      "remainingCapacity": "السعة المتبقية",
+      "remainingLimits": "الحدود المتبقية",
+      "dailyRemainingLimits": "الحدود اليومية المتبقية",
+      "monthlyRemainingLimits": "الحدود الشهرية المتبقية",
+      "remainingDepositAmount": "مبلغ الإيداع المتبقي",
+      "remainingTransferAmount": "مبلغ التحويل المتبقي",
+      "notAvailable": "غير متاح"
+    },
+    "delete": {
+      "title": "تأكيد الحذف",
+      "walletDescription": "هل تريد حذف المحفظة «{name}»؟ سيبقى سجل المعاملات التجريبي دون تغيير.",
+      "typeDescription": "هل تريد حذف نوع المحفظة «{name}»؟",
+      "typeInUse": "هناك {count, plural, zero {لا توجد محافظ} one {محفظة واحدة على الأقل في هذه الصفحة تستخدم} two {محفظتان على الأقل في هذه الصفحة تستخدمان} few {{count, number, western} محافظ على الأقل في هذه الصفحة تستخدم} many {{count, number, western} محفظة على الأقل في هذه الصفحة تستخدم} other {{count, number, western} محفظة على الأقل في هذه الصفحة تستخدم}} هذا النوع. أعد تعيين هذه المحافظ أو احذفها قبل حذف النوع."
+    },
+    "errors": {
+      "typeInUse": "لا يزال نوع المحفظة مرتبطًا بمحفظة واحدة أو أكثر.",
+      "walletNotFound": "لم تعد المحفظة موجودة. حدّث القائمة وحاول مرة أخرى.",
+      "typeNotFound": "لم يعد نوع المحفظة موجودًا. حدّث القائمة وحاول مرة أخرى."
+    },
+    "feedback": {
+      "loadingWallets": "جارٍ تحميل المحافظ…",
+      "loadingTypes": "جارٍ تحميل أنواع المحافظ…",
+      "loadingDetails": "جارٍ تحميل التفاصيل…",
+      "walletsLoadError": "تعذّر تحميل المحافظ.",
+      "typesLoadError": "تعذّر تحميل أنواع المحافظ.",
+      "detailsLoadError": "تعذّر تحميل التفاصيل.",
+      "unauthorized": "انتهت صلاحية الجلسة. يرجى تسجيل الدخول مرة أخرى.",
+      "operationError": "تعذّر إكمال عملية المحفظة. تحقق من البيانات وحاول مرة أخرى.",
+      "walletCreated": "تم إنشاء المحفظة.",
+      "walletUpdated": "تم تحديث المحفظة.",
+      "walletDeleted": "تم حذف المحفظة.",
+      "typeCreated": "تم إنشاء نوع المحفظة.",
+      "typeUpdated": "تم تحديث نوع المحفظة.",
+      "typeDeleted": "تم حذف نوع المحفظة.",
+      "saveError": "تعذّر حفظ التغييرات.",
+      "deleteError": "تعذّر حذف السجل."
+    },
+    "futureActions": {
+      "deposit": "إيداع",
+      "withdraw": "سحب",
+      "transfer": "تحويل",
+      "walletLabel": "المحفظة المصدر",
+      "selectWallet": "اختر محفظة",
+      "noWallets": "لا توجد محافظ متاحة",
+      "walletHint": "اختر محفظة من الصفحة المحمّلة حاليًا قبل بدء العملية."
+    },
+    "operationForm": {
+      "depositTitle": "إيداع",
+      "withdrawTitle": "سحب",
+      "transferTitle": "تحويل",
+      "depositDescription": "أدخل المبلغ والرسوم لإيداعهما في هذه المحفظة.",
+      "withdrawDescription": "أدخل المبلغ والرسوم لسحبهما من هذه المحفظة.",
+      "transferDescription": "أدخل المبلغ والرسوم ورقم هاتف المستلم لإجراء التحويل.",
+      "phoneLabel": "رقم هاتف المستلم",
+      "phonePlaceholder": "أدخل رقم هاتف المستلم",
+      "amountLabel": "المبلغ",
+      "transactionFeeLabel": "رسوم المعاملة",
+      "amountInvalid": "أدخل مبلغًا صالحًا أكبر من صفر.",
+      "transactionFeeInvalid": "أدخل رسوم معاملة صالحة تساوي صفرًا أو أكثر.",
+      "phoneRequired": "أدخل رقم هاتف المستلم.",
+      "submit": "تنفيذ العملية"
+    },
+    "operationFeedback": {
+      "depositSuccess": "تم الإيداع بنجاح.",
+      "withdrawSuccess": "تم السحب بنجاح.",
+      "transferSuccess": "تم التحويل بنجاح. المبلغ المُرسل: {send}."
+    },
+    "transactions": {
+      "apiDataNotice": "يتم تحميل سجل المعاملات من الواجهة الخلفية، ويُطبّق التصفية حسب نوع المعاملة على الخادم.",
+      "typeFilter": "نوع المعاملة",
+      "date": "التاريخ",
+      "wallet": "معرّف المحفظة",
+      "type": "النوع",
+      "amount": "المبلغ",
+      "fee": "الرسوم",
+      "phone": "رقم الهاتف",
+      "loading": "جارٍ تحميل المعاملات…",
+      "loadError": "تعذّر تحميل المعاملات.",
+      "detailsLoadError": "تعذّر تحميل تفاصيل المعاملة.",
+      "detailsTitle": "تفاصيل المعاملة",
+      "detailsDescription": "معلومات المعاملة من الواجهة الخلفية.",
+      "deleted": "تم حذف المعاملة.",
+      "deleteError": "تعذّر حذف المعاملة.",
+      "deleteTitle": "حذف المعاملة؟",
+      "deleteDescription": "هل تريد حذف المعاملة {id}؟ لا يمكن التراجع عن هذا الإجراء.",
+      "emptyDescription": "لا توجد معاملات متاحة لنوع المعاملة هذا."
+    }
+  },
+  "productTypes": {
+    "title": "أنواع المنتجات",
+    "description": "نظّم المنتجات ضمن أنواع واضحة قابلة لإعادة الاستخدام.",
+    "actions": {
+      "add": "إضافة نوع منتج",
+      "edit": "تعديل",
+      "delete": "حذف",
+      "editNamed": "تعديل {name}",
+      "deleteNamed": "حذف {name}",
+      "close": "إغلاق",
+      "cancel": "إلغاء",
+      "create": "إنشاء نوع منتج",
+      "saveChanges": "حفظ التغييرات"
+    },
+    "search": {
+      "label": "البحث في أنواع المنتجات",
+      "placeholder": "ابحث بالاسم"
+    },
+    "resultsCount": "{count, plural, zero {لا توجد أنواع منتجات} one {نوع منتج واحد} two {نوعا منتج} few {{count, number, western} أنواع منتجات} many {{count, number, western} نوع منتج} other {{count, number, western} نوع منتج}}",
+    "table": {
+      "name": "الاسم",
+      "id": "المعرّف",
+      "createdAt": "تاريخ الإنشاء",
+      "actions": "الإجراءات"
+    },
+    "empty": {
+      "noMatchesTitle": "لا توجد أنواع منتجات مطابقة",
+      "noMatchesDescription": "جرّب عبارة بحث أخرى أو امسح البحث.",
+      "noRecordsTitle": "لا توجد أنواع منتجات بعد",
+      "noRecordsDescription": "أنشئ نوع منتج للبدء بتنظيم قائمة المنتجات."
+    },
+    "form": {
+      "addTitle": "إضافة نوع منتج",
+      "editTitle": "تعديل نوع منتج",
+      "description": "أدخل اسمًا لنوع المنتج.",
+      "nameLabel": "الاسم",
+      "namePlaceholder": "مثال: الكابلات والمحولات",
+      "validation": {
+        "required": "أدخل اسم نوع المنتج."
+      }
+    },
+    "delete": {
+      "title": "حذف نوع المنتج؟",
+      "description": "سيؤدي ذلك إلى إزالة «{name}» من قائمة أنواع المنتجات. لا يمكن التراجع عن هذا الإجراء."
+    },
+    "feedback": {
+      "loading": "جارٍ تحميل أنواع المنتجات…",
+      "created": "تم إنشاء نوع المنتج.",
+      "updated": "تم تحديث نوع المنتج.",
+      "deleted": "تم حذف نوع المنتج.",
+      "loadError": "تعذّر تحميل أنواع المنتجات.",
+      "saveError": "تعذّر حفظ نوع المنتج.",
+      "deleteError": "تعذّر حذف نوع المنتج.",
+      "unauthorized": "انتهت صلاحية الجلسة. يرجى تسجيل الدخول مرة أخرى."
+    }
+  },
+  "products": {
+    "title": "كتالوج المنتجات",
+    "description": "أدِر المنتجات المسجلة في النظام.",
+    "sections": {
+      "label": "أقسام المنتجات",
+      "products": "المنتجات",
+      "types": "أنواع المنتجات"
+    },
+    "actions": {
+      "add": "إضافة منتج",
+      "edit": "تعديل",
+      "delete": "حذف",
+      "viewNamed": "عرض {name}",
+      "edit": "تعديل",
+      "editNamed": "تعديل {name}",
+      "deleteNamed": "حذف {name}",
+      "clearFilters": "مسح عوامل التصفية",
+      "close": "إغلاق",
+      "cancel": "إلغاء",
+      "create": "إنشاء المنتج",
+      "saveChanges": "حفظ التغييرات"
+    },
+    "search": {
+      "label": "البحث عن المنتجات",
+      "placeholder": "ابحث باسم المنتج أو رقمه التسلسلي"
+    },
+    "filter": {
+      "label": "نوع المنتج",
+      "allTypes": "جميع الأنواع"
+    },
+    "resultsCount": "{count, plural, zero {لا توجد منتجات} one {منتج واحد} two {منتجان} few {{count, number, western} منتجات} many {{count, number, western} منتجًا} other {{count, number, western} منتج}}",
+    "table": {
+      "productName": "اسم المنتج",
+      "serialNumber": "الرقم التسلسلي",
+      "productType": "نوع المنتج",
+      "actions": "الإجراءات"
+    },
+    "unknownProductType": "نوع منتج غير معروف",
+    "pagination": {
+      "showing": "عرض {start}–{end} من {total}",
+      "pageSize": "عدد الصفوف في الصفحة",
+      "page": "الصفحة {page} من {total}",
+      "previous": "السابق",
+      "next": "التالي"
+    },
+    "empty": {
+      "noMatchesTitle": "لا توجد منتجات مطابقة",
+      "noMatchesDescription": "جرّب بحثًا أو نوع منتج مختلفًا، أو امسح عوامل التصفية.",
+      "noRecordsTitle": "لا توجد منتجات بعد",
+      "noRecordsDescription": "أضف منتجًا لبدء إنشاء الكتالوج."
+    },
+    "form": {
+      "addTitle": "إضافة منتج",
+      "editTitle": "تعديل المنتج",
+      "createDescription": "أدخل تفاصيل المنتج ورقمه التسلسلي أو الرمز الشريطي.",
+      "editDescription": "حدّث اسم المنتج ونوعه. لا يمكن تغيير الرقم التسلسلي أو الرمز الشريطي هنا.",
+      "nameLabel": "اسم المنتج",
+      "namePlaceholder": "مثال: محول طاقة USB-C بقدرة 65 واط",
+      "typeLabel": "نوع المنتج",
+      "typePlaceholder": "اختر نوع المنتج",
+      "serialNumberLabel": "الرقم التسلسلي / الرمز الشريطي",
+      "serialNumberPlaceholder": "امسح أو أدخل الرقم التسلسلي أو الرمز الشريطي",
+      "validation": {
+        "nameRequired": "أدخل اسم المنتج.",
+        "serialNumberRequired": "أدخل أو امسح الرقم التسلسلي أو الرمز الشريطي.",
+        "typeRequired": "اختر نوع المنتج.",
+        "noChanges": "غيّر اسم المنتج أو نوعه قبل الحفظ."
+      }
+    },
+    "details": {
+      "description": "معلومات المنتج"
+    },
+    "delete": {
+      "title": "حذف المنتج؟",
+      "description": "سيؤدي ذلك إلى إزالة «{name}» من كتالوج المنتجات. لا يمكن التراجع عن هذا الإجراء."
+    },
+    "feedback": {
+      "loading": "جارٍ تحميل المنتجات…",
+      "created": "تم إنشاء المنتج.",
+      "createdSerial": "تم إنشاء المنتج. رقم التسلسل: {serialNumber}",
+      "updated": "تم تحديث المنتج.",
+      "deleted": "تم حذف المنتج.",
+      "loadError": "تعذّر تحميل المنتجات.",
+      "saveError": "تعذّر حفظ المنتج.",
+      "deleteError": "تعذّر حذف المنتج.",
+      "unauthorized": "انتهت صلاحية الجلسة. يرجى تسجيل الدخول مرة أخرى."
+    }
+  },
+  "inventory": {
+    "title": "إدارة المخزون",
+    "description": "أدِر كميات مخزون المنتجات وأسعارها الحالية.",
+    "sections": {
+      "navigationLabel": "أقسام إدارة المخزون",
+      "tabs": {
+        "stock": "إدارة المخزون",
+        "inventories": "المستودعات",
+        "inventoryStocks": "مخزون المستودعات"
+      },
+      "inventories": {
+        "title": "إدارة المستودعات",
+        "description": "أنشئ المستودعات المستخدمة في الفروع وأدِرها.",
+        "actions": {
+          "add": "إضافة مستودع",
+          "create": "إنشاء مستودع",
+          "editNamed": "تعديل المستودع {name}",
+          "deleteNamed": "حذف المستودع {name}"
+        },
+        "table": {
+          "branchName": "اسم الفرع"
+        },
+        "empty": {
+          "title": "لا توجد مستودعات بعد",
+          "description": "أضف مستودعًا للبدء."
+        },
+        "form": {
+          "addTitle": "إضافة مستودع",
+          "editTitle": "تعديل المستودع",
+          "description": "أدخل اسم الفرع لهذا المستودع.",
+          "branchName": "اسم الفرع",
+          "required": "أدخل اسم الفرع."
+        },
+        "delete": {
+          "title": "حذف المستودع؟",
+          "description": "سيؤدي ذلك إلى إزالة «{name}» من قائمة المستودعات."
+        },
+        "feedback": {
+          "loading": "جارٍ تحميل المستودعات…",
+          "created": "تم إنشاء المستودع.",
+          "updated": "تم تحديث المستودع.",
+          "deleted": "تم حذف المستودع.",
+          "loadError": "تعذّر تحميل المستودعات.",
+          "saveError": "تعذّر حفظ المستودع.",
+          "deleteError": "تعذّر حذف المستودع."
+        }
+      },
+      "inventoryStocks": {
+        "title": "مخزون المستودعات",
+        "description": "أدِر تعيينات المخزون ضمن مستودع محدد.",
+        "actions": {
+          "add": "إضافة مخزون إلى المستودع",
+          "create": "إضافة المخزون",
+          "editNamed": "تعديل مخزون المستودع {name}",
+          "deleteNamed": "إزالة مخزون المستودع {name}"
+        },
+        "filter": {
+          "inventory": "المستودع",
+          "selectInventory": "اختر مستودعًا"
+        },
+        "search": {
+          "label": "البحث في مخزون المستودع",
+          "placeholder": "ابحث بالرقم التسلسلي"
+        },
+        "resultsCount": "{count} تعيين مخزون في {inventory}",
+        "table": {
+          "product": "المنتج",
+          "notAvailable": "غير متوفر"
+        },
+        "empty": {
+          "selectTitle": "اختر مستودعًا",
+          "selectDescription": "اختر مستودعًا لعرض مخزونه وإدارته.",
+          "noMatchesTitle": "لا توجد سجلات مخزون مطابقة",
+          "noMatchesDescription": "جرّب رقمًا تسلسليًا أو حالة أخرى.",
+          "noRecordsTitle": "لا يوجد مخزون في هذا المستودع",
+          "noRecordsDescription": "أضف سجل مخزون إلى هذا المستودع للبدء."
+        },
+        "form": {
+          "addTitle": "إضافة مخزون إلى المستودع",
+          "editTitle": "تحديث مخزون المستودع",
+          "addDescription": "عيّن سجل مخزون موجودًا إلى المستودع المحدد.",
+          "editDescription": "حدّث حالة تعيين المخزون هذا.",
+          "stock": "عنصر متوفر في المخزون",
+          "selectStock": "اختر عنصرًا متوفرًا في المخزون",
+          "loadingStocks": "جارٍ تحميل العناصر المتوفرة…",
+          "noAvailableStocks": "لا توجد عناصر متوفرة لإضافتها.",
+          "selectStockRequired": "اختر عنصرًا متوفرًا في المخزون.",
+          "stockQuantity": "المتاح {quantity}",
+          "quantity": "كمية المستودع",
+          "validation": "أدخل كمية صحيحة تساوي صفرًا أو أكبر."
+        },
+        "delete": {
+          "title": "إزالة المخزون من المستودع؟",
+          "description": "سيؤدي ذلك إلى إزالة التعيين للرقم التسلسلي «{serial}»."
+        },
+        "feedback": {
+          "loading": "جارٍ تحميل مخزون المستودع…",
+          "created": "تمت إضافة المخزون إلى المستودع.",
+          "updated": "تم تحديث مخزون المستودع.",
+          "deleted": "تمت إزالة المخزون من المستودع.",
+          "loadError": "تعذّر تحميل مخزون المستودع.",
+          "inventoriesError": "تعذّر تحميل المستودعات.",
+          "availableStocksError": "تعذّر تحميل العناصر المتوفرة في المخزون.",
+          "saveError": "تعذّر حفظ مخزون المستودع.",
+          "deleteError": "تعذّرت إزالة مخزون المستودع."
+        }
+      }
+    },
+    "actions": {
+      "add": "إضافة مخزون",
+      "view": "عرض",
+      "viewNamed": "عرض مخزون {name}",
+      "editNamed": "تعديل مخزون {name}",
+      "deleteNamed": "حذف مخزون {name}",
+      "edit": "تعديل",
+      "delete": "حذف",
+      "clearFilters": "مسح عوامل التصفية",
+      "close": "إغلاق",
+      "cancel": "إلغاء",
+      "retry": "إعادة المحاولة",
+      "create": "إضافة المخزون",
+      "saveChanges": "حفظ التغييرات"
+    },
+    "search": {
+      "label": "البحث في المخزون",
+      "placeholder": "ابحث بالرقم التسلسلي الكامل للمنتج",
+      "localNote": "يستخدم البحث بالرقم التسلسلي نقطة البحث عن المخزون.",
+      "statusFilterNote": "لا تعيد نقطة البحث حالة المخزون؛ لذلك يُطبّق مرشح الحالة على قائمة المخزون فقط."
+    },
+    "filter": {
+      "product": "المنتج",
+      "allProducts": "جميع المنتجات",
+      "status": "الحالة",
+      "allStatuses": "جميع الحالات"
+    },
+    "status": {
+      "in-stock": "متوفر",
+      "out-of-stock": "غير متوفر",
+      "concluding": "مخزون منخفض"
+    },
+    "resultsCount": "{count, plural, zero {لا توجد سجلات مخزون} one {سجل مخزون واحد} two {سجلا مخزون} few {{count, number, western} سجلات مخزون} many {{count, number, western} سجل مخزون} other {{count, number, western} سجل مخزون}}",
+    "table": {
+      "product": "المنتج",
+      "serialNumber": "الرقم التسلسلي",
+      "quantity": "الكمية",
+      "status": "الحالة",
+      "sellingPrice": "سعر البيع",
+      "wholesalePrice": "سعر الجملة",
+      "purchasePrice": "سعر الشراء",
+      "view": "عرض",
+      "actions": "الإجراءات"
+    },
+    "pagination": {
+      "showing": "عرض {start}–{end} من {total}",
+      "pageSize": "عدد الصفوف في الصفحة",
+      "page": "الصفحة {page} من {total}",
+      "previous": "السابق",
+      "next": "التالي"
+    },
+    "empty": {
+      "noMatchesTitle": "لا توجد سجلات مخزون مطابقة",
+      "noMatchesDescription": "جرّب بحثًا أو منتجًا مختلفًا، أو امسح عوامل التصفية.",
+      "noRecordsTitle": "لا توجد سجلات مخزون بعد",
+      "noRecordsDescription": "أضف مخزونًا إلى أحد المنتجات للبدء."
+    },
+    "form": {
+      "addTitle": "إضافة مخزون",
+      "editTitle": "تعديل المخزون",
+      "addDescription": "سجّل عملية شراء المخزون وتفاصيل المورد.",
+      "editDescription": "حدّث كمية المخزون أو الأسعار الحالية للقطعة.",
+      "product": "المنتج",
+      "selectProduct": "اختر منتجًا",
+      "quantity": "إجمالي الكمية",
+      "purchasePrice": "سعر شراء الدفعة",
+      "sellingPrice": "سعر البيع للقطعة في الدفعة",
+      "wholesalePrice": "سعر الجملة للقطعة في الدفعة",
+      "supplier": "المورد",
+      "selectSupplier": "اختر موردًا",
+      "depositAmount": "مبلغ دفعة المورد",
+      "nextDepositAmount": "مبلغ دفعة المورد التالية",
+      "nextDepositDate": "تاريخ الدفعة التالية",
+      "comments": "ملاحظات",
+      "commentsPlaceholder": "أضف ملاحظة حول عملية شراء المخزون",
+      "currentSellingPrice": "سعر البيع الحالي للقطعة",
+      "currentWholesalePrice": "سعر الجملة الحالي للقطعة",
+      "currentPurchasePrice": "سعر الشراء الحالي للقطعة",
+      "validation": {
+        "required": "هذا الحقل مطلوب.",
+        "productRequired": "اختر منتجًا من الكتالوج.",
+        "productSerialRequired": "المنتج المحدد ليس له رقم تسلسلي.",
+        "supplierRequired": "اختر موردًا.",
+        "dateRequired": "اختر تاريخ ووقت الدفعة التالية.",
+        "dateInvalid": "أدخل تاريخًا ووقتًا صالحين.",
+        "commentsRequired": "أدخل ملاحظة لسجل المخزون.",
+        "nonNegative": "أدخل رقمًا صالحًا يساوي صفرًا أو أكبر.",
+        "integerRequired": "أدخل عددًا صحيحًا للكمية."
+      }
+    },
+    "details": {
+      "description": "تفاصيل المخزون والأسعار الحالية للمنتج",
+      "productId": "معرّف المنتج",
+      "notAvailable": "غير متوفر"
+    },
+    "delete": {
+      "title": "حذف سجل المخزون؟",
+      "description": "سيؤدي ذلك إلى إزالة سجل المخزون الخاص بـ «{name}». لا يمكن التراجع عن هذا الإجراء."
+    },
+    "feedback": {
+      "loading": "جارٍ تحميل المخزون…",
+      "searching": "جارٍ البحث بالرقم التسلسلي…",
+      "loadingLookups": "جارٍ تحميل المنتجات والموردين…",
+      "loadingDetails": "جارٍ تحميل تفاصيل المخزون…",
+      "created": "تمت إضافة سجل المخزون.",
+      "updated": "تم تحديث سجل المخزون.",
+      "deleted": "تم حذف سجل المخزون.",
+      "loadError": "تعذّر تحميل المخزون.",
+      "searchError": "تعذّر البحث عن المخزون.",
+      "productsLoadError": "تعذّر تحميل المنتجات.",
+      "suppliersLoadError": "تعذّر تحميل الموردين.",
+      "detailsError": "تعذّر تحميل تفاصيل المخزون.",
+      "saveError": "تعذّر حفظ سجل المخزون.",
+      "deleteError": "تعذّر حذف سجل المخزون.",
+      "unauthorized": "انتهت صلاحية الجلسة. يرجى تسجيل الدخول مرة أخرى."
+    }
+  },
+  "stockHistory": {
+    "title": "سجل المخزون",
+    "description": "راجع إدخالات المخزون السابقة والمنتجات وتفاصيل الموردين.",
+    "actions": {
+      "view": "عرض",
+      "viewDetails": "عرض التفاصيل",
+      "viewNamed": "عرض تفاصيل سجل {name}",
+      "clearFilters": "مسح عوامل التصفية",
+      "close": "إغلاق",
+      "retry": "إعادة المحاولة"
+    },
+    "search": {
+      "label": "البحث في سجل المخزون",
+      "placeholder": "ابحث باسم المنتج",
+      "localNote": "يقتصر البحث على السجلات المعروضة في الصفحة المحمّلة حاليًا."
+    },
+    "filter": {
+      "product": "المنتج",
+      "allProducts": "جميع المنتجات"
+    },
+    "resultsCount": "{count, plural, zero {لا توجد سجلات} one {سجل واحد} two {سجلان} few {{count, number, western} سجلات} many {{count, number, western} سجلًا} other {{count, number, western} سجل}}",
+    "table": {
+      "product": "المنتج",
+      "supplier": "المورد",
+      "date": "التاريخ",
+      "quantity": "الكمية",
+      "batchSellingPrice": "سعر البيع للدفعة",
+      "batchPurchasePrice": "سعر الشراء للدفعة",
+      "batchWholesalePrice": "سعر الجملة للدفعة",
+      "profitMargin": "هامش الربح",
+      "actions": "الإجراءات"
+    },
+    "pagination": {
+      "showing": "عرض {start}–{end} من {total}",
+      "pageSize": "عدد الصفوف في الصفحة",
+      "page": "الصفحة {page} من {total}",
+      "previous": "السابق",
+      "next": "التالي"
+    },
+    "empty": {
+      "noMatchesTitle": "لا توجد سجلات مطابقة",
+      "noMatchesDescription": "جرّب اسم منتج أو عامل تصفية آخر، أو امسح عوامل التصفية.",
+      "noRecordsTitle": "لا يوجد سجل مخزون بعد",
+      "noRecordsDescription": "ستظهر هنا إدخالات المخزون عند توفرها."
+    },
+    "details": {
+      "description": "تفاصيل سجل المخزون",
+      "productSection": "معلومات المنتج",
+      "productId": "معرّف المنتج",
+      "supplierSection": "معلومات المورد",
+      "supplierPhone": "رقم هاتف المورد",
+      "entrySection": "معلومات إدخال المخزون",
+      "notAvailable": "غير متوفر"
+    },
+    "feedback": {
+      "loading": "جارٍ تحميل سجل المخزون…",
+      "loadingProducts": "جارٍ تحميل المنتجات…",
+      "loadingDetails": "جارٍ تحميل تفاصيل السجل…",
+      "loadError": "تعذّر تحميل سجل المخزون.",
+      "productsError": "تعذّر تحميل المنتجات للتصفية.",
+      "detailsError": "تعذّر تحميل تفاصيل سجل المخزون.",
+      "unauthorized": "انتهت صلاحية الجلسة. يرجى تسجيل الدخول مرة أخرى."
+    }
+  },
+  "suppliers": {
+    "title": "إدارة الموردين",
+    "description": "أدِر بيانات اتصال الموردين ومعلومات حساباتهم.",
+    "actions": {
+      "add": "إضافة مورد",
+      "view": "عرض",
+      "edit": "تعديل",
+      "delete": "حذف",
+      "viewNamed": "عرض {name}",
+      "editNamed": "تعديل {name}",
+      "deleteNamed": "حذف {name}",
+      "clearFilter": "مسح عامل التصفية",
+      "close": "إغلاق",
+      "cancel": "إلغاء",
+      "create": "إنشاء المورد",
+      "saveChanges": "حفظ التغييرات",
+      "retry": "إعادة المحاولة"
+    },
+    "search": {
+      "label": "البحث بأرقام هواتف الموردين",
+      "placeholder": "تصفية حسب رقم الهاتف"
+    },
+    "resultsCount": "{count, plural, zero {لا يوجد موردون} one {مورد واحد} two {موردان} few {{count, number, western} موردين} many {{count, number, western} موردًا} other {{count, number, western} مورد}}",
+    "table": {
+      "name": "اسم المورد",
+      "phoneNumber": "رقم الهاتف",
+      "actions": "الإجراءات"
+    },
+    "pagination": {
+      "showing": "عرض {start}–{end} من {total}",
+      "pageSize": "عدد الصفوف في الصفحة",
+      "page": "الصفحة {page} من {total}",
+      "previous": "السابق",
+      "next": "التالي"
+    },
+    "empty": {
+      "noMatchesTitle": "لا يوجد موردون مطابقون",
+      "noMatchesDescription": "جرّب رقم هاتف آخر أو امسح عامل التصفية.",
+      "noSuppliersTitle": "لا يوجد موردون بعد",
+      "noSuppliersDescription": "أضف موردًا ليكون متاحًا في سجلات المخزون."
+    },
+    "form": {
+      "addTitle": "إضافة مورد",
+      "editTitle": "تعديل المورد",
+      "description": "أدخل بيانات الاتصال بالمورد.",
+      "nameLabel": "اسم المورد",
+      "namePlaceholder": "مثال: شركة القاهرة للتوزيع",
+      "phoneNumberLabel": "رقم الهاتف",
+      "phoneNumberPlaceholder": "أدخل رقم الهاتف",
+      "validation": {
+        "nameRequired": "أدخل اسم المورد.",
+        "phoneRequired": "أدخل رقم الهاتف."
+      }
+    },
+    "details": {
+      "description": "معلومات المورد والحساب",
+      "defferedAmount": "المبلغ المؤجل"
+    },
+    "delete": {
+      "title": "حذف المورد؟",
+      "description": "سيؤدي ذلك إلى إزالة «{name}» من قائمة الموردين. لا يمكن التراجع عن هذا الإجراء."
+    },
+    "states": {
+      "loading": "جارٍ تحميل الموردين…",
+      "loadError": "تعذّر تحميل الموردين. حاول مرة أخرى.",
+      "operationError": "تعذّر تنفيذ عملية المورد. حاول مرة أخرى.",
+      "detailsError": "تعذّر تحميل تفاصيل المورد. حاول مرة أخرى.",
+      "unauthorized": "انتهت صلاحية الجلسة. يرجى تسجيل الدخول مرة أخرى."
+    },
+    "feedback": {
+      "created": "تم إنشاء المورد.",
+      "updated": "تم تحديث المورد.",
+      "deleted": "تم حذف المورد."
+    }
+  },
+  "supplierRecords": {
+    "depositTitle": "مواعيد إيداع الموردين",
+    "depositDescription": "راجع مواعيد إيداع الموردين المجدولة وأدِرها.",
+    "transactionTitle": "معاملات الموردين",
+    "transactionDescription": "سجّل المدفوعات للموردين وراجعها.",
+    "actions": {
+      "addDeposit": "إضافة موعد إيداع",
+      "addTransaction": "إضافة معاملة",
+      "view": "عرض",
+      "edit": "تعديل",
+      "delete": "حذف",
+      "viewNamed": "عرض السجل للمورد {name}",
+      "editNamed": "تعديل السجل للمورد {name}",
+      "deleteNamed": "حذف السجل للمورد {name}",
+      "clearFilter": "مسح عامل التصفية",
+      "retry": "إعادة المحاولة",
+      "close": "إغلاق",
+      "cancel": "إلغاء",
+      "create": "إنشاء",
+      "saveChanges": "حفظ التغييرات"
+    },
+    "filters": {
+      "allSuppliers": "جميع الموردين"
+    },
+    "fields": {
+      "supplier": "المورد",
+      "phoneNumber": "رقم الهاتف",
+      "depositAmount": "مبلغ الإيداع",
+      "depositDate": "تاريخ الإيداع",
+      "nextDeposit": "الإيداع التالي",
+      "transferredAmount": "المبلغ المحوّل",
+      "timestamp": "تاريخ التسجيل",
+      "comments": "ملاحظات",
+      "actions": "الإجراءات"
+    },
+    "details": {
+      "notAvailable": "غير متوفر"
+    },
+    "form": {
+      "selectSupplier": "اختر موردًا",
+      "selectNextDeposit": "اختر إيداعًا مجدولًا",
+      "noNextDeposits": "لا توجد إيداعات مجدولة لهذا المورد"
+    },
+    "depositForm": {
+      "createTitle": "إضافة موعد إيداع",
+      "editTitle": "تعديل موعد الإيداع",
+      "description": "أدخل مبلغ الإيداع وتاريخه المجدول."
+    },
+    "transactionForm": {
+      "createTitle": "إضافة معاملة مورد",
+      "editTitle": "تعديل معاملة المورد",
+      "description": "أدخل مبلغ الدفعة وملاحظات اختيارية."
+    },
+    "depositDetails": {
+      "title": "تفاصيل موعد الإيداع"
+    },
+    "transactionDetails": {
+      "title": "تفاصيل معاملة المورد"
+    },
+    "validation": {
+      "supplierRequired": "اختر موردًا.",
+      "amountRequired": "أدخل مبلغًا صالحًا.",
+      "dateRequired": "اختر تاريخ الإيداع.",
+      "dateInvalid": "أدخل تاريخ إيداع صالحًا.",
+      "nextDepositRequired": "اختر إيداعًا مجدولًا."
+    },
+    "resultsCount": "{count, plural, zero {لا توجد سجلات} one {سجل واحد} two {سجلان} few {{count, number, western} سجلات} many {{count, number, western} سجلًا} other {{count, number, western} سجل}}",
+    "pagination": {
+      "showing": "عرض {start}–{end} من {total}",
+      "pageSize": "عدد الصفوف في الصفحة",
+      "page": "الصفحة {page} من {total}",
+      "previous": "السابق",
+      "next": "التالي"
+    },
+    "empty": {
+      "title": "لا توجد سجلات بعد",
+      "description": "ستظهر السجلات هنا بعد إنشائها.",
+      "filteredTitle": "لا توجد سجلات مطابقة",
+      "filteredDescription": "جرّب موردًا آخر أو امسح عامل التصفية."
+    },
+    "delete": {
+      "title": "حذف السجل؟",
+      "depositDescription": "سيؤدي ذلك إلى حذف موعد الإيداع للمورد {supplier}. لا يمكن التراجع عن هذا الإجراء.",
+      "transactionDescription": "سيؤدي ذلك إلى حذف معاملة المورد {supplier}. لا يمكن التراجع عن هذا الإجراء."
+    },
+    "feedback": {
+      "loading": "جارٍ تحميل سجلات الموردين…",
+      "loadError": "تعذّر تحميل سجلات الموردين.",
+      "suppliersError": "تعذّر تحميل خيارات الموردين.",
+      "saveError": "تعذّر حفظ سجل المورد.",
+      "deleteError": "تعذّر حذف سجل المورد.",
+      "unauthorized": "انتهت صلاحية الجلسة. يرجى تسجيل الدخول مرة أخرى.",
+      "depositCreated": "تم إنشاء موعد الإيداع.",
+      "depositUpdated": "تم تحديث موعد الإيداع.",
+      "depositDeleted": "تم حذف موعد الإيداع.",
+      "transactionCreated": "تم إنشاء معاملة المورد.",
+      "transactionUpdated": "تم تحديث معاملة المورد.",
+      "transactionDeleted": "تم حذف معاملة المورد."
+    }
+  },
+  "branchInventory": {
+    "title": "مخزون الفروع",
+    "description": "راجع كميات المخزون الموجودة في كل فرع.",
+    "actions": {
+      "retry": "إعادة المحاولة",
+      "view": "عرض",
+      "viewNamed": "عرض {name}",
+      "edit": "تعديل",
+      "editNamed": "تعديل {name}",
+      "deleteNamed": "حذف {name}",
+      "close": "إغلاق",
+      "cancel": "إلغاء",
+      "save": "حفظ",
+      "delete": "حذف"
+    },
+    "search": {
+      "label": "البحث في مخزون الفرع",
+      "placeholder": "ابحث بالرقم التسلسلي الكامل للمنتج"
+    },
+    "filter": {
+      "branch": "الفرع",
+      "status": "الحالة",
+      "allStatuses": "جميع الحالات",
+      "allBranches": "جميع الفروع",
+      "selectBranch": "اختر فرعًا",
+      "selectBranchPrompt": "اختر فرعًا لعرض مخزونه.",
+      "noBranchesAvailable": "لا توجد فروع متاحة."
+    },
+    "resultsCount": "{count, plural, zero {لا توجد منتجات} one {منتج واحد} two {منتجان} few {{count, number, western} منتجات} many {{count, number, western} منتجًا} other {{count, number, western} منتج}}",
+    "status": {
+      "in-stock": "متوفر",
+      "out-of-stock": "غير متوفر",
+      "concluding": "مخزون منخفض"
+    },
+    "table": {
+      "product": "المنتج",
+      "serialNumber": "الرقم التسلسلي",
+      "quantity": "كمية الفرع",
+      "status": "الحالة",
+      "view": "عرض",
+      "actions": "الإجراءات"
+    },
+    "pagination": {
+      "showing": "عرض {start}–{end} من {total}",
+      "pageSize": "عدد الصفوف في الصفحة",
+      "page": "الصفحة {page} من {total}",
+      "previous": "السابق",
+      "next": "التالي"
+    },
+    "empty": {
+      "title": "لا يوجد مخزون للفروع",
+      "description": "ستظهر هنا المنتجات المحوّلة إلى هذا الفرع."
+    },
+    "form": {
+      "title": "تحديث كمية الفرع",
+      "validation": {
+        "quantity": "أدخل عددًا صحيحًا غير سالب."
+      }
+    },
+    "details": {
+      "description": "تفاصيل المنتج وكمية الفرع",
+      "productType": "نوع المنتج",
+      "notAvailable": "غير متوفر"
+    },
+    "delete": {
+      "title": "حذف سجل مخزون الفرع؟",
+      "description": "سيؤدي ذلك إلى إزالة سجل مخزون الفرع للمنتج «{name}». لا يمكن التراجع عن هذا الإجراء."
+    },
+    "feedback": {
+      "loading": "جارٍ تحميل مخزون الفروع…",
+      "searching": "جارٍ البحث في مخزون الفرع…",
+      "searchError": "تعذّر البحث في مخزون الفرع.",
+      "loadingDetails": "جارٍ تحميل تفاصيل المخزون…",
+      "loadError": "تعذّر تحميل مخزون الفروع.",
+      "branchesError": "تعذّر تحميل الفروع.",
+      "detailsError": "تعذّر تحميل تفاصيل مخزون الفرع.",
+      "updateError": "تعذّر تحديث مخزون الفرع.",
+      "deleteError": "تعذّر حذف مخزون الفرع.",
+      "updated": "تم تحديث مخزون الفرع.",
+      "deleted": "تم حذف مخزون الفرع.",
+      "unauthorized": "انتهت صلاحية الجلسة. يرجى تسجيل الدخول مرة أخرى."
+    },
+    "sections": {
+      "label": "أقسام مخزون الفرع",
+      "inventory": "مخزون الفرع",
+      "transferHistory": "سجل التحويلات"
+    },
+    "transferHistory": {
+      "title": "سجل تحويلات مخزون الفرع",
+      "description": "راجع التحويلات من هذا الفرع إلى فروع أو مخازن أخرى.",
+      "localOnlyNotice": "معاينة للواجهة فقط: تُحفظ تغييرات سجل التحويلات في هذه الصفحة ولا تُرسل إلى الخادم.",
+      "actions": {
+        "toBranch": "تحويل إلى فرع",
+        "toInventory": "تحويل إلى مخزن",
+        "create": "إنشاء تحويل",
+        "clearFilters": "مسح عوامل التصفية",
+        "editNamed": "تحديث تحويل {name}",
+        "deleteNamed": "حذف تحويل {name}",
+        "mutationsUnavailable": "لا تدعم واجهة برمجة التطبيقات المتاحة تحديث سجل التحويل أو حذفه."
+      },
+      "filter": {
+        "targetType": "نوع الوجهة",
+        "allTargetTypes": "جميع أنواع الوجهات",
+        "source": "المصدر",
+        "allSources": "جميع المصادر",
+        "target": "الوجهة",
+        "allTargets": "جميع الوجهات",
+        "stock": "المخزون",
+        "allStocks": "جميع المنتجات"
+      },
+      "targetType": {
+        "branch": "فرع",
+        "inventory": "مخزن"
+      },
+      "table": {
+        "source": "المصدر",
+        "target": "الوجهة",
+        "targetType": "نوع الوجهة",
+        "stock": "المنتج",
+        "quantity": "الكمية"
+      },
+      "resultsCount": "{count, plural, zero {لا توجد تحويلات} one {تحويل واحد} two {تحويلان} few {{count, number, western} تحويلات} many {{count, number, western} تحويلًا} other {{count, number, western} تحويل}}",
+      "pagination": {
+        "showing": "عرض {start}–{end} من {total}",
+        "pageSize": "عدد الصفوف في الصفحة",
+        "page": "الصفحة {page} من {total}",
+        "previous": "السابق",
+        "next": "التالي"
+      },
+      "empty": {
+        "title": "لا توجد تحويلات",
+        "description": "أنشئ تحويلًا لمخزون الفرع ليظهر هنا.",
+        "filteredDescription": "لا توجد تحويلات تطابق عوامل التصفية المحددة."
+      },
+      "form": {
+        "createTitle": {
+          "branch": "تحويل المخزون إلى فرع",
+          "inventory": "تحويل المخزون إلى مخزن"
+        },
+        "createDescription": {
+          "branch": "اختر الفرع الوجهة ومخزون الفرع والكمية.",
+          "inventory": "اختر المخزن الوجهة ومخزون الفرع والكمية."
+        },
+        "editTitle": "تحديث تحويل مخزون الفرع",
+        "editDescription": "حدّث الوجهة أو المخزون أو كمية التحويل.",
+        "userTarget": "الوجهة",
+        "selectTarget": {
+          "branch": "اختر فرعًا",
+          "inventory": "اختر مخزنًا"
+        },
+        "stock": "مخزون الفرع",
+        "selectStock": "اختر مخزون الفرع",
+        "selectStockForQuantity": "اختر منتجًا لعرض الكمية المتاحة.",
+        "availableQuantity": "الكمية المتاحة للتحويل: {quantity}",
+        "quantity": "الكمية",
+        "quantityPlaceholder": "أدخل الكمية",
+        "validation": {
+          "targetRequired": "اختر وجهة.",
+          "stockRequired": "اختر مخزون الفرع.",
+          "quantityInvalid": "أدخل عددًا صحيحًا موجبًا.",
+          "quantityExceedsAvailable": "لا يمكن أن تتجاوز الكمية المتاحة {quantity}."
+        }
+      },
+      "delete": {
+        "title": "حذف هذا التحويل؟",
+        "description": "سيؤدي ذلك إلى إزالة تحويل «{stock}» إلى «{target}» من الصفحة."
+      },
+      "feedback": {
+        "loadingOptions": "جارٍ تحميل الفروع والمخازن ومخزون الفرع…",
+        "created": "تم إنشاء تحويل المخزون.",
+        "createError": "تعذّر إنشاء تحويل المخزون.",
+        "mutationsUnavailable": "يدعم سجل تحويلات الفرع العرض والإنشاء فقط؛ لا تتوفر نقاط نهاية للتحديث أو الحذف.",
+        "optionsError": "تعذّر تحميل خيارات نموذج التحويل.",
+        "unauthorized": "انتهت صلاحية الجلسة. يرجى تسجيل الدخول مرة أخرى.",
+        "selectSource": "اختر فرع المصدر قبل إنشاء التحويل.",
+        "invalidOptions": "اختر وجهة ومنتجًا صالحين.",
+        "createdLocally": "أُضيف التحويل إلى هذه الصفحة فقط ولم يُرسل إلى الخادم.",
+        "updatedLocally": "حُدّث التحويل في هذه الصفحة فقط ولم يُرسل إلى الخادم.",
+        "deletedLocally": "أُزيل التحويل من هذه الصفحة فقط."
+      }
+    }
+  },
+  "branchManagement": {
+    "title": "إدارة الفروع",
+    "description": "أدِر الفروع المتاحة في نظامك.",
+    "sections": {
+      "label": "أقسام إدارة الفروع",
+      "branches": "الفروع",
+      "supplies": "سجل التوريدات"
+    },
+    "actions": {
+      "add": "إضافة فرع",
+      "supply": "توريد",
+      "supplying": "جارٍ التوريد…",
+      "view": "عرض",
+      "edit": "تعديل",
+      "delete": "حذف",
+      "viewNamed": "عرض {name}",
+      "editNamed": "تعديل {name}",
+      "deleteNamed": "حذف {name}",
+      "close": "إغلاق",
+      "cancel": "إلغاء",
+      "create": "إنشاء الفرع",
+      "saveChanges": "حفظ التغييرات",
+      "retry": "إعادة المحاولة"
+    },
+    "resultsCount": "{count, plural, zero {لا توجد فروع} one {فرع واحد} two {فرعان} few {{count, number, western} فروع} many {{count, number, western} فرعًا} other {{count, number, western} فرع}}",
+    "table": {
+      "name": "اسم الفرع",
+      "actions": "الإجراءات"
+    },
+    "empty": {
+      "title": "لا توجد فروع بعد",
+      "description": "أضف فرعًا ليكون متاحًا في جميع أنحاء النظام."
+    },
+    "form": {
+      "addTitle": "إضافة فرع",
+      "editTitle": "تعديل الفرع",
+      "description": "أدخل اسم هذا الفرع.",
+      "nameLabel": "اسم الفرع",
+      "namePlaceholder": "مثال: فرع وسط البلد",
+      "validation": {
+        "required": "أدخل اسم الفرع."
+      }
+    },
+    "details": {
+      "description": "معلومات الفرع",
+      "id": "معرّف الفرع",
+      "loadError": "تعذّر تحميل تفاصيل الفرع. حاول مرة أخرى.",
+      "supply": {
+        "title": "إحصاءات المبيعات والصيانة",
+        "description": "قيم التوريد المسجّلة لهذا الفرع.",
+        "sales": "الإيصالات والمبيعات",
+        "maintenance": "الصيانة",
+        "receiptsTotal": "إجمالي الإيصالات",
+        "salesTotal": "إجمالي المبيعات",
+        "maintenanceSum": "مجموع الصيانة",
+        "maintenanceTotal": "إجمالي الصيانة",
+        "timestamp": "وقت بيانات التوريد",
+        "loading": "جارٍ تحميل بيانات التوريد…",
+        "unavailable": "بيانات التوريد غير متاحة لهذا الفرع.",
+        "missingTimestamp": "الوقت غير متاح."
+      }
+    },
+    "delete": {
+      "title": "حذف الفرع؟",
+      "description": "سيؤدي ذلك إلى إزالة «{name}» من قائمة الفروع. لا يمكن التراجع عن هذا الإجراء."
+    },
+    "states": {
+      "loading": "جارٍ تحميل الفروع…",
+      "loadError": "تعذّر تحميل الفروع. حاول مرة أخرى.",
+      "operationError": "تعذّر تحديث الفرع. حاول مرة أخرى.",
+      "unauthorized": "انتهت صلاحية الجلسة. يرجى تسجيل الدخول مرة أخرى."
+    },
+    "feedback": {
+      "created": "تم إنشاء الفرع.",
+      "updated": "تم تحديث الفرع.",
+      "deleted": "تم حذف الفرع.",
+      "supplied": "تم إنشاء لقطة توريد الفرع."
+    },
+    "supplies": {
+      "title": "سجل توريدات الفروع",
+      "description": "راجع سجلات التوريد والصيانة حسب الفرع.",
+      "actions": {
+        "view": "عرض التفاصيل",
+        "edit": "تحديث",
+        "delete": "حذف",
+        "clearFilters": "مسح عوامل التصفية",
+        "viewNamed": "عرض توريد {name}",
+        "editNamed": "تحديث توريد {name}",
+        "deleteNamed": "حذف توريد {name}"
+      },
+      "table": {
+        "receiptsTotal": "إجمالي الإيصالات",
+        "salesTotal": "إجمالي المبيعات",
+        "maintenanceSum": "مجموع الصيانة",
+        "maintenanceTotal": "إجمالي الصيانة",
+        "branch": "الفرع",
+        "timestamp": "التاريخ والوقت"
+      },
+      "filter": {
+        "branch": "الفرع",
+        "allBranches": "جميع الفروع",
+        "dateFrom": "من تاريخ",
+        "dateTo": "إلى تاريخ"
+      },
+      "resultsCount": "{count, plural, zero {لا توجد سجلات توريد} one {سجل توريد واحد} two {سجلا توريد} few {{count, number, western} سجلات توريد} many {{count, number, western} سجل توريد} other {{count, number, western} سجل توريد}}",
+      "pagination": {
+        "showing": "عرض {start}–{end} من {total}",
+        "pageSize": "عدد الصفوف في الصفحة",
+        "page": "الصفحة {page} من {total}",
+        "previous": "السابق",
+        "next": "التالي"
+      },
+      "empty": {
+        "title": "لا توجد سجلات توريد بعد",
+        "description": "تظهر هنا لقطات التوريد التي أُنشئت من تفاصيل الفرع.",
+        "filteredDescription": "لا توجد سجلات توريد تطابق عوامل التصفية المحددة."
+      },
+      "form": {
+        "editTitle": "تحديث توريد الفرع",
+        "description": "حدّث إجماليات سجل التوريد. لا يمكن تغيير الفرع أو الوقت.",
+        "selectBranch": "اختر فرعًا",
+        "validation": {
+          "required": "اختر فرعًا ووقتًا صالحًا وأدخل قيمًا غير سالبة لجميع الإجماليات."
+        }
+      },
+      "details": {
+        "description": "إجماليات توريد الفرع ووقته"
+      },
+      "delete": {
+        "title": "حذف سجل التوريد؟",
+        "description": "سيؤدي ذلك إلى حذف سجل التوريد للفرع «{branch}» من الخادم."
+      },
+      "feedback": {
+        "loading": "جارٍ تحميل سجل توريدات الفروع…",
+        "loadError": "تعذّر تحميل سجل توريدات الفروع.",
+        "unauthorized": "انتهت صلاحية الجلسة. يرجى تسجيل الدخول مرة أخرى.",
+        "updateError": "تعذّر تحديث سجل التوريد.",
+        "deleteError": "تعذّر حذف سجل التوريد.",
+        "updated": "تم تحديث سجل التوريد.",
+        "deleted": "تم حذف سجل التوريد."
+      }
+    }
+  },
+  "employees": {
+    "title": "إدارة الموظفين",
+    "description": "أدِر حسابات الموظفين وراجع جلستك الخاصة.",
+    "sections": {
+      "label": "أقسام إدارة الموظفين",
+      "employees": "الموظفون",
+      "sessions": "جلسات الموظفين",
+      "sessionHistory": "سجل الجلسات",
+      "ownSession": "جلستي"
+    },
+    "actions": {
+      "add": "إضافة موظف",
+      "view": "عرض",
+      "edit": "تعديل",
+      "delete": "حذف",
+      "activate": "تفعيل",
+      "deactivate": "إلغاء التفعيل",
+      "regeneratePassword": "إعادة إنشاء كلمة المرور",
+      "viewNamed": "عرض {name}",
+      "editNamed": "تعديل {name}",
+      "deleteNamed": "حذف {name}",
+      "activateNamed": "تفعيل {name}",
+      "deactivateNamed": "إلغاء تفعيل {name}",
+      "regeneratePasswordNamed": "إعادة إنشاء كلمة مرور {name}",
+      "clearFilters": "مسح عوامل التصفية",
+      "close": "إغلاق",
+      "cancel": "إلغاء",
+      "create": "إنشاء الموظف",
+      "save": "حفظ",
+      "saving": "جارٍ الحفظ…",
+      "deleting": "جارٍ الحذف…",
+      "saveChanges": "حفظ التغييرات",
+      "retry": "إعادة المحاولة"
+    },
+    "filters": {
+      "branch": "الفرع",
+      "allBranches": "جميع الفروع",
+      "role": "الدور",
+      "allRoles": "جميع الأدوار",
+      "status": "الحالة",
+      "allStatuses": "جميع الحالات"
+    },
+    "roles": {
+      "admin": "مسؤول",
+      "inventory-man": "مدير المخزون",
+      "cashier": "أمين الصندوق",
+      "salesman": "مندوب المبيعات",
+      "sales-man": "مندوب مبيعات"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "resultsCount": "{count, plural, zero {لا يوجد موظفون} one {موظف واحد} two {موظفان} few {{count, number, western} موظفين} many {{count, number, western} موظفًا} other {{count, number, western} موظف}}",
+    "table": {
+      "name": "الاسم",
+      "email": "البريد الإلكتروني",
+      "role": "الدور",
+      "branch": "الفرع",
+      "status": "الحالة",
+      "actions": "الإجراءات"
+    },
+    "sessions": {
+      "title": "جلسات الموظفين",
+      "description": "حالة الجلسة الحالية للموظفين.",
+      "routeUnavailable": "يستخدم الخادم حاليًا مسار سجل الجلسات لكل من السجل والجلسات الحالية. يلزم توفير مسار منفصل للجلسات الحالية لعرض هذه القائمة.",
+      "table": {
+        "employee": "اسم الموظف",
+        "status": "الحالة",
+        "timestamp": "الوقت"
+      },
+      "status": {
+        "open": "مفتوحة",
+        "close": "مغلقة"
+      },
+      "notStartedYet": "لم تبدأ بعد",
+      "empty": "لا توجد جلسات موظفين."
+    },
+    "sessionHistory": {
+      "title": "سجل جلسات الموظفين",
+      "description": "راجع جلسات الموظفين السابقة وأدِرها.",
+      "table": {
+        "employee": "اسم الموظف",
+        "start": "البداية",
+        "end": "النهاية"
+      },
+      "actions": {
+        "update": "تحديث",
+        "updateNamed": "تحديث جلسة {name}",
+        "delete": "حذف",
+        "deleteNamed": "حذف جلسة {name}"
+      },
+      "empty": "لا يوجد سجل لجلسات الموظفين.",
+      "loadError": "تعذّر تحميل سجل جلسات الموظفين.",
+      "updated": "تم تحديث سجل جلسة الموظف.",
+      "deleted": "تم حذف سجل جلسة الموظف.",
+      "updateError": "تعذّر تحديث سجل الجلسة.",
+      "deleteError": "تعذّر حذف سجل الجلسة.",
+      "editTitle": "تحديث جلسة الموظف",
+      "editDescription": "حدّث وقت بدء وانتهاء جلسة {name}.",
+      "deleteTitle": "حذف جلسة الموظف؟",
+      "deleteDescription": "هل تريد حذف سجل الجلسة للموظف {name}؟",
+      "validation": {
+        "required": "أدخل وقت البدء أو الانتهاء أو كليهما.",
+        "invalid": "أدخل تواريخ جلسة صالحة."
+      }
+    },
+    "ownSession": {
+      "title": "جلستي الوظيفية",
+      "description": "افتح جلستك أو أغلقها وراجع الوقت المنقضي.",
+      "actions": {
+        "open": "فتح الجلسة",
+        "close": "إغلاق الجلسة"
+      },
+      "elapsedTime": "الوقت المنقضي",
+      "noRunningSession": "لا توجد جلسة قيد التشغيل.",
+      "yourSessionStartedAt": "بدأت جلستك في {start}.",
+      "beforeSix": "وقت الجلسة ليس قبل الساعة 6 صباحًا.",
+      "afterEleven": "وقت الجلسة ليس قبل الساعة 11 صباحًا.",
+      "serverActionsUnavailable": "معلومات الجلسة غير متاحة حتى تسجيل الدخول.",
+      "scheduleErrorsReturnedByServer": "سيعرض الخادم سبب تعذّر فتح الجلسة إذا كان الوقت خارج النافذة المسموح بها.",
+      "loadError": "تعذّر تحميل جلستك.",
+      "operationError": "تعذّر إكمال إجراء الجلسة.",
+      "loading": "جارٍ تحميل جلستك…"
+    },
+    "pagination": {
+      "showing": "عرض {start}–{end} من {total}",
+      "pageSize": "عدد الصفوف في الصفحة",
+      "page": "الصفحة {page} من {total}",
+      "previous": "السابق",
+      "next": "التالي"
+    },
+    "empty": {
+      "noMatchesTitle": "لا يوجد موظفون مطابقون",
+      "noMatchesDescription": "جرّب عوامل تصفية مختلفة أو امسحها.",
+      "noEmployeesTitle": "لا يوجد موظفون بعد",
+      "noEmployeesDescription": "أضف موظفًا لإدارة الوصول إلى نظامك."
+    },
+    "form": {
+      "addTitle": "إضافة موظف",
+      "editTitle": "تعديل الموظف",
+      "createDescription": "أدخل بيانات الموظف واختر دوره.",
+      "editDescription": "حدّث اسم الموظف أو دوره أو الفرع المعيّن له.",
+      "name": "الاسم",
+      "namePlaceholder": "أدخل اسم الموظف",
+      "role": "الدور",
+      "selectRole": "اختر دورًا",
+      "branch": "الفرع",
+      "selectBranch": "اختر فرعًا",
+      "validation": {
+        "nameRequired": "أدخل اسم الموظف.",
+        "roleRequired": "اختر دور الموظف.",
+        "branchRequired": "اختر فرعًا لهذا الدور."
+      }
+    },
+    "details": {
+      "description": "تفاصيل حساب الموظف وتعيينه",
+      "id": "معرّف الموظف"
+    },
+    "delete": {
+      "title": "حذف الموظف؟",
+      "description": "سيؤدي ذلك إلى إزالة «{name}» من قائمة الموظفين. لا يمكن التراجع عن هذا الإجراء."
+    },
+    "password": {
+      "confirmTitle": "إعادة إنشاء كلمة المرور؟",
+      "confirmDescription": "سيتم إنشاء كلمة مرور جديدة لـ {name}، ولن تعمل كلمة المرور الحالية بعد ذلك."
+    },
+    "credentials": {
+      "title": "بيانات دخول الموظف",
+      "description": "تُعرض بيانات الدخول الصادرة من الخادم مرة واحدة فقط. احفظها بأمان قبل الإغلاق.",
+      "email": "البريد الإلكتروني",
+      "password": "كلمة المرور المؤقتة",
+      "oneTimeNotice": "لن تظهر كلمة المرور مرة أخرى بعد إغلاق هذه اللوحة."
+    },
+    "notAvailable": "غير معيّن",
+    "states": {
+      "loading": "جارٍ تحميل الموظفين…",
+      "loadError": "تعذّر تحميل الموظفين. حاول مرة أخرى.",
+      "operationError": "تعذّر إكمال إجراء الموظف. حاول مرة أخرى.",
+      "unauthorized": "انتهت صلاحية الجلسة أو ليست لديك صلاحية الوصول. سجّل الدخول مرة أخرى.",
+      "branchesError": "تعذّر تحميل الفروع لتعيين الموظفين.",
+      "detailsError": "تعذّر تحميل تفاصيل الموظف. حاول مرة أخرى.",
+      "detailsLoading": "جارٍ تحميل تفاصيل الموظف…"
+    },
+    "feedback": {
+      "created": "تم إنشاء الموظف.",
+      "updated": "تم تحديث الموظف.",
+      "deleted": "تم حذف الموظف.",
+      "activated": "تم تفعيل الموظف.",
+      "deactivated": "تم إلغاء تفعيل الموظف.",
+      "passwordRegenerated": "تم إنشاء كلمة مرور جديدة للموظف."
+    }
+  },
+  "transfers": {
+    "title": "تحويلات المخزون",
+    "description": "أدِر عمليات التحويل من المخزون المركزي إلى الفروع.",
+    "actions": {
+      "new": "تحويل جديد",
+      "view": "عرض",
+      "edit": "تعديل",
+      "delete": "حذف",
+      "viewNamed": "عرض تحويل {name}",
+      "editNamed": "تعديل تحويل {name}",
+      "deleteNamed": "حذف تحويل {name}",
+      "clearFilters": "مسح عوامل التصفية",
+      "close": "إغلاق",
+      "cancel": "إلغاء",
+      "create": "إنشاء التحويل",
+      "saveChanges": "حفظ التغييرات",
+      "retry": "إعادة المحاولة"
+    },
+    "filter": {
+      "branch": "الفرع",
+      "allBranches": "جميع الفروع",
+      "product": "المنتج",
+      "allProducts": "جميع المنتجات"
+    },
+    "resultsCount": "{count, plural, zero {لا توجد تحويلات} one {تحويل واحد} two {تحويلان} few {{count, number, western} تحويلات} many {{count, number, western} تحويلًا} other {{count, number, western} تحويل}}",
+    "table": {
+      "branch": "الفرع",
+      "product": "المنتج",
+      "timestamp": "تاريخ التحويل",
+      "quantity": "الكمية",
+      "actions": "الإجراءات"
+    },
+    "pagination": {
+      "showing": "عرض {start}–{end} من {total}",
+      "pageSize": "عدد الصفوف في الصفحة",
+      "page": "الصفحة {page} من {total}",
+      "previous": "السابق",
+      "next": "التالي"
+    },
+    "empty": {
+      "noMatchesTitle": "لا توجد تحويلات مطابقة",
+      "noMatchesDescription": "جرّب فرعًا أو منتجًا آخر، أو امسح عوامل التصفية.",
+      "noTransfersTitle": "لا توجد تحويلات بعد",
+      "noTransfersDescription": "أنشئ تحويلًا من المخزون المركزي إلى أحد الفروع."
+    },
+    "form": {
+      "createTitle": "تحويل جديد",
+      "editTitle": "تعديل التحويل",
+      "createDescription": "اختر الفرع والمنتج والكمية المطلوب تحويلها.",
+      "editDescription": "حدّث الفرع أو المنتج أو كمية هذا التحويل.",
+      "branch": "الفرع",
+      "selectBranch": "اختر فرعًا",
+      "product": "المنتج",
+      "selectProduct": "اختر منتجًا",
+      "availableQuantity": "الكمية المتاحة للتحويل: {quantity}",
+      "loadingAvailableQuantity": "جارٍ تحميل الكمية المتاحة…",
+      "availableQuantityError": "تعذّر تحميل الكمية المتاحة.",
+      "quantity": "الكمية",
+      "quantityPlaceholder": "أدخل عددًا صحيحًا أكبر من صفر",
+      "summaryTitle": "ملخص التحويل",
+      "validation": {
+        "branchRequired": "اختر فرعًا.",
+        "productRequired": "اختر منتجًا.",
+        "quantityRequired": "أدخل الكمية.",
+        "quantityInvalid": "يجب أن تكون الكمية عددًا صحيحًا موجبًا."
+      }
+    },
+    "details": {
+      "description": "معلومات التحويل",
+      "branchId": "معرّف الفرع",
+      "productId": "معرّف المنتج",
+      "notAvailable": "غير متوفر"
+    },
+    "delete": {
+      "title": "حذف التحويل؟",
+      "description": "سيؤدي ذلك إلى إزالة تحويل «{product}» إلى «{branch}». لا يمكن التراجع عن هذا الإجراء."
+    },
+    "feedback": {
+      "created": "تم إنشاء التحويل.",
+      "updated": "تم تحديث التحويل.",
+      "deleted": "تم حذف التحويل.",
+      "loading": "جارٍ تحميل التحويلات…",
+      "loadingOptions": "جارٍ تحميل الفروع والمنتجات…",
+      "loadingDetails": "جارٍ تحميل تفاصيل التحويل…",
+      "loadError": "تعذّر تحميل التحويلات.",
+      "optionsError": "تعذّر تحميل خيارات الفروع أو المنتجات.",
+      "detailsError": "تعذّر تحميل تفاصيل التحويل.",
+      "saveError": "تعذّر حفظ التحويل.",
+      "deleteError": "تعذّر حذف التحويل.",
+      "unauthorized": "انتهت صلاحية جلستك. سجّل الدخول مرة أخرى."
+    }
+  },
+  "designSystem": {
+    "eyebrow": "نقطة البيع / الأساسيات",
+    "title": "نظام التصميم",
+    "intro": "أساس عملي لتجربة نقطة بيع واضحة ومتناسقة.",
+    "typography": {
+      "title": "الطباعة",
+      "description": "نظام مرن يدعم العربية باستخدام خطوط النظام.",
+      "pageTitleLabel": "عنوان الصفحة",
+      "pageTitleExample": "تسلسل واضح وخطوط مميزة",
+      "sectionHeadingLabel": "عنوان القسم",
+      "sectionHeadingExample": "عنوان قسم",
+      "cardTitleLabel": "عنوان البطاقة",
+      "cardTitleExample": "عنوان موجز للبطاقة",
+      "bodyLabel": "النص الأساسي",
+      "bodyExample": "نص مريح لمحتوى الواجهة والأوصاف التوضيحية.",
+      "secondaryLabel": "نص ثانوي",
+      "secondaryExample": "نص أقل بروزًا للتلميحات والأوصاف والتفاصيل الثانوية.",
+      "smallLabel": "تسمية صغيرة",
+      "smallLabelExample": "آخر تحديث",
+      "numericLabel": "قيمة رقمية",
+      "numericExample": "١٬٢٤٠٫٥٠"
+    },
+    "buttons": {
+      "title": "الأزرار",
+      "description": "حالات وأحجام متناسقة.",
+      "primary": "إجراء أساسي",
+      "secondary": "ثانوي",
+      "outline": "محدد بإطار",
+      "destructive": "إجراء خطير",
+      "moreOptions": "خيارات إضافية",
+      "small": "صغير",
+      "default": "افتراضي",
+      "large": "كبير",
+      "disabled": "معطل"
+    },
+    "inputs": {
+      "title": "حقول الإدخال",
+      "description": "عناصر نموذج بحالات تركيز وتعطيل واضحة.",
+      "sampleLabel": "حقل نص تجريبي",
+      "samplePlaceholder": "أدخل قيمة",
+      "disabledLabel": "حقل معطل",
+      "disabledPlaceholder": "غير متاح"
+    },
+    "cards": {
+      "title": "البطاقات وتنسيق العملة",
+      "description": "أنماط الأسطح وتنسيق الجنيه المصري حسب اللغة.",
+      "surfaceTitle": "بطاقة سطحية",
+      "surfaceDescription": "حاوية قابلة لإعادة الاستخدام لتجميع محتوى الواجهة.",
+      "currencyLabel": "مثال للعملة · جنيه مصري",
+      "actionTitle": "بطاقة مع إجراء",
+      "actionDescription": "تحافظ مكونات البطاقة على تباعد متناسق وقابل للتركيب.",
+      "learnMore": "معرفة المزيد"
+    },
+    "statuses": {
+      "title": "شارات الحالة",
+      "description": "ألوان دلالية للتعبير عن الحالات الشائعة.",
+      "primary": "أساسي",
+      "neutral": "محايد",
+      "success": "ناجح",
+      "warning": "تحذير",
+      "destructive": "خطير",
+      "outline": "محدد بإطار"
+    },
+    "skeletons": {
+      "title": "هياكل التحميل",
+      "description": "عناصر مؤقتة بسيطة أثناء تحميل المحتوى."
+    }
+  },
+  "validation": {
+    "required": "هذا الحقل مطلوب.",
+    "invalidEmail": "أدخل عنوان بريد إلكتروني صالحًا.",
+    "invalidAmount": "أدخل مبلغًا صالحًا."
+  }
+}
