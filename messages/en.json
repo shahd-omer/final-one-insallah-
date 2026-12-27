@@ -145,7 +145,7 @@
       },
       "wallets": {
         "label": "Wallets",
-        "description": "Manage wallets, wallet types, and sample transaction history."
+        "description": "Manage digital wallets, limits, and transaction history."
       },
       "expenses": {
         "label": "Expenses",
@@ -347,12 +347,12 @@
     }
   },
   "cashierDashboard": {
-    "title": "Cashier Dashboard",
+    "title": "Cashier dashboard",
     "todayLabel": "Today's date",
     "welcome": "Welcome, {name}",
     "overviewDescription": "Today's activity for {branch}.",
     "actions": {
-      "createSale": "Create Sale",
+      "createSale": "New sale",
       "close": "Close",
       "retry": "Retry"
     },
@@ -455,8 +455,8 @@
     }
   },
   "saleWorkflow": {
-    "title": "Create Sale",
-    "description": "Create a sale using your assigned branch.",
+    "title": "New sale",
+    "description": "Create a receipt for your assigned branch.",
     "salesman": "Salesman responsible",
     "selectSalesman": "Select the responsible employee",
     "clientPhone": "Client phone number",
@@ -547,8 +547,8 @@
     }
   },
   "salesManagement": {
-    "title": "Sales Management",
-    "description": "Review and manage receipts across branches.",
+    "title": "Sales management",
+    "description": "Review, filter, and manage receipts across branches.",
     "summary": {
       "title": "Sales summary",
       "totalSales": "Total sales amount",
@@ -667,8 +667,8 @@
     }
   },
   "expenses": {
-    "title": "Expense Management",
-    "description": "Review and manage business-wide expenses. This view currently uses sample data.",
+    "title": "Expense management",
+    "description": "Track operating expenses and review spending by date.",
     "sections": {
       "label": "Expense management sections",
       "expenses": "Expenses",
@@ -736,7 +736,7 @@
     },
     "delete": {
       "title": "Delete expense?",
-      "description": "This will permanently delete “{name}” from the sample expense records."
+      "description": "This will permanently delete “{name}” from your expense records."
     },
     "states": {
       "loading": "Loading expenses…",
@@ -760,6 +760,7 @@
         "add": "Add deferred expense",
         "create": "Create deferred expense",
         "saveChanges": "Save changes",
+        "saving": "Saving…",
         "cancel": "Cancel",
         "close": "Close",
         "view": "View details",
@@ -836,8 +837,8 @@
     }
   },
   "wallets": {
-    "title": "Wallets Management",
-    "description": "Manage wallets and their types.",
+    "title": "Wallet management",
+    "description": "Manage mobile wallets, daily and monthly limits, and transactions.",
     "actions": {
       "close": "Close",
       "cancel": "Cancel",
@@ -857,7 +858,7 @@
     "sections": {
       "label": "Wallet management sections",
       "wallets": "Wallets",
-      "types": "Wallet Types",
+      "types": "Wallet types",
       "transactions": "Transactions"
     },
     "summary": {
@@ -965,7 +966,7 @@
     },
     "delete": {
       "title": "Confirm deletion",
-      "walletDescription": "Delete wallet “{name}”? Sample transaction history will remain unchanged.",
+      "walletDescription": "Delete wallet “{name}”? Existing transaction history will remain unchanged.",
       "typeDescription": "Delete wallet type “{name}”?",
       "typeInUse": "At least {count, plural, one {{count, number, western} wallet on this page uses} other {{count, number, western} wallets on this page use}} this type. Reassign or delete these wallets before deleting the type."
     },
@@ -1100,19 +1101,18 @@
     }
   },
   "products": {
-    "title": "Product Catalogue",
-    "description": "Manage the products registered in your system.",
+    "title": "Product catalog",
+    "description": "Manage registered products, serial numbers, and product types.",
     "sections": {
       "label": "Product sections",
       "products": "Products",
       "types": "Product types"
     },
     "actions": {
-      "add": "Add Product",
+      "add": "Add product",
       "edit": "Edit",
       "delete": "Delete",
       "viewNamed": "View {name}",
-      "edit": "Edit",
       "editNamed": "Edit {name}",
       "deleteNamed": "Delete {name}",
       "clearFilters": "Clear filters",
@@ -1188,20 +1188,20 @@
     }
   },
   "inventory": {
-    "title": "Stock Management",
-    "description": "Manage product stock quantities and current prices.",
+    "title": "Stock management",
+    "description": "Manage product stock quantities, batches, and current prices.",
     "sections": {
       "navigationLabel": "Inventory management sections",
       "tabs": {
-        "stock": "Stock Management",
-        "inventories": "Inventories",
-        "inventoryStocks": "Inventory Stocks"
+        "stock": "Stock",
+        "inventories": "Warehouses",
+        "inventoryStocks": "Warehouse stock"
       },
       "inventories": {
-        "title": "Inventories Management",
+        "title": "Warehouses",
         "description": "Create and manage the inventories used by your branches.",
         "actions": {
-          "add": "Add Inventory",
+          "add": "Add warehouse",
           "create": "Create inventory",
           "editNamed": "Edit inventory {name}",
           "deleteNamed": "Delete inventory {name}"
@@ -1834,15 +1834,15 @@
     }
   },
   "branchManagement": {
-    "title": "Branch Management",
-    "description": "Manage the branches available in your system.",
+    "title": "Branch management",
+    "description": "Manage store branches and review supply records.",
     "sections": {
       "label": "Branch management sections",
       "branches": "Branches",
       "supplies": "Supply history"
     },
     "actions": {
-      "add": "Add Branch",
+      "add": "Add branch",
       "supply": "Supply",
       "supplying": "Supplying…",
       "view": "View",
@@ -1977,8 +1977,8 @@
     }
   },
   "employees": {
-    "title": "Employee Management",
-    "description": "Manage employee accounts and review your own session.",
+    "title": "Employee management",
+    "description": "Manage staff accounts, roles, branches, and work sessions.",
     "sections": {
       "label": "Employee management sections",
       "employees": "Employees",
@@ -1987,7 +1987,7 @@
       "ownSession": "My session"
     },
     "actions": {
-      "add": "Add Employee",
+      "add": "Add employee",
       "view": "View",
       "edit": "Edit",
       "delete": "Delete",
@@ -2170,10 +2170,10 @@
     }
   },
   "transfers": {
-    "title": "Inventory Transfers",
-    "description": "Manage transfers from central inventory to your branches.",
+    "title": "Stock transfers",
+    "description": "Transfer stock from central inventory to your branches.",
     "actions": {
-      "new": "New Transfer",
+      "new": "New transfer",
       "view": "View",
       "edit": "Edit",
       "delete": "Delete",

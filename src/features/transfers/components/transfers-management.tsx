@@ -3,7 +3,10 @@
 import { Plus } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { useCallback, useEffect, useRef, useState } from "react";
+import { InlineAlert } from "@/components/layout/data-table-primitives";
+import { PageHeader } from "@/components/layout/page-header";
 import { Button } from "@/components/ui/button";
+import { Card } from "@/components/ui/card";
 import { listBranchesFromApi } from "@/features/branches/services/branches-api-service";
 import type { Branch } from "@/features/branches/types/branch";
 import { useAuth } from "@/features/auth/providers/auth-provider";
@@ -373,79 +376,83 @@ export function TransfersManagement() {
     products.length > 0;
 
   return (
-    <div className="mx-auto w-full max-w-[90rem] space-y-6">
-      <header className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
-        <div>
-          <h1 className="type-page-title">{t("title")}</h1>
-          <p className="type-secondary mt-2">{t("description")}</p>
-        </div>
-        {canCreate && (
-          <Button
-            type="button"
-            onClick={openCreateForm}
-            disabled={!canOpenForm}
-            className="w-full sm:w-auto"
-          >
-            <Plus aria-hidden="true" />
-            {t("actions.new")}
-          </Button>
-        )}
-      </header>
-
-      {feedback && (
-        <p role="status" className="text-sm text-success">
-          {feedback}
-        </p>
-      )}
-      {error && (
-        <div className="flex flex-wrap items-center gap-3">
-          <p role="alert" className="text-sm text-destructive">
-            {error}
-          </p>
-          {!isLoading && (
+    <div className="space-y-5">
+      <PageHeader
+        title={t("title")}
+        description={t("description")}
+        actions={
+          canCreate ? (
             <Button
               type="button"
-              variant="outline"
-              onClick={() =>
-                void loadTransferPage(page, pageSize, branchId, productId)
-              }
+              onClick={openCreateForm}
+              disabled={!canOpenForm}
+              className="w-full sm:w-auto"
             >
-              {t("actions.retry")}
+              <Plus aria-hidden="true" />
+              {t("actions.new")}
             </Button>
-          )}
-        </div>
+          ) : undefined
+        }
+      />
+
+      {feedback && <InlineAlert tone="success">{feedback}</InlineAlert>}
+      {error && (
+        <InlineAlert
+          tone="error"
+          action={
+            !isLoading ? (
+              <Button
+                type="button"
+                variant="outline"
+                size="sm"
+                onClick={() =>
+                  void loadTransferPage(page, pageSize, branchId, productId)
+                }
+              >
+                {t("actions.retry")}
+              </Button>
+            ) : undefined
+          }
+        >
+          {error}
+        </InlineAlert>
       )}
       {lookupError && (
-        <div className="flex flex-wrap items-center gap-3">
-          <p role="alert" className="text-sm text-destructive">
-            {lookupError}
-          </p>
-          {!isLookupsLoading && (
-            <Button
-              type="button"
-              variant="outline"
-              onClick={() => void loadLookups()}
-            >
-              {t("actions.retry")}
-            </Button>
-          )}
-        </div>
+        <InlineAlert
+          tone="error"
+          action={
+            !isLookupsLoading ? (
+              <Button
+                type="button"
+                variant="outline"
+                size="sm"
+                onClick={() => void loadLookups()}
+              >
+                {t("actions.retry")}
+              </Button>
+            ) : undefined
+          }
+        >
+          {lookupError}
+        </InlineAlert>
       )}
       {isLookupsLoading && (
-        <p role="status" className="text-sm text-muted-foreground">
+        <p role="status" className="text-xs text-muted-foreground">
           {t("feedback.loadingOptions")}
         </p>
       )}
       {isDetailLoading && (
-        <p role="status" className="text-sm text-muted-foreground">
+        <p role="status" className="text-xs text-muted-foreground">
           {t("feedback.loadingDetails")}
         </p>
       )}
 
       {isLoading ? (
-        <p role="status" className="text-sm text-muted-foreground">
-          {t("feedback.loading")}
-        </p>
+        <Card className="min-h-48 items-center justify-center">
+          <p role="status" className="text-sm text-muted-foreground">
+            {t("feedback.loading")}
+          </p>
+        </Card>
       ) : error ? null : (
         <TransfersTable
           transfers={transfers}

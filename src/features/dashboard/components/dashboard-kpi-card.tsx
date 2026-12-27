@@ -25,24 +25,26 @@ export function DashboardKpiCard({
   const isPositive = (comparison ?? 0) >= 0;
 
   return (
-    <Card className="gap-4 p-4 sm:p-5">
+    <Card className="gap-3 p-4">
       <CardContent className="p-0">
         <div className="flex items-start justify-between gap-3">
           <div className="min-w-0">
-            <p className="type-secondary truncate">{title}</p>
-            <p className="mt-2 text-2xl font-semibold tracking-tight text-foreground sm:text-3xl">
+            <p className="truncate text-xs font-medium text-muted-foreground">
+              {title}
+            </p>
+            <p className="mt-2 font-mono text-xl font-semibold tracking-tight text-foreground tabular-nums sm:text-2xl">
               {value}
             </p>
           </div>
-          <span className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary">
-            <Icon aria-hidden="true" className="size-5" />
+          <span className="flex size-9 shrink-0 items-center justify-center rounded-md border border-border bg-muted/40 text-muted-foreground">
+            <Icon aria-hidden="true" className="size-4" />
           </span>
         </div>
         {comparison !== undefined && comparisonLabel && (
-          <div className="mt-4 flex flex-wrap items-center gap-x-1.5 gap-y-1 text-xs">
+          <div className="mt-3 flex flex-wrap items-center gap-x-1.5 gap-y-1 text-xs">
             <span
               className={cn(
-                "inline-flex items-center gap-0.5 font-semibold",
+                "inline-flex items-center gap-0.5 font-mono font-semibold tabular-nums",
                 isPositive ? "text-success" : "text-destructive",
               )}
             >

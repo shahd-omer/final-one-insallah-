@@ -216,7 +216,7 @@ export function ExpensesManagement() {
                   ?.focus()
               }
             }}
-            className={`shrink-0 border-b-2 px-4 py-3 text-sm font-medium transition-colors ${
+            className={`shrink-0 border-b-2 px-4 py-2.5 text-sm font-medium transition-colors ${
               section === item
                 ? 'border-primary text-foreground'
                 : 'border-transparent text-muted-foreground hover:text-foreground'

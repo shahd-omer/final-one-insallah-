@@ -238,175 +238,209 @@ export function SalesReceiptEditDialog({
       }}
     >
       <Dialog.Portal>
-        <Dialog.Backdrop className="fixed inset-0 z-50 bg-black/55 backdrop-blur-sm data-ending-style:opacity-0 data-starting-style:opacity-0" />
+        <Dialog.Backdrop className="fixed inset-0 z-50 bg-black/35 backdrop-blur-[2px] transition-opacity duration-150 data-ending-style:opacity-0 data-starting-style:opacity-0" />
         <Dialog.Popup
           dir={locale === "ar" ? "rtl" : "ltr"}
-          className="fixed left-1/2 top-1/2 z-50 max-h-[calc(100dvh-2rem)] w-[calc(100vw-1rem)] max-w-3xl -translate-x-1/2 -translate-y-1/2 overflow-y-auto rounded-xl border border-border bg-popover p-5 text-popover-foreground shadow-2xl outline-none sm:p-6"
+          className="fixed left-1/2 top-1/2 z-50 flex max-h-[calc(100dvh-2rem)] w-[calc(100vw-1rem)] max-w-3xl -translate-x-1/2 -translate-y-1/2 flex-col overflow-hidden rounded-lg border border-border bg-popover text-popover-foreground shadow-[var(--shadow-popover)] outline-none"
         >
-          <form onSubmit={handleSubmit} className="space-y-5">
-            <header>
-              <Dialog.Title className="text-lg font-semibold">
+          <form onSubmit={handleSubmit} className="flex max-h-[calc(100dvh-2rem)] flex-col">
+            <header className="border-b border-border px-5 py-4 sm:px-6">
+              <Dialog.Title className="text-base font-semibold tracking-tight text-foreground">
                 {t("edit.title")}
               </Dialog.Title>
-              <Dialog.Description className="mt-1 text-sm text-muted-foreground">
+              <Dialog.Description className="mt-1 text-xs text-muted-foreground sm:text-sm">
                 {t("edit.description")}
               </Dialog.Description>
             </header>
 
-            {form && (
-              <div className="grid gap-4 sm:grid-cols-2">
-                <label className="space-y-1.5 text-sm">
-                  <span>{t("edit.branch")}</span>
-                  <select
-                    value={form.branchId}
-                    onChange={(event) =>
-                      updateForm("branchId", event.currentTarget.value)
-                    }
-                    className="h-10 w-full rounded-md border border-input bg-background px-3 text-foreground outline-none focus-visible:border-ring focus-visible:ring-2 focus-visible:ring-ring/20"
-                    required
-                  >
-                    <option value="" disabled>
-                      {t("filters.allBranches")}
-                    </option>
-                    {branches.map((branch) => (
-                      <option key={branch._id} value={branch._id}>
-                        {branch.name}
+            <div className="flex-1 space-y-4 overflow-y-auto px-5 py-5 sm:px-6">
+              {form && (
+                <div className="grid gap-4 sm:grid-cols-2">
+                  <label className="space-y-1.5">
+                    <span className="block text-xs font-medium text-foreground">
+                      {t("edit.branch")}
+                    </span>
+                    <select
+                      value={form.branchId}
+                      onChange={(event) =>
+                        updateForm("branchId", event.currentTarget.value)
+                      }
+                      className="h-9 w-full rounded-md border border-input bg-background px-3 text-sm text-foreground outline-none transition-colors focus-visible:border-ring focus-visible:ring-2 focus-visible:ring-ring/30"
+                      required
+                    >
+                      <option value="" disabled>
+                        {t("filters.allBranches")}
                       </option>
-                    ))}
-                  </select>
-                </label>
+                      {branches.map((branch) => (
+                        <option key={branch._id} value={branch._id}>
+                          {branch.name}
+                        </option>
+                      ))}
+                    </select>
+                  </label>
 
-                <label className="space-y-1.5 text-sm">
-                  <span>{t("edit.employeeId")}</span>
-                  <Input
-                    value={form.employeeId}
-                    onChange={(event) =>
-                      updateForm("employeeId", event.currentTarget.value)
-                    }
-                    aria-invalid={Boolean(formError)}
-                    autoComplete="off"
-                  />
-                </label>
-                <label className="space-y-1.5 text-sm">
-                  <span>{t("edit.clientId")}</span>
-                  <Input
-                    value={form.clientId}
-                    onChange={(event) =>
-                      updateForm("clientId", event.currentTarget.value)
-                    }
-                    aria-invalid={Boolean(formError)}
-                    autoComplete="off"
-                  />
-                </label>
-                <label className="space-y-1.5 text-sm">
-                  <span>{t("edit.receiptPrice")}</span>
-                  <Input
-                    type="number"
-                    min="0"
-                    step="any"
-                    value={form.receiptPrice}
-                    onChange={(event) =>
-                      updateForm("receiptPrice", event.currentTarget.value)
-                    }
-                  />
-                </label>
-                <label className="space-y-1.5 text-sm">
-                  <span>{t("edit.salePercentage")}</span>
-                  <Input
-                    type="number"
-                    min="0"
-                    step="any"
-                    value={form.salePercentage}
-                    onChange={(event) =>
-                      updateForm("salePercentage", event.currentTarget.value)
-                    }
-                  />
-                </label>
-                <label className="space-y-1.5 text-sm">
-                  <span>{t("edit.allowedSalePercentage")}</span>
-                  <Input
-                    type="number"
-                    min="0"
-                    step="any"
-                    value={form.allowedSalePercentage}
-                    onChange={(event) =>
-                      updateForm(
-                        "allowedSalePercentage",
-                        event.currentTarget.value,
-                      )
-                    }
-                  />
-                </label>
-                <label className="space-y-1.5 text-sm">
-                  <span>{t("edit.finalPrice")}</span>
-                  <Input
-                    type="number"
-                    min="0"
-                    step="any"
-                    value={form.finalPrice}
-                    onChange={(event) =>
-                      updateForm("finalPrice", event.currentTarget.value)
-                    }
-                  />
-                </label>
-                <label className="space-y-1.5 text-sm">
-                  <span>{t("edit.paymentMethod")}</span>
-                  <select
-                    value={form.paymentMethod}
-                    onChange={(event) =>
-                      updateForm("paymentMethod", event.currentTarget.value)
-                    }
-                    className="h-10 w-full rounded-md border border-input bg-background px-3 text-foreground outline-none focus-visible:border-ring focus-visible:ring-2 focus-visible:ring-ring/20"
-                  >
-                    <option value="">{t("table.unavailable")}</option>
-                    <option value="CASH">{t("edit.cash")}</option>
-                    <option value="E-PAYMENT">{t("edit.ePayment")}</option>
-                  </select>
-                </label>
-                <label className="space-y-1.5 text-sm">
-                  <span>{t("edit.confirmed")}</span>
-                  <select
-                    value={form.confirmed}
-                    onChange={(event) =>
-                      updateForm("confirmed", event.currentTarget.value)
-                    }
-                    className="h-10 w-full rounded-md border border-input bg-background px-3 text-foreground outline-none focus-visible:border-ring focus-visible:ring-2 focus-visible:ring-ring/20"
-                  >
-                    <option value="">{t("table.unavailable")}</option>
-                    <option value="true">{t("edit.yes")}</option>
-                    <option value="false">{t("edit.no")}</option>
-                  </select>
-                </label>
-                <label className="space-y-1.5 text-sm sm:col-span-2">
-                  <span>{t("edit.timestamp")}</span>
-                  <Input
-                    type="datetime-local"
-                    value={form.timestamp}
-                    onChange={(event) =>
-                      updateForm("timestamp", event.currentTarget.value)
-                    }
-                  />
-                </label>
-                <label className="space-y-1.5 text-sm sm:col-span-2">
-                  <span>{t("edit.comments")}</span>
-                  <textarea
-                    value={form.comments}
-                    onChange={(event) =>
-                      updateForm("comments", event.currentTarget.value)
-                    }
-                    className="min-h-24 w-full rounded-md border border-input bg-background px-3 py-2 text-foreground outline-none focus-visible:border-ring focus-visible:ring-2 focus-visible:ring-ring/20"
-                  />
-                </label>
-              </div>
-            )}
+                  <label className="space-y-1.5">
+                    <span className="block text-xs font-medium text-foreground">
+                      {t("edit.employeeId")}
+                    </span>
+                    <Input
+                      value={form.employeeId}
+                      onChange={(event) =>
+                        updateForm("employeeId", event.currentTarget.value)
+                      }
+                      aria-invalid={Boolean(formError)}
+                      autoComplete="off"
+                      className="font-mono text-xs"
+                    />
+                  </label>
+                  <label className="space-y-1.5">
+                    <span className="block text-xs font-medium text-foreground">
+                      {t("edit.clientId")}
+                    </span>
+                    <Input
+                      value={form.clientId}
+                      onChange={(event) =>
+                        updateForm("clientId", event.currentTarget.value)
+                      }
+                      aria-invalid={Boolean(formError)}
+                      autoComplete="off"
+                      className="font-mono text-xs"
+                    />
+                  </label>
+                  <label className="space-y-1.5">
+                    <span className="block text-xs font-medium text-foreground">
+                      {t("edit.receiptPrice")}
+                    </span>
+                    <Input
+                      type="number"
+                      min="0"
+                      step="any"
+                      value={form.receiptPrice}
+                      onChange={(event) =>
+                        updateForm("receiptPrice", event.currentTarget.value)
+                      }
+                      className="font-mono tabular-nums"
+                    />
+                  </label>
+                  <label className="space-y-1.5">
+                    <span className="block text-xs font-medium text-foreground">
+                      {t("edit.salePercentage")}
+                    </span>
+                    <Input
+                      type="number"
+                      min="0"
+                      step="any"
+                      value={form.salePercentage}
+                      onChange={(event) =>
+                        updateForm("salePercentage", event.currentTarget.value)
+                      }
+                      className="font-mono tabular-nums"
+                    />
+                  </label>
+                  <label className="space-y-1.5">
+                    <span className="block text-xs font-medium text-foreground">
+                      {t("edit.allowedSalePercentage")}
+                    </span>
+                    <Input
+                      type="number"
+                      min="0"
+                      step="any"
+                      value={form.allowedSalePercentage}
+                      onChange={(event) =>
+                        updateForm(
+                          "allowedSalePercentage",
+                          event.currentTarget.value,
+                        )
+                      }
+                      className="font-mono tabular-nums"
+                    />
+                  </label>
+                  <label className="space-y-1.5">
+                    <span className="block text-xs font-medium text-foreground">
+                      {t("edit.finalPrice")}
+                    </span>
+                    <Input
+                      type="number"
+                      min="0"
+                      step="any"
+                      value={form.finalPrice}
+                      onChange={(event) =>
+                        updateForm("finalPrice", event.currentTarget.value)
+                      }
+                      className="font-mono tabular-nums"
+                    />
+                  </label>
+                  <label className="space-y-1.5">
+                    <span className="block text-xs font-medium text-foreground">
+                      {t("edit.paymentMethod")}
+                    </span>
+                    <select
+                      value={form.paymentMethod}
+                      onChange={(event) =>
+                        updateForm("paymentMethod", event.currentTarget.value)
+                      }
+                      className="h-9 w-full rounded-md border border-input bg-background px-3 text-sm text-foreground outline-none transition-colors focus-visible:border-ring focus-visible:ring-2 focus-visible:ring-ring/30"
+                    >
+                      <option value="">{t("table.unavailable")}</option>
+                      <option value="CASH">{t("edit.cash")}</option>
+                      <option value="E-PAYMENT">{t("edit.ePayment")}</option>
+                    </select>
+                  </label>
+                  <label className="space-y-1.5">
+                    <span className="block text-xs font-medium text-foreground">
+                      {t("edit.confirmed")}
+                    </span>
+                    <select
+                      value={form.confirmed}
+                      onChange={(event) =>
+                        updateForm("confirmed", event.currentTarget.value)
+                      }
+                      className="h-9 w-full rounded-md border border-input bg-background px-3 text-sm text-foreground outline-none transition-colors focus-visible:border-ring focus-visible:ring-2 focus-visible:ring-ring/30"
+                    >
+                      <option value="">{t("table.unavailable")}</option>
+                      <option value="true">{t("edit.yes")}</option>
+                      <option value="false">{t("edit.no")}</option>
+                    </select>
+                  </label>
+                  <label className="space-y-1.5 sm:col-span-2">
+                    <span className="block text-xs font-medium text-foreground">
+                      {t("edit.timestamp")}
+                    </span>
+                    <Input
+                      type="datetime-local"
+                      value={form.timestamp}
+                      onChange={(event) =>
+                        updateForm("timestamp", event.currentTarget.value)
+                      }
+                      className="font-mono tabular-nums"
+                    />
+                  </label>
+                  <label className="space-y-1.5 sm:col-span-2">
+                    <span className="block text-xs font-medium text-foreground">
+                      {t("edit.comments")}
+                    </span>
+                    <textarea
+                      value={form.comments}
+                      onChange={(event) =>
+                        updateForm("comments", event.currentTarget.value)
+                      }
+                      className="min-h-20 w-full rounded-md border border-input bg-background px-3 py-2 text-sm text-foreground outline-none transition-colors focus-visible:border-ring focus-visible:ring-2 focus-visible:ring-ring/30"
+                    />
+                  </label>
+                </div>
+              )}
 
-            {formError && (
-              <p role="alert" className="text-sm text-destructive">
-                {formError}
-              </p>
-            )}
+              {formError && (
+                <p
+                  role="alert"
+                  className="rounded-md border border-destructive/30 bg-destructive/8 px-3.5 py-2.5 text-xs font-medium text-destructive"
+                >
+                  {formError}
+                </p>
+              )}
+            </div>
 
-            <footer className="flex flex-col-reverse gap-2 sm:flex-row sm:justify-end">
+            <footer className="flex flex-col-reverse gap-2 border-t border-border bg-muted/20 px-5 py-3.5 sm:flex-row sm:justify-end sm:px-6">
               <Button
                 type="button"
                 variant="outline"

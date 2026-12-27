@@ -3,7 +3,10 @@
 import { Plus } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { useCallback, useEffect, useMemo, useState } from "react";
+import { InlineAlert } from "@/components/layout/data-table-primitives";
+import { PageHeader } from "@/components/layout/page-header";
 import { Button } from "@/components/ui/button";
+import { Card } from "@/components/ui/card";
 import { useAuth } from "@/features/auth/providers/auth-provider";
 import { useRouter } from "@/i18n/navigation";
 import type { ProductDetail } from "@/features/products/types/product";
@@ -71,27 +74,36 @@ export function InventoryManagement() {
   ];
 
   return (
-    <div className="mx-auto w-full max-w-[90rem] space-y-6">
+    <div className="space-y-5">
       <nav
+        role="tablist"
         aria-label={t("sections.navigationLabel")}
-        className="flex flex-wrap gap-2 border-b border-border pb-3"
+        className="flex gap-1 overflow-x-auto border-b border-border"
       >
         {sections.map((key) => (
-          <Button
+          <button
             key={key}
             id={`inventory-tab-${key}`}
             type="button"
-            aria-pressed={section === key}
-            variant={section === key ? "default" : "outline"}
+            role="tab"
+            aria-selected={section === key}
+            aria-controls={`inventory-panel-${key}`}
             onClick={() => setSection(key)}
+            className={`shrink-0 border-b-2 px-4 py-2.5 text-sm font-medium transition-colors ${
+              section === key
+                ? "border-primary text-foreground"
+                : "border-transparent text-muted-foreground hover:text-foreground"
+            }`}
           >
             {t(`sections.tabs.${key}`)}
-          </Button>
+          </button>
         ))}
       </nav>
 
       <div
         id={`inventory-panel-${section}`}
+        role="tabpanel"
+        aria-labelledby={`inventory-tab-${section}`}
       >
         {section === "stock" ? (
           <MainStockManagement />
@@ -439,70 +451,75 @@ function MainStockManagement() {
   }
 
   return (
-    <div className="mx-auto w-full max-w-[90rem] space-y-6">
-      <header className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
-        <div>
-          <h1 className="type-page-title">{t("title")}</h1>
-          <p className="type-secondary mt-2">{t("description")}</p>
-        </div>
-        {canCreate && (
-          <Button
-            type="button"
-            onClick={openCreateForm}
-            className="w-full sm:w-auto"
-            disabled={isLookupLoading || !isLookupReady}
-          >
-            <Plus aria-hidden="true" />
-            {t("actions.add")}
-          </Button>
-        )}
-      </header>
+    <div className="space-y-5">
+      <PageHeader
+        title={t("title")}
+        description={t("description")}
+        actions={
+          canCreate ? (
+            <Button
+              type="button"
+              onClick={openCreateForm}
+              className="w-full sm:w-auto"
+              disabled={isLookupLoading || !isLookupReady}
+            >
+              <Plus aria-hidden="true" />
+              {t("actions.add")}
+            </Button>
+          ) : undefined
+        }
+      />
 
       {isLookupLoading && (
-        <p role="status" className="text-sm text-muted-foreground">
+        <p role="status" className="text-xs text-muted-foreground">
           {t("feedback.loadingLookups")}
         </p>
       )}
-      {!isLookupLoading && productsLookupError && (
-        <p role="alert" className="text-sm text-destructive">
-          {productsLookupError}
-        </p>
-      )}
-      {!isLookupLoading && suppliersLookupError && (
-        <p role="alert" className="text-sm text-destructive">
-          {suppliersLookupError}
-        </p>
-      )}
-      {!isLookupLoading && !isLookupReady && (
-        <Button
-          type="button"
-          variant="outline"
-          onClick={() => void loadLookups()}
+      {!isLookupLoading && (productsLookupError || suppliersLookupError) && (
+        <InlineAlert
+          tone="error"
+          action={
+            !isLookupReady ? (
+              <Button
+                type="button"
+                variant="outline"
+                size="sm"
+                onClick={() => void loadLookups()}
+              >
+                {t("actions.retry")}
+              </Button>
+            ) : undefined
+          }
         >
-          {t("actions.retry")}
-        </Button>
+          {[productsLookupError, suppliersLookupError].filter(Boolean).join(" ")}
+        </InlineAlert>
       )}
       {feedback && (
-        <p
-          role={isSuccessFeedback ? "status" : "alert"}
-          className={isSuccessFeedback ? "text-sm text-success" : "text-sm text-destructive"}
-        >
+        <InlineAlert tone={isSuccessFeedback ? "success" : "error"}>
           {feedback}
-        </p>
+        </InlineAlert>
       )}
 
       {isLoading ? (
-        <p role="status" className="text-sm text-muted-foreground">
-          {t("feedback.loading")}
-        </p>
+        <Card className="min-h-48 items-center justify-center">
+          <p role="status" className="text-sm text-muted-foreground">
+            {t("feedback.loading")}
+          </p>
+        </Card>
       ) : hasLoadError ? (
-        <Button
-          type="button"
-          variant="outline"
-          onClick={() => void loadStockPage(page, pageSize, status)}
-        >
-          {t("actions.retry")}
-        </Button>
+        <Card className="min-h-48 items-center justify-center gap-3 text-center">
+          <p role="alert" className="text-sm text-destructive">
+            {t("feedback.loadError")}
+          </p>
+          <Button
+            type="button"
+            variant="outline"
+            size="sm"
+            onClick={() => void loadStockPage(page, pageSize, status)}
+          >
+            {t("actions.retry")}
+          </Button>
+        </Card>
       ) : (
         <StockTable
           stocks={visibleStocks}

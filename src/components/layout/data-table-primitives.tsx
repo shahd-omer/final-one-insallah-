@@ -20,7 +20,7 @@ const statusToneClasses: Record<StatusTone, string> = {
   destructive:
     "border-destructive/25 bg-destructive/10 text-destructive dark:text-red-300",
   info:
-    "border-primary/25 bg-primary/10 text-primary dark:text-indigo-300",
+    "border-info/25 bg-info/10 text-info dark:text-sky-300",
 };
 
 type StatusLabelProps = {
@@ -47,6 +47,50 @@ export function StatusLabel({
     >
       {children}
     </span>
+  );
+}
+
+export type InlineAlertTone = "success" | "error" | "warning" | "info";
+
+const inlineAlertToneClasses: Record<InlineAlertTone, string> = {
+  success:
+    "border-emerald-500/25 bg-emerald-500/8 text-emerald-800 dark:text-emerald-300",
+  error:
+    "border-destructive/30 bg-destructive/8 text-destructive dark:text-red-300",
+  warning:
+    "border-amber-500/30 bg-amber-500/8 text-amber-800 dark:text-amber-300",
+  info:
+    "border-info/25 bg-info/8 text-info dark:text-sky-300",
+};
+
+type InlineAlertProps = {
+  tone?: InlineAlertTone;
+  children: ReactNode;
+  action?: ReactNode;
+  className?: string;
+};
+
+/**
+ * Consistent hairline-bordered inline feedback banner for module pages.
+ */
+export function InlineAlert({
+  tone = "info",
+  children,
+  action,
+  className,
+}: InlineAlertProps) {
+  return (
+    <div
+      role={tone === "error" ? "alert" : "status"}
+      className={cn(
+        "flex flex-wrap items-center justify-between gap-3 rounded-md border px-3.5 py-2.5 text-xs font-medium leading-5 sm:text-[13px]",
+        inlineAlertToneClasses[tone],
+        className,
+      )}
+    >
+      <div className="min-w-0 flex-1">{children}</div>
+      {action && <div className="shrink-0">{action}</div>}
+    </div>
   );
 }
 

@@ -3,6 +3,8 @@
 import { Plus, RefreshCw } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { useCallback, useEffect, useRef, useState, type FormEvent } from "react";
+import { InlineAlert } from "@/components/layout/data-table-primitives";
+import { PageHeader } from "@/components/layout/page-header";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
@@ -486,19 +488,19 @@ export function EmployeesManagement() {
   }
 
   return (
-    <div className="mx-auto w-full max-w-6xl space-y-6">
-      <header className="flex items-end justify-between gap-6">
-        <div>
-          <h1 className="type-page-title">{t("title")}</h1>
-          <p className="type-secondary mt-2">{t("description")}</p>
-        </div>
-        {isAdmin && activeSection === "employees" && (
-          <Button type="button" onClick={openCreateForm}>
-            <Plus aria-hidden="true" />
-            {t("actions.add")}
-          </Button>
-        )}
-      </header>
+    <div className="space-y-5">
+      <PageHeader
+        title={t("title")}
+        description={t("description")}
+        actions={
+          isAdmin && activeSection === "employees" ? (
+            <Button type="button" onClick={openCreateForm}>
+              <Plus aria-hidden="true" />
+              {t("actions.add")}
+            </Button>
+          ) : undefined
+        }
+      />
 
       <div
         role="tablist"
@@ -522,7 +524,7 @@ export function EmployeesManagement() {
             aria-selected={activeSection === item}
             aria-controls={`employees-panel-${item}`}
             onClick={() => setSection(item)}
-            className={`shrink-0 border-b-2 px-4 py-3 text-sm font-medium transition-colors ${
+            className={`shrink-0 border-b-2 px-4 py-2.5 text-sm font-medium transition-colors ${
               activeSection === item
                 ? "border-primary text-foreground"
                 : "border-transparent text-muted-foreground hover:text-foreground"
@@ -538,40 +540,37 @@ export function EmployeesManagement() {
           id="employees-panel-employees"
           role="tabpanel"
           aria-labelledby="employees-tab-employees"
-          className="space-y-6"
+          className="space-y-4"
         >
-      {feedback && (
-        <p role="status" className="text-sm text-success">
-          {feedback}
-        </p>
-      )}
+      {feedback && <InlineAlert tone="success">{feedback}</InlineAlert>}
       {error && loadState !== "error" && (
-        <p role="alert" className="text-sm text-destructive">
-          {error}
-        </p>
+        <InlineAlert tone="error">{error}</InlineAlert>
       )}
       {branchesError && (
-        <div className="flex flex-wrap items-center gap-3">
-          <p role="alert" className="text-sm text-destructive">
-            {branchesError}
-          </p>
-          {!branchesLoading && (
-            <Button
-              type="button"
-              variant="outline"
-              onClick={() => {
-                setBranchesLoading(true);
-                setBranchesError("");
-                setBranchRetryCount((count) => count + 1);
-              }}
-            >
-              {t("actions.retry")}
-            </Button>
-          )}
-        </div>
+        <InlineAlert
+          tone="error"
+          action={
+            !branchesLoading ? (
+              <Button
+                type="button"
+                variant="outline"
+                size="sm"
+                onClick={() => {
+                  setBranchesLoading(true);
+                  setBranchesError("");
+                  setBranchRetryCount((count) => count + 1);
+                }}
+              >
+                {t("actions.retry")}
+              </Button>
+            ) : undefined
+          }
+        >
+          {branchesError}
+        </InlineAlert>
       )}
       {isDetailLoading && (
-        <p role="status" className="text-sm text-muted-foreground">
+        <p role="status" className="text-xs text-muted-foreground">
           {t("states.detailsLoading")}
         </p>
       )}
@@ -579,20 +578,21 @@ export function EmployeesManagement() {
       {loadState === "loading" ? (
         <Card
           aria-label={t("states.loading")}
-          className="min-h-64 items-center justify-center"
+          className="min-h-48 items-center justify-center"
         >
           <p role="status" className="text-sm text-muted-foreground">
             {t("states.loading")}
           </p>
         </Card>
       ) : loadState === "error" ? (
-        <Card className="min-h-64 items-center justify-center gap-4 text-center">
+        <Card className="min-h-48 items-center justify-center gap-3 text-center">
           <p role="alert" className="text-sm text-destructive">
             {error || t("states.loadError")}
           </p>
           <Button
             type="button"
             variant="outline"
+            size="sm"
             onClick={() => setRetryCount((count) => count + 1)}
           >
             <RefreshCw aria-hidden="true" />
@@ -686,9 +686,7 @@ export function EmployeesManagement() {
             <h2 className="type-section-title">{t("sessions.title")}</h2>
             <p className="type-secondary mt-2">{t("sessions.description")}</p>
           </header>
-          <p role="status" className="rounded-lg border border-border bg-muted/40 px-3 py-2 text-sm text-muted-foreground">
-            {t("sessions.routeUnavailable")}
-          </p>
+          <InlineAlert tone="info">{t("sessions.routeUnavailable")}</InlineAlert>
           <EmployeeSessionsList sessions={emptySessions} />
         </section>
       )}
@@ -702,33 +700,34 @@ export function EmployeesManagement() {
         >
           <header>
             <h2 className="type-section-title">{t("sessionHistory.title")}</h2>
-            <p className="type-secondary mt-2">
+            <p className="type-secondary mt-1">
               {t("sessionHistory.description")}
             </p>
           </header>
             {sessionHistoryFeedback && (
-              <p role="status" className="text-sm text-muted-foreground">
-                {sessionHistoryFeedback}
-              </p>
+              <InlineAlert tone="success">{sessionHistoryFeedback}</InlineAlert>
             )}
             {sessionHistoryError && (
-              <div className="flex flex-wrap items-center gap-3">
-                <p role="alert" className="text-sm text-destructive">
-                  {sessionHistoryError}
-                </p>
-                {sessionHistoryState === "error" && (
-                  <Button
-                    type="button"
-                    variant="outline"
-                    onClick={() => setSessionHistoryRetry((count) => count + 1)}
-                  >
-                    {t("actions.retry")}
-                  </Button>
-                )}
-              </div>
+              <InlineAlert
+                tone="error"
+                action={
+                  sessionHistoryState === "error" ? (
+                    <Button
+                      type="button"
+                      variant="outline"
+                      size="sm"
+                      onClick={() => setSessionHistoryRetry((count) => count + 1)}
+                    >
+                      {t("actions.retry")}
+                    </Button>
+                  ) : undefined
+                }
+              >
+                {sessionHistoryError}
+              </InlineAlert>
             )}
             {sessionHistoryState === "loading" ? (
-              <Card className="min-h-40 items-center justify-center">
+              <Card className="min-h-48 items-center justify-center">
                 <p role="status" className="text-sm text-muted-foreground">
                   {t("states.loading")}
                 </p>
@@ -746,9 +745,9 @@ export function EmployeesManagement() {
                 if (!open && !isSessionSubmitting) setEditingSession(null);
               }}
             >
-              <SheetContent side="right" className="w-full sm:max-w-md">
+              <SheetContent side="right" className="w-full gap-0 sm:max-w-md">
                 <form onSubmit={saveSessionHistory} className="flex min-h-full flex-col">
-                  <SheetHeader className="border-b border-border p-6">
+                  <SheetHeader>
                     <SheetTitle>{t("sessionHistory.editTitle")}</SheetTitle>
                     <SheetDescription>
                       {t("sessionHistory.editDescription", {
@@ -756,30 +755,34 @@ export function EmployeesManagement() {
                       })}
                     </SheetDescription>
                   </SheetHeader>
-                  <div className="space-y-5 p-6">
-                    <label className="block space-y-2 text-sm font-medium">
-                      <span>{t("sessionHistory.table.start")}</span>
+                  <div className="flex-1 space-y-4 px-5 py-5">
+                    <label className="block space-y-1.5">
+                      <span className="block text-xs font-medium text-foreground">
+                        {t("sessionHistory.table.start")}
+                      </span>
                       <Input
                         type="datetime-local"
                         value={sessionStart}
                         onChange={(event) => setSessionStart(event.currentTarget.value)}
+                        className="font-mono tabular-nums"
                       />
                     </label>
-                    <label className="block space-y-2 text-sm font-medium">
-                      <span>{t("sessionHistory.table.end")}</span>
+                    <label className="block space-y-1.5">
+                      <span className="block text-xs font-medium text-foreground">
+                        {t("sessionHistory.table.end")}
+                      </span>
                       <Input
                         type="datetime-local"
                         value={sessionEnd}
                         onChange={(event) => setSessionEnd(event.currentTarget.value)}
+                        className="font-mono tabular-nums"
                       />
                     </label>
                     {sessionHistoryError && (
-                      <p role="alert" className="text-sm text-destructive">
-                        {sessionHistoryError}
-                      </p>
+                      <InlineAlert tone="error">{sessionHistoryError}</InlineAlert>
                     )}
                   </div>
-                  <SheetFooter className="mt-auto flex-row justify-end border-t border-border p-6">
+                  <SheetFooter className="flex-row justify-end">
                     <Button
                       type="button"
                       variant="outline"
@@ -801,8 +804,8 @@ export function EmployeesManagement() {
                 if (!open && !isSessionSubmitting) setDeletingSession(null);
               }}
             >
-              <SheetContent side="right" className="w-full sm:max-w-md">
-                <SheetHeader className="border-b border-border p-6">
+              <SheetContent side="right" className="w-full gap-0 sm:max-w-md">
+                <SheetHeader>
                   <SheetTitle>{t("sessionHistory.deleteTitle")}</SheetTitle>
                   <SheetDescription>
                     {t("sessionHistory.deleteDescription", {
@@ -811,11 +814,11 @@ export function EmployeesManagement() {
                   </SheetDescription>
                 </SheetHeader>
                 {sessionHistoryError && (
-                  <p role="alert" className="px-6 pt-5 text-sm text-destructive">
-                    {sessionHistoryError}
-                  </p>
+                  <div className="px-5 pt-4">
+                    <InlineAlert tone="error">{sessionHistoryError}</InlineAlert>
+                  </div>
                 )}
-                <SheetFooter className="mt-6 flex-row justify-end p-6">
+                <SheetFooter className="flex-row justify-end">
                   <Button
                     type="button"
                     variant="outline"

@@ -41,7 +41,7 @@ function SalesTooltip({
   }
 
   return (
-    <div className="rounded-lg border border-border bg-popover px-3 py-2 text-popover-foreground shadow-md">
+    <div className="rounded-md border border-border bg-popover px-3 py-2 text-popover-foreground shadow-[var(--shadow-popover)]">
       <p className="text-xs text-muted-foreground">
         {label
           ? formatDate(label, locale, {
@@ -51,7 +51,7 @@ function SalesTooltip({
             })
           : null}
       </p>
-      <p className="mt-1 text-sm font-semibold">
+      <p className="mt-1 font-mono text-sm font-semibold tabular-nums">
         {salesLabel}: {formatCurrency(amount, locale)}
       </p>
     </div>
@@ -119,7 +119,7 @@ export function SalesTrendChart({ data, locale }: SalesTrendChartProps) {
             tickLine={false}
             axisLine={false}
             minTickGap={24}
-            tick={{ fill: "var(--muted-foreground)", fontSize: 16 }}
+            tick={{ fill: "var(--muted-foreground)", fontSize: 11 }}
             reversed={locale === "ar"}
           />
           <YAxis
@@ -134,8 +134,8 @@ export function SalesTrendChart({ data, locale }: SalesTrendChartProps) {
             }
             tickLine={false}
             axisLine={false}
-            width={72}
-            tick={{ fill: "var(--muted-foreground)", fontSize: 16 }}
+            width={68}
+            tick={{ fill: "var(--muted-foreground)", fontSize: 11 }}
           />
           <Tooltip
             content={
@@ -147,9 +147,9 @@ export function SalesTrendChart({ data, locale }: SalesTrendChartProps) {
             type="monotone"
             dataKey="sales"
             stroke="var(--primary)"
-            strokeWidth={2.5}
+            strokeWidth={2}
             fill="url(#salesFill)"
-            activeDot={{ r: 5, strokeWidth: 0 }}
+            activeDot={{ r: 4, strokeWidth: 2, stroke: "var(--card)" }}
           />
         </AreaChart>
       )}

@@ -3,6 +3,8 @@
 import { Plus, RefreshCw } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
 import { useCallback, useEffect, useRef, useState } from "react";
+import { InlineAlert } from "@/components/layout/data-table-primitives";
+import { PageHeader } from "@/components/layout/page-header";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { useAuth } from "@/features/auth/providers/auth-provider";
@@ -224,30 +226,24 @@ export function BranchesManagement() {
   }
 
   return (
-    <div className="mx-auto w-full max-w-6xl space-y-6">
-      <header className="flex items-end justify-between gap-6">
-        <div>
-          <h1 className="type-page-title">{t("title")}</h1>
-          <p className="type-secondary mt-2">{t("description")}</p>
-        </div>
-        {canManage && section === "branches" && (
-          <Button type="button" onClick={openCreateForm}>
-            <Plus aria-hidden="true" />
-            {t("actions.add")}
-          </Button>
-        )}
-      </header>
+    <div className="space-y-5">
+      <PageHeader
+        title={t("title")}
+        description={t("description")}
+        actions={
+          canManage && section === "branches" ? (
+            <Button type="button" onClick={openCreateForm}>
+              <Plus aria-hidden="true" />
+              {t("actions.add")}
+            </Button>
+          ) : undefined
+        }
+      />
 
-      {feedback && (
-        <p role="status" className="text-sm text-success">
-          {feedback}
-        </p>
-      )}
+      {feedback && <InlineAlert tone="success">{feedback}</InlineAlert>}
 
       {error && loadState === "ready" && (
-        <p role="alert" className="text-sm text-destructive">
-          {error}
-        </p>
+        <InlineAlert tone="error">{error}</InlineAlert>
       )}
 
       <nav
@@ -286,7 +282,7 @@ export function BranchesManagement() {
                   ?.focus();
               }
             }}
-            className={`shrink-0 border-b-2 px-4 py-3 text-sm font-medium transition-colors ${
+            className={`shrink-0 border-b-2 px-4 py-2.5 text-sm font-medium transition-colors ${
               section === item
                 ? "border-primary text-foreground"
                 : "border-transparent text-muted-foreground hover:text-foreground"
@@ -306,20 +302,21 @@ export function BranchesManagement() {
       {section === "branches" && loadState === "loading" ? (
         <Card
           aria-label={t("states.loading")}
-          className="min-h-64 items-center justify-center"
+          className="min-h-48 items-center justify-center"
         >
           <p className="text-sm text-muted-foreground" role="status">
             {t("states.loading")}
           </p>
         </Card>
       ) : section === "branches" && loadState === "error" ? (
-        <Card className="min-h-64 items-center justify-center text-center">
+        <Card className="min-h-48 items-center justify-center gap-3 text-center">
           <p role="alert" className="text-sm text-destructive">
             {error || t("states.loadError")}
           </p>
           <Button
             type="button"
             variant="outline"
+            size="sm"
             onClick={() => {
               setLoadState("loading");
               setRetryCount((count) => count + 1);

@@ -3,7 +3,10 @@
 import { Plus } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
 import { useCallback, useEffect, useMemo, useState } from "react";
+import { InlineAlert } from "@/components/layout/data-table-primitives";
+import { PageHeader } from "@/components/layout/page-header";
 import { Button } from "@/components/ui/button";
+import { Card } from "@/components/ui/card";
 import { useAuth } from "@/features/auth/providers/auth-provider";
 import { listProductTypes } from "@/features/product-types/services/product-types-service";
 import { ApiClientError } from "@/lib/api-client";
@@ -231,23 +234,23 @@ export function ProductsManagement() {
   const sections = ["products", "types"] as const;
 
   return (
-    <div className="mx-auto w-full max-w-6xl space-y-6">
-      <header className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
-        <div>
-          <h1 className="type-page-title">{t("title")}</h1>
-          <p className="type-secondary mt-2">{t("description")}</p>
-        </div>
-        {section === "products" && canCreate && (
-          <Button
-            type="button"
-            onClick={openCreateForm}
-            className="w-full sm:w-auto"
-          >
-            <Plus aria-hidden="true" />
-            {t("actions.add")}
-          </Button>
-        )}
-      </header>
+    <div className="space-y-5">
+      <PageHeader
+        title={t("title")}
+        description={t("description")}
+        actions={
+          section === "products" && canCreate ? (
+            <Button
+              type="button"
+              onClick={openCreateForm}
+              className="w-full sm:w-auto"
+            >
+              <Plus aria-hidden="true" />
+              {t("actions.add")}
+            </Button>
+          ) : undefined
+        }
+      />
 
       <div role="tablist" aria-label={t("sections.label")} className="flex gap-1 overflow-x-auto border-b border-border">
         {sections.map((item, index) => (
@@ -278,7 +281,7 @@ export function ProductsManagement() {
                   ?.focus();
               }
             }}
-            className={`shrink-0 border-b-2 px-4 py-3 text-sm font-medium transition-colors ${
+            className={`shrink-0 border-b-2 px-4 py-2.5 text-sm font-medium transition-colors ${
               section === item
                 ? "border-primary text-foreground"
                 : "border-transparent text-muted-foreground hover:text-foreground"
@@ -292,13 +295,26 @@ export function ProductsManagement() {
       {section === "products" ? (
         <section role="tabpanel" id="products-panel-products" aria-labelledby="products-tab-products" tabIndex={0} className="space-y-4">
           {feedback && (
-            <p role="status" className="text-sm text-success">
+            <InlineAlert
+              tone={
+                feedback === t("feedback.loadError") ||
+                feedback === t("feedback.saveError") ||
+                feedback === t("feedback.deleteError") ||
+                feedback === t("feedback.unauthorized")
+                  ? "error"
+                  : "success"
+              }
+            >
               {feedback}
-            </p>
+            </InlineAlert>
           )}
 
           {isLoading ? (
-            <p className="text-sm text-muted-foreground">{t("feedback.loading")}</p>
+            <Card className="min-h-48 items-center justify-center">
+              <p role="status" className="text-sm text-muted-foreground">
+                {t("feedback.loading")}
+              </p>
+            </Card>
           ) : (
             <ProductsTable
               products={visibleProducts}

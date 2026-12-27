@@ -46,15 +46,15 @@ export function LanguageSwitcher({
   }
 
   return (
-    <div className="inline-flex h-10 items-center gap-2 rounded-lg border border-input bg-background px-3 text-sm shadow-xs">
-      <Languages aria-hidden="true" className="size-4 text-muted-foreground" />
+    <div className="inline-flex h-8 items-center gap-1.5 rounded-md border border-input bg-background px-2.5 text-xs font-medium transition-colors hover:bg-muted/60 focus-within:border-ring focus-within:ring-2 focus-within:ring-ring/30">
+      <Languages aria-hidden="true" className="size-3.5 shrink-0 text-muted-foreground" />
       <label htmlFor="language-switcher" className="sr-only">
         {label}
       </label>
       <select
         id="language-switcher"
         aria-label={label}
-        className="h-full cursor-pointer bg-transparent text-foreground outline-none"
+        className="h-full cursor-pointer bg-transparent pe-1 text-foreground outline-none"
         value={locale}
         onChange={(event) => changeLocale(event.currentTarget.value)}
       >
